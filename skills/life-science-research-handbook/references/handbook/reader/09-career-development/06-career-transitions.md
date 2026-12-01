@@ -6,49 +6,49 @@
 
 # Career transitions
 
-Before making a career move, work out what you want to change. A new position may leave the same workload or funding uncertainty in place. Consider whether a change of project, supervisor or role would address the problem.
+Before you jump to a new job, get clear on what you’re actually trying to change. Switching institutions won’t fix an unsustainable workload or chronic funding anxiety if the new role carries the same pressures. Sometimes the real fix is a new project or supervisor rather than leaving your field altogether—and sometimes it’s a clean break into different work.
 
 <a id="transitions-decision"></a>
 
 ## Decide what needs to change
 
-Think about what you would want to keep as well as what you want to leave. You may still enjoy research but need more predictable hours or a longer contract. If so, investigate whether another research setting offers those conditions before deciding whether to change the kind of work you do.
+It’s just as important to name what you want to *keep* as what you want to leave behind. If you still love doing research but are worn down by unpredictable hours or short-term contracts, check whether another research environment offers better stability before deciding to walk away from research itself.
 
-Compare the available options against the conditions you want to change and those you want to preserve. Include changing project or supervisor as well as leaving a degree or institution. Note what you still need to find out before deciding [[4]](#ref-transitions-perovic).
+It helps to line up your real options—including switching projects, changing advisors, or stepping away from a degree or institution—against both the conditions you want to escape and the parts of your work you want to protect. Jotting down the key unknowns you still need to check keeps you from deciding on a hunch [[4]](#ref-transitions-perovic).
 
-Reconsidering a PI career is distinct from leaving a doctorate. You may decide that grant seeking and group management do not fit while the degree still serves another goal. After a setback, consider useful criticism and whether to revise the application, redirect the goal or stop pursuing it. Temporary discouragement and sunk effort are both incomplete reasons on their own; persistence guarantees no outcome and selection does not measure personal worth [[6]](#ref-transitions-goslingnoordam2022thesis); [[7]](#ref-transitions-ayres2022).
+Stepping off the PI track isn’t the same decision as leaving a PhD. You might realize that grant writing and running a lab aren’t for you while still finding the doctorate genuinely useful for your next step [[6]](#ref-transitions-goslingnoordam2022thesis). After a tough rejection or setback, pull out any concrete feedback you can use and decide whether to revise, pivot, or stop. Neither a bad week nor years already invested is a complete reason on its own—pushing through doesn’t guarantee an outcome, and a hiring decision isn’t a verdict on your worth [[7]](#ref-transitions-ayres2022).
 
-Address an immediate support need separately from a nonurgent comparison of recurring problems, changes already tried where safe, and feasible alternatives. Check money, residence, healthcare, references and dependents before assuming leave or exit is available. Do not require confrontation, private disclosure or another harmful incident before support; changing course can be protective without being compulsory [[4]](#ref-transitions-perovic); [[7]](#ref-transitions-ayres2022).
+If you’re in immediate distress or an unsafe situation, get support right away rather than treating it like a slow career spreadsheet [[7]](#ref-transitions-ayres2022). For a steadier transition, weigh the recurring problems, what you’ve already tried where it was safe to do so, and what alternatives are genuinely open. Check practical dependencies—income, visa or residency status, healthcare, references, and family obligations—before assuming a leave or quick exit is simple. You never owe anyone a confrontation, a private disclosure, or one more harmful incident before asking for help; changing course can be a smart protective move without being your only option [[4]](#ref-transitions-perovic).
 
-Discuss the options with people who know the work and can help assess its prospects. Working conditions, mentorship and alternatives to an academic career were recurring concerns in a survey of postdoctoral researchers [[1]](#ref-transitions-afonja2021). When a supervisor is part of the problem, seek advice elsewhere before deciding how to raise it.
+Talking things through with people who know the work helps you see your real prospects. In a large survey of postdocs, working conditions, mentoring, and non-academic paths came up again and again as central concerns [[1]](#ref-transitions-afonja2021). And if your supervisor is part of what’s broken, talk to someone outside the lab before deciding whether or how to raise it with them.
 
 <a id="transitions-decision-example"></a>**Example: deciding what to change**
 
-Amir is a postdoc who still enjoys microscopy and troubleshooting. He no longer wants his next position to depend mainly on building an independent publication programme, and he needs to remain in the same region.
+Amir is a postdoc who still loves microscopy and troubleshooting, but he no longer wants his next job to hinge on building an independent publication track—and he needs to stay in his current region.
 
-Staying for another year could complete an active paper, but it would not change the type of work or the uncertain funding horizon. A second postdoc would offer more bench research, yet preserve the same features he wants to leave. After visiting a microscopy core and speaking with two staff members, Amir learns that the role would replace much of his own-project time with user training, method development and responsibility for reliable shared workflows.
+Staying another year would wrap up an active paper without changing the type of work or the short-term funding horizon. A second postdoc would keep him at the bench while locking in the exact pressures he wants to leave. After visiting a microscopy core and talking with two staff members, Amir sees the real trade-off: less time on his own research questions, replaced by user training, method development, and keeping shared workflows running reliably.
 
-Amir accepts the core-facility role. The decision is a trade-off: he gives up some control over research questions in return for locally based, collaborative technical work. He agrees to a six-week start date only after identifying what the active paper needs and what can be handed over.
+Amir takes the core-facility job. He’s willing to trade some scientific autonomy for local, collaborative technical work—and he only agrees to a six-week start date after mapping out what the active paper still needs and what he can cleanly hand over.
 
 <a id="transitions-route"></a>
 
 ## Plan the move
 
-Consider applying directly when you have investigated the new role and could start when needed. An intermediate step may help if something specific prevents the move or you still need to try the work before committing. A short placement could help you judge whether the work suits you. A course could teach a required skill; a short contract could provide income before the next position starts. Relocation or caring responsibilities may also affect the route. Decide what the intermediate step needs to accomplish and when you would be ready to move on. Compare it with applying directly before committing to another course or position.
+If you’ve checked out the new role and can realistically start when they need you, applying directly is often the cleanest move. An intermediate step makes sense only when something concrete blocks direct entry or you need to test the waters first—a short placement to see whether the work fits, a targeted course to close one real skill gap, or a bridge contract to keep income steady while relocating or managing caregiving. Before committing to another course or interim job, be clear on what it has to deliver and when you’ll be ready to move on, and compare that honestly against applying now.
 
-Work backwards from the intended start date. List unfinished work and any materials or access that need to be transferred, then agree who will handle each item and when. Discuss any contribution you expect to continue after departure.
+Once you have a target start date, work backwards from it. A short inventory of every unfinished project, reagent, dataset, and account that needs to transfer helps you agree who owns each piece and by when—and stay realistic about anything you plan to stay involved with after you leave.
 
-Allow time for delays and agree which unfinished tasks could be handed over if they cannot be completed before departure. Consider the workload during the transition alongside family and caring responsibilities. Agree the limits of any temporary overlap between roles [[5]](#ref-transitions-raffington2026).
+Leaving buffer time for inevitable delays—and agreeing up front which half-finished tasks get handed off if they don’t wrap up in time—prevents a frantic final week. Your life outside the lab matters here too: factor in family, moving, and caregiving when estimating how much transition workload you can actually carry, and set clear boundaries on any temporary overlap between the old job and the new one [[5]](#ref-transitions-raffington2026).
 
-For a new offer, compare the whole arrangement with your ranked needs and real alternatives. Clarify who can authorize changes, explain the reason for an essential request and document the agreed terms [[8]](#ref-transitions-jensen2006salary2). Competing-offer leverage can create relationship or withdrawal risks and is not obligatory; do not invent another offer, disclose salary history automatically or keep adding requests without a practical priority [[8]](#ref-transitions-jensen2006salary2); [[9]](#ref-transitions-jensen2006salary1). Salary disclosure also depends on the actual applicable process; archived negotiation advice does not establish a present obligation.
+When an offer comes in, weigh the whole package against your ranked priorities and real alternatives. Find out who actually has authority to adjust the terms, explain the practical reason behind any key request, and get the agreed package in writing [[8]](#ref-transitions-jensen2006salary2). Leaning on a competing offer isn’t mandatory and can strain a new relationship or even cost you the offer—never invent a fake competing offer, volunteer your salary history automatically, or keep tacking on minor requests once the main points are settled [[9]](#ref-transitions-jensen2006salary1). Whether salary disclosure is even expected depends on the current local process rather than decades-old negotiation folklore.
 
 <a id="transitions-handover"></a>
 
 ## Handing over projects
 
-For each active project, explain the question, what the work has established and what remains to be decided. Record where a colleague can find the data, notebooks, code and samples, with the relevant versions and permissions. Include instructions for regenerating the current result. Label provisional analyses, identify assumptions still to be tested and describe approaches that failed. Flag supplies that may run out or access that will expire, and identify who can decide how to continue.
+A thoughtful handover protects both your former colleagues and your own reputation. For every active project, leave a clear summary of the question, what’s solidly established, and what still needs to be decided. Point colleagues to exact locations for raw data, lab notebooks, code, and physical samples—with version numbers and access permissions—plus step-by-step instructions to regenerate the current results. Mark preliminary analyses clearly, note assumptions that haven’t been tested yet, and write down the dead ends you already ruled out so nobody repeats them. Flag supplies running low or accounts about to expire, and name who holds the reins for next steps.
 
-Ask a colleague to retrieve the material and reproduce a result from these instructions before you leave. Arrange continued institutional storage and access with the group; follow its rules for notebooks, data and samples [[3]](#ref-transitions-rightmoves2006).
+The best test of a handover is asking a colleague to actually pull the files and reproduce a key figure from your notes before your last day. Follow your institution’s rules for notebooks, data, and samples, and confirm that long-term storage and group access stay intact after your account closes [[3]](#ref-transitions-rightmoves2006).
 
 <a id="transitions-handover-example"></a>**Example: a project handover**
 
@@ -64,23 +64,23 @@ Amir will start in a microscopy core facility in six weeks. His handover record 
 
 ## Continuing responsibilities
 
-Tell the people who need to plan around the change once the timing is settled. Explain what you can finish before leaving and agree any continuing responsibilities, such as contributing to manuscript revisions. If you are taking a project to a new group, discuss which questions, materials and collaborations will move with it [[2]](#ref-transitions-staffinglab2006).
+Once your timing is locked in, tell the people whose own work depends on your departure. Be upfront about what you can finish before you go and what you’re willing to keep helping with afterward, like manuscript revisions. If you’re carrying a line of research into a new lab, talk explicitly about which questions, materials, and collaborations move with you [[2]](#ref-transitions-staffinglab2006).
 
-Discuss authorship on unfinished papers with the contributors and record the agreement. Ask prospective referees whether they can support your application. Arrange any continuing access to data or systems with the institution.
+Nail down authorship on unfinished papers with all contributors and put the agreement in writing. Check with prospective referees while your work together is still fresh, and sort out any continued access to data or computing systems through the institution rather than informal workarounds.
 
-If a relationship is difficult, reduce unnecessary dependence: keep clear records, obtain advice from more than one mentor and use the appropriate local route for a matter that cannot be resolved directly.
+If you’re leaving a strained relationship, focus on lowering unnecessary dependencies: keep clean written records, lean on more than one mentor, and use formal institutional channels for anything that can’t be resolved directly.
 
-Check a channel’s remit and actual confidentiality before using it, and account for dependencies that continue after departure. Authorship, future directions, references and access require specific agreements with contributors and authorized offices. Neither a written summary nor a new appointment establishes that all work belongs to a PI, that materials or a grant may move freely, or that retaliation is no longer possible [[3]](#ref-transitions-rightmoves2006); [[7]](#ref-transitions-ayres2022).
+Before approaching any office, ask what they can actually decide and how confidential the conversation really is—and keep an eye on ties that outlast your last day. Authorship, future project boundaries, reference letters, and data access all require explicit agreements with the right contributors and institutional offices [[3]](#ref-transitions-rightmoves2006). Neither a friendly departure memo nor a new job title automatically gives a PI ownership of everything, guarantees that grants or reagents can move freely, or eliminates the risk of pushback [[7]](#ref-transitions-ayres2022).
 
 <a id="transitions-entry"></a>
 
 ## Begin the next role
 
-Before starting, discuss your initial responsibilities and who can give feedback. Ask colleagues how decisions and routine communication work, and agree when to review your progress [[2]](#ref-transitions-staffinglab2006).
+Before day one, have a short conversation with your new manager or PI about your initial priorities and who you should go to for day-to-day feedback. Ask teammates how decisions actually get made and how the group communicates, and put a first check-in on the calendar [[2]](#ref-transitions-staffinglab2006).
 
-Agree what to work on before the first review, allowing time to learn unfamiliar procedures. A research scientist might learn a quality-system workflow and complete a defined analysis; an editor might assess a supervised submission while learning the journal’s decision process and audience. Find out whose work depends on yours and what they need from you. Adjust the plan with your supervisor or manager as you learn more about the role.
+Set realistic goals for that first review window, leaving breathing room to learn unfamiliar systems. A research scientist might focus on mastering a quality-system workflow and delivering one clean analysis, while a new editor might handle a supervised manuscript while learning the journal’s house style and decision process. Find out whose work sits downstream of yours and what they need from you, then adjust the plan with your manager as the real shape of the job comes into focus.
 
-Distinguish influence from supervisory authority, and a summary of expectations from actual agreement. If duties were misrepresented or exclusion, exploitation or bullying persists, do not assume the problem is insufficient positivity or networking. Consider repair, transfer or another move only in light of available support and safety; individual adaptation cannot replace institutional responsibility [[5]](#ref-transitions-raffington2026); [[7]](#ref-transitions-ayres2022).
+Finally, keep two distinctions sharp: informal influence isn’t the same as supervisory authority, and a welcome chat about expectations isn’t a formal agreement. If the job turns out to be genuinely misrepresented—or if exclusion, exploitation, or bullying sets in—don’t blame yourself for not networking harder or staying positive enough [[5]](#ref-transitions-raffington2026). Weigh whether repair, a transfer, or another move makes sense in light of real support and your own safety; personal resilience can’t substitute for an institution doing its job [[7]](#ref-transitions-ayres2022).
 
 <a id="transitions-references"></a>
 

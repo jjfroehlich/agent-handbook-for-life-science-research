@@ -26,5 +26,6 @@ If the runtime reports the installed handbook skill's directory, use that locati
 | Discriminating predictions, measurement assumptions and inconclusive outcomes | C03, Connecting questions, models and experiments | `models-predictions`, `models-assumptions`, `models-design`, `models-results`, `models-update` | `experiment-types.md`, `risk-and-kill-criteria.md` |
 | Early feasibility and resources that affect a scientific commitment | C04, Planning and reviewing a research project | `project-plan-feasibility`, `project-plan-sequence`, `project-plan-review` | `project-triage.md`, `risk-and-kill-criteria.md` |
 | Reviewing evidence, repair versus pause, and the next commitment | C04, Planning and reviewing a research project | `project-review-evidence`, `project-review-diagnosis`, `project-review-options`, `project-review-decision` | `project-triage.md` |
+| Assessing whether AI/ML fits a biological question vs. premature black-box adoption | C44, Responsible use of AI in life-science research | `ai-help-vs-mislead` | `choosing-problems.md` |
 
 For example, C04's diagnosis helps separate unavailable tracking from a biological negative; C03 explains what an interpretable negative comparison requires. C04 access does not expand triggering to routine scheduling of already settled analyses.

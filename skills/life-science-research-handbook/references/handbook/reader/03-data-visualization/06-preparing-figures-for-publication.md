@@ -6,37 +6,37 @@
 
 # Preparing figures for publication
 
-A figure can look clear on a large editing canvas and become difficult to read when it is reduced to a journal column. Assemble it at its intended publication width. Arrange panels around the comparisons readers need to make, then adjust labels, spacing and graphic weights at that size. [[1]](#ref-layout-wilke2019).
+Almost everyone has built a figure that looked crisp on a 27-inch monitor and then turned into unreadable microscopic dust once shrunk into a single journal column. The fix is simple: build the canvas at its actual publication width from the start, organize the panels around the comparisons readers need to make, and tune your labels, spacing, and line weights at that real size [[1]](#ref-layout-wilke2019).
 
 <a id="layout-dimensions"></a>
 
 ## Set the publication dimensions
 
-Check the journal’s figure widths before arranging panels. Set the canvas to its intended single-column or full-width size, and allow enough height for the content. At that size, you can judge whether labels remain legible and panels have enough space. [[10]](#ref-layout-froehlichsizing); [[1]](#ref-layout-wilke2019).
+Before you start arranging panels, look up your target journal’s single-column and full-width figure limits and set your artboard to that exact width, giving the height enough room for the content to breathe. Working at true scale lets you spot cramped labels and crowded panels immediately instead of discovering them at proof stage [[10]](#ref-layout-froehlichsizing).
 
-The complete figure canvas includes panels, labels, keys and margins. Within each plot, the data rectangle bounded by the axes can be substantially smaller. A sparse comparison with short labels may therefore need much less space than a plotting program’s default canvas. Final-size balance matters: readable text should accompany readable marks, rather than overwhelm a tiny plotting area. [[1]](#ref-layout-wilke2019).
+Keep in mind that the full figure canvas has to hold panels, axis titles, keys, and margins, so the actual data rectangle inside each plot is often much smaller than you’d guess. A clean three-group comparison with short labels rarely needs a sprawling default plotting canvas. What matters at final size is balance: crisp, readable text should sit beside readable marks rather than towering over a postage-stamp plotting area [[1]](#ref-layout-wilke2019).
 
-As a practical starting approach, try a compact data rectangle while keeping the intended final-size typography and line weights stable. Replot at the candidate dimensions rather than shrinking a finished graphic, which also shrinks its text. Shorter physical axes do not require narrower numerical limits or removal of observations. Check whether the changed aspect ratio alters the apparent slopes or shapes; retain matched geometry where panels depend on it for comparison. This approach combines the final-size and layout principles here; it does not prescribe a universal minimum panel size.
+A practical way to test how compact a panel can get is to try a smaller data rectangle while keeping your final-size font sizes and stroke weights locked. Always replot from code at the new dimensions rather than shrinking an already-exported graphic, which shrinks all the text along with it. Tighter physical axes don’t mean chopping off numerical ranges or dropping data points—just check whether changing the aspect ratio skews apparent slopes or shapes, and keep geometry matched across panels that readers compare side by side. (This is a practical layout strategy built from the principles in this chapter, not a rigid minimum-size rule.)
 
-For example, three groups with short names and sparse observations may fit comfortably in a small panel with 7 pt labels. Long condition names or dense paired trajectories may require more width, height or another arrangement even at the same text size. Stop compressing before points, intervals or curves become hard to distinguish. Labels that merely avoid touching are not sufficient evidence that a plot is readable.
+In practice, three groups with short names and a dozen points might look great in a compact panel with 6 pt labels, whereas long condition names or dense paired trajectories will need extra width, height, or a different layout at that exact same text size. Stop tightening before points, error bars, or curves start colliding—the fact that two labels technically don’t touch doesn’t mean anyone enjoys reading them.
 
 <a id="layout-order"></a>
 
 ## Arrange panels
 
-Sketch the panel arrangement before polishing individual plots. Include space for axis labels, panel letters, keys and annotations. A few rough alternatives make it easier to compare a row, a grid or a larger central panel with smaller supporting panels. [[2]](#ref-layout-wongpencil2012); [[3]](#ref-layout-wonglayout2011).
+It’s worth spending five minutes sketching the panel layout on paper before you polish a single plot, leaving real space for axis labels, panel letters, legends, and callouts. Throwing down two or three rough thumbnails makes it obvious whether your story reads better as a clean row, a tidy grid, or one anchor panel flanked by smaller supporting views [[2]](#ref-layout-wongpencil2012); [[3]](#ref-layout-wonglayout2011).
 
-Compare alternatives using the same data and intended reading size. Look first at what attracts attention: the relevant comparison should be easier to find than the grid, key or decoration. Remove unnecessary formatting variation, but keep useful summaries and explanatory labels. A restrained figure can still show rich evidence; restraint concerns how that evidence is organized and emphasized. [[9]](#ref-layout-rougier2014); [[1]](#ref-layout-wilke2019).
+When you compare those drafts using the same data at the same target print size, pay attention to where your eye lands first. Your main scientific comparison should win attention over grids, keys, or decorative borders. Stripping out gratuitous styling variation doesn’t mean stripping out evidence—a clean, restrained figure can still carry rich data as long as its visual hierarchy is deliberate [[9]](#ref-layout-rougier2014).
 
-Build that hierarchy from the scientific question. Choose a common-axis comparison when readers need to judge small numerical differences; separate views when several simultaneous encodings make them search for a combination of color, size and shape. In a process figure, keep an entity’s appearance consistent from one step to the next. Repeated labels, boxes and leaders can often be replaced by a shared heading, alignment or whitespace. Check after each simplification that the necessary identities, comparisons and sequence remain clear. [[9]](#ref-layout-rougier2014); [[4]](#ref-layout-wonggestalt2010).
+Let the scientific question drive that hierarchy. When readers need to judge fine numerical differences, put the series on a shared axis; when simultaneous color, size, and shape encodings turn into a decoding puzzle, split them into separate views. In a multi-step schematic, keep each molecule or sample looking identical from step to step. You can often sweep away redundant boxes, repeated labels, and leader lines simply by using a shared heading, clean alignment, and whitespace—just double-check after each cut that every identity, comparison, and sequence still reads effortlessly [[4]](#ref-layout-wonggestalt2010).
 
 <a id="layout-grouping"></a>
 
 ### Group comparisons
 
-Place panels that readers should compare beside one another. For a treatment comparison across several assays, give each assay a row and each condition a column. If the question instead concerns several measurements within each condition, group those measurements together. Use row and column headings to make the grouping clear. [[4]](#ref-layout-wonggestalt2010); [[1]](#ref-layout-wilke2019).
+Panels that readers need to compare belong right next to each other. If you’re comparing treatments across several assays, giving each assay its own row and each condition its own column lets the eye scan cleanly across. If the story is instead about how several readouts behave inside one condition, cluster those readouts together and let shared row and column headings announce the grouping [[4]](#ref-layout-wonggestalt2010).
 
-A figure can also explain a sequence: an experimental design, its results and a summary. Arrange these in a consistent reading order, usually left to right and then down. The layout need not reproduce the order in which experiments were performed. Give a complex plot or image enough room to be read; panels need not all have the same dimensions. [[3]](#ref-layout-wonglayout2011); [[9]](#ref-layout-rougier2014).
+When a figure walks through a narrative—say, experimental design, primary results, and a quantitative summary—lay the panels out in a steady reading order, usually left to right and top to bottom. You don’t have to mirror the chronological order in which you ran the experiments at the bench. And panels don’t all need to be identical squares: give a dense plot or micrograph the extra room it needs to be legible [[3]](#ref-layout-wonglayout2011).
 
 <a id="layout-grouping-example"></a>**Group the same panels in two ways**
 
@@ -44,15 +44,15 @@ A figure can also explain a sequence: an experimental design, its results and a 
 
 The same four schematic plots in two arrangements: A groups measurements within each condition; B places control and treated side by side for each measurement.
 
-Use B to compare treatment effects on each measurement; use A to examine response and recovery together within each condition.
+Layout B makes it effortless to compare control versus treated on each readout, whereas Layout A keeps response and recovery paired inside each condition.
 
 <a id="layout-space"></a>
 
 ### Allocate space
 
-Use alignment guides to line up panel edges and keep gaps consistent. Leave more space between distinct groups of panels than between panels belonging together. The spacing can show which panels belong together without enclosing every group in a box. [[5]](#ref-layout-wongspace2011).
+Clean alignment guides and consistent gutters make a multi-panel figure feel immediately organized. Leaving wider whitespace between distinct panel groups than between panels inside a group tells readers what belongs together without boxing everything into heavy frames [[5]](#ref-layout-wongspace2011).
 
-Allow for long labels and keys when deciding panel widths. If they become cramped, change the arrangement or give the figure more space before reducing the text. Preserve the proportions of images and exported plots when resizing them. Stretching one dimension changes the apparent shapes in images and slopes in plots. [[1]](#ref-layout-wilke2019); [[5]](#ref-layout-wongspace2011).
+Budget for long axis labels and legends when you divide up column widths. If text starts getting squeezed, rethink the arrangement or widen the figure rather than shrinking the font into illegibility. And never stretch an image or exported plot along one axis to make it fit a gap—non-uniform scaling warps microscopy shapes and distorts the slopes of curves [[1]](#ref-layout-wilke2019).
 
 <a id="layout-align"></a>
 
@@ -62,37 +62,37 @@ Allow for long labels and keys when deciding panel widths. If they become crampe
 
 ### Align plotting areas
 
-Align the plotting areas of comparable panels: their baselines, axis endpoints and tick positions. Aligning the outer edges of imported graphics may leave the actual axes offset because their label margins differ. Use the same axis lengths, ranges and ticks when readers need to compare magnitudes across panels. [[1]](#ref-layout-wilke2019); [[6]](#ref-layout-axes2013).
+Comparable panels should line up by their actual plotting frames—baselines, axis endpoints, and tick positions—not just the outer bounding boxes of the imported files, which shift whenever one plot has wider tick labels than its neighbor. Whenever readers are comparing magnitudes across panels, matching axis lengths, numerical ranges, and tick spacing keeps the visual comparison honest [[6]](#ref-layout-axes2013).
 
-Different ranges can help when the aim is to examine the shape of each response and their magnitudes differ greatly. In that case, show the scale on every panel and avoid a shared axis label that suggests a common range. Do not remove observations merely to make panels fit the same scale. [[1]](#ref-layout-wilke2019); [[9]](#ref-layout-rougier2014).
+Of course, if two responses differ by an order of magnitude and you’re really comparing curve *shapes*, separate vertical ranges can make sense. Just show the numerical scale clearly on every panel, skip any shared axis title that implies a common range, and never drop observations just to force panels onto the same scale [[1]](#ref-layout-wilke2019).
 
-Keep axes and grid lines lighter than the data, but visible. A few horizontal guides help readers compare heights across a wide plot; a reference line at zero or at no change may be more useful than a full grid. [[6]](#ref-layout-axes2013); [[1]](#ref-layout-wilke2019).
+Axes and grid lines should sit quietly behind the data while still staying crisp. A few subtle horizontal guides help readers trace heights across a wide figure, and a single reference line at zero or no-change often does more work than a full checkerboard grid [[6]](#ref-layout-axes2013).
 
-Use concise tick labels and put their common unit or multiplier in the axis title. Avoid repeating a long number prefix at every tick. For aligned panels with an identical scale, one clearly shared axis can replace repeated labels. Keep separate labels where there is any doubt about which scale applies. [[6]](#ref-layout-axes2013).
+Keep tick labels short and put the shared unit or multiplier in the axis title rather than repeating strings of zeros on every tick. When aligned panels share an identical scale, one clearly positioned axis can replace redundant labels—though if there’s any chance a reader might wonder which scale belongs to which panel, keep the individual labels [[6]](#ref-layout-axes2013).
 
 <a id="layout-labels"></a>
 
 ### Place labels and keys
 
-Give panel letters the same size, weight and position throughout the figure. Keep them distinct from the panel content without making them the most prominent marks. Short panel titles can identify an assay or condition; a row or column heading can replace repeated wording. [[1]](#ref-layout-wilke2019).
+Panel letters should share one consistent size, weight, and corner position across the whole figure—distinct enough to find instantly without overpowering the data. Short panel titles can identify an assay or condition, and shared row or column headers can replace repetitive wording [[1]](#ref-layout-wilke2019).
 
-In a densely labeled diagram, arrange labels around the graphic and use short leader lines where a label’s target would otherwise be ambiguous. Keep the leaders from crossing or covering important features. [[7]](#ref-layout-labels2013).
+On a crowded diagram, tuck labels neatly around the perimeter and use short, clean leader lines wherever a label’s target isn’t obvious, keeping leaders from crossing each other or running over key features [[7]](#ref-layout-labels2013).
 
-Keep group names and ordering consistent across panels. A color or symbol should identify the same group wherever it appears. Use one shared key when its entries mean the same thing everywhere; keep it near the panels it explains. Put the information needed to identify a curve or image on the figure, and the longer methodological explanation in the [figure legend](../04-writing-a-paper/03-methods-results-and-figure-legends.md#reporting-legends). [[1]](#ref-layout-wilke2019); [[9]](#ref-layout-rougier2014).
+Keep group names and their ordering identical from panel to panel, with each color or symbol meaning the exact same thing everywhere it appears. One shared key sitting right next to the panels it explains beats repeating identical legends four times. Put whatever readers need to identify a curve or micrograph right on the figure, and leave the full experimental explanation for the [figure legend](../04-writing-a-paper/03-methods-results-and-figure-legends.md#reporting-legends) [[9]](#ref-layout-rougier2014).
 
-For a small table within a figure, align text to the left and comparable numbers to the right or by their decimal points. Use consistent precision and put units in the headings. Space between columns and a rule beneath the header are often sufficient; subtle row shading can help readers follow a wide table. [[1]](#ref-layout-wilke2019).
+If you embed a small table inside a figure, left-align text columns and right-align numbers (or align them on the decimal point), using consistent decimal places with units tucked into the column headers. Generous column spacing and a clean rule under the header are usually all the structure you need, with optional faint row shading on wider tables [[1]](#ref-layout-wilke2019).
 
 <a id="layout-type"></a>
 
 ## Set text and graphic weights
 
-Use one typeface and a small set of sizes: one for ordinary labels and a distinct treatment for panel letters or headings. Reserve bold and italic for a clear purpose, including the scientific conventions for gene names and mathematical notation. When combining plots from different programs, standardize their typography after placing them at the intended size. [[8]](#ref-layout-wongtype2011); [[1]](#ref-layout-wilke2019).
+One clean sans-serif typeface and a tight, deliberate size hierarchy will carry almost any figure across both plots and diagrams: keep either one uniform size for all non-panel text, or at most two sizes (one for axis and panel titles, a slightly smaller one for ticks, keys, and dense annotations), paired with bold panel letters. Because manuscript labels sit in a narrow ~5–7 pt window, three or more text sizes—often left behind by plotting-library defaults or rescaled panels—look accidental rather than hierarchical. Reserve bold and italics inside panels for meaningful jobs like gene symbols and math notation, and standardize fonts and sizes across scripts and drawing tools at final scale [[8]](#ref-layout-wongtype2011); [[10]](#ref-layout-froehlichsizing).
 
-Judge text, symbols and line weights together. Large axis labels can dominate a plot whose data points are small and hard to see. Thick lines can obscure nearby observations; very thin ones can disappear on reduction. Check subscripts, superscripts, error-bar caps and dashed lines as well as the main labels. [[1]](#ref-layout-wilke2019); [[9]](#ref-layout-rougier2014).
+Typography, markers, and stroke widths work together as one visual system. Oversized axis titles can dwarf tiny scatter points, overly heavy lines can swallow nearby dots, and hairline strokes often vanish completely on print or PDF downsampling. It’s easy to overlook subscripts, superscripts, error-bar caps, and dashed lines, so inspect them right alongside the main labels [[1]](#ref-layout-wilke2019).
 
 <a id="layout-sizing-defaults"></a>**Practical starting settings**
 
-These are practical manuscript starting preferences, not universal legibility thresholds or journal requirements. Set them at the final publication size, then adjust for the typeface, mark density, reading medium and current destination specifications. A figure that remains difficult to read needs more space or less simultaneous detail even when it meets these numbers. [[10]](#ref-layout-froehlichsizing); [[1]](#ref-layout-wilke2019).
+Think of these as practical manuscript defaults rather than hard legibility rules or journal mandates. While written journal guides often allow up to 7–8 pt, published multi-panel figures usually sit closer to 5.5–6.5 pt. Apply these settings at final publication width, then tune for your typeface, data density, reading medium, and venue rules—a cramped figure still needs more space or less simultaneous detail even if every label clears the minimum [[10]](#ref-layout-froehlichsizing).
 
 <table>
 <colgroup>
@@ -107,8 +107,8 @@ These are practical manuscript starting preferences, not universal legibility th
 </thead>
 <tbody>
 <tr>
-<td>Ordinary labels, ticks and keys</td>
-<td>Arial or Helvetica, 7 pt; avoid text below 6 pt.</td>
+<td>Plot and diagram text</td>
+<td>Arial or Helvetica. <strong>1-size default:</strong> 6 pt everywhere (6.5 pt if spacious). <strong>2-size option:</strong> 6.5 pt titles and headers, 5.5 pt ticks, keys and annotations (or 7 and 6 pt if a venue strictly requires ≥ 6 pt). Never go below 5 pt.</td>
 </tr>
 <tr>
 <td>Panel letters</td>
@@ -135,41 +135,41 @@ These are practical manuscript starting preferences, not universal legibility th
 
 The same invented reporter trace at the same panel size. The upper plot retains text and marks from a larger graphic reduced by half; the lower plot is set for the displayed size.
 
-Set the plotting canvas to the required width before export, or account for the reduction when choosing sizes. If readable labels leave too little room for the data, enlarge the panel, rearrange the figure or split it. Judge this at reading size rather than zoomed in. [[1]](#ref-layout-wilke2019).
+Exporting plots at their actual target width—or deliberately scaling up fonts and strokes before reduction—prevents the shrunken-label trap shown above. If readable 6 pt labels leave almost no room for the data, that’s a layout signal: widen the panel, rearrange the grid, or split the figure, judging the fix at true reading size rather than zoomed to 300% [[1]](#ref-layout-wilke2019).
 
-Check the intended journal’s current figure instructions for permitted dimensions, type sizes and line weights. A slide usually needs larger text, stronger lines and fewer simultaneous details than a manuscript figure, because the audience sees it briefly and from a distance. Prepare a separate slide version where necessary. [[9]](#ref-layout-rougier2014).
+Always check your target journal’s current author guide for exact column widths, font minimums, and stroke limits. And don’t drop a dense manuscript figure straight onto a talk slide—an audience twenty feet away only gets thirty seconds to read it, so slide versions usually need bigger type, heavier lines, and fewer simultaneous panels [[9]](#ref-layout-rougier2014).
 
 <a id="layout-files"></a>
 
 ## Export and inspect
 
-Use a font with the required Greek and mathematical characters, and check for substitutions in the exported file. Keep RGB while designing unless the destination specifies otherwise; inspect any required color conversion before submission. [[10]](#ref-layout-froehlichsizing).
+Make sure your chosen font actually contains the Greek letters and math symbols you need, and inspect the exported file so nothing gets silently swapped for a fallback glyph or an empty box. Designing in RGB is fine unless a publisher specifically asks for CMYK—if you do have to convert color spaces, check the converted copy before uploading [[10]](#ref-layout-froehlichsizing).
 
 <a id="layout-formats"></a>
 
 ### Choose formats and resolution
 
-Keep plots, text and diagrams as vector elements when the destination accepts them. They can be resized without pixelating and remain easier to edit. Photographs and microscopy images remain raster images even when placed inside a PDF or SVG. A dense scatterplot may be easier to display as a raster layer with vector axes and labels. [[1]](#ref-layout-wilke2019).
+Line plots, text, and vector diagrams belong in vector formats (PDF, SVG, or EPS) whenever the journal allows them, so they stay razor-sharp at any zoom level and remain easy to revise. Photographs and micrographs stay raster pixels even when embedded inside a PDF or SVG. For a scatterplot with tens of thousands of points, a hybrid setup—rasterized data cloud paired with crisp vector axes and labels—keeps files fast and readable [[1]](#ref-layout-wilke2019).
 
-For raster export, use a lossless format such as PNG or TIFF for figures containing text, lines or sharp boundaries. JPEG compression can produce visible artifacts around these features. Saving a low-resolution screenshot as a PDF does not restore vector lines or recover image detail. [[1]](#ref-layout-wilke2019).
+When you export raster figures containing text, crisp lines, or sharp edges, stick to lossless PNG or TIFF. JPEG compression leaves fuzzy ringing artifacts around letters and thin strokes, and wrapping a low-resolution screenshot inside a PDF won’t magically turn it back into sharp vector artwork [[1]](#ref-layout-wilke2019).
 
-Keep an editable master and export submission copies from it. Where plots are produced by code, correct labels or data in that code and regenerate them. Use the assembly file for arrangement and annotation, rather than manually moving data points or redrawing results. Embed fonts when the format permits, and reopen the export to check for substituted characters, missing symbols or changed spacing. [[1]](#ref-layout-wilke2019); [[9]](#ref-layout-rougier2014).
+Always keep an editable master layout and export submission files from it. When plots come from scripts, fix typos or data changes in the code and regenerate the plot—use your layout program for alignment and annotations, never for nudging data points by hand. Embed fonts whenever the format allows, then reopen the finished export to catch missing symbols, font substitutions, or shifted text [[9]](#ref-layout-rougier2014).
 
 <a id="layout-resolution"></a>
 
-Raster resolution depends on the number of pixels and the size at which the image is placed. Calculate it from:
+Raster sharpness comes down to pixel count divided by physical print width:
 
 **Pixels needed = final width in inches × required pixels per inch.**
 
-For example, a 4-inch-wide raster figure requires 1,200 pixels across at 300 pixels per inch. Use the destination’s required resolution in this calculation. [[1]](#ref-layout-wilke2019).
+At a standard 300 pixels per inch, for example, a 4-inch-wide raster figure needs 1,200 pixels across—plug in whatever resolution your destination specifies [[1]](#ref-layout-wilke2019).
 
-Inspect transparency, gradients and any raster layers in the exported file. Retain the original images and editable figure when a journal requires a flattened submission copy. [[1]](#ref-layout-wilke2019); [[9]](#ref-layout-rougier2014).
+Double-check semi-transparent fills, gradients, and embedded raster layers in the final export, where software quirks love to hide. Even when a journal asks for a flattened TIFF or PDF, hang onto the raw images and editable master file for revisions [[9]](#ref-layout-rougier2014).
 
 <a id="layout-check"></a>
 
 ### Check the exported file
 
-Open the exported figure at its intended physical size, ideally also in the assembled manuscript. Inspect it closely for clipping, missing marks and raster artifacts, then return to normal reading size. Ask a colleague to identify the main comparison and explain the panels without your spoken guidance; revise any grouping or labels they misread. [[9]](#ref-layout-rougier2014); [[1]](#ref-layout-wilke2019).
+Open the final exported file at 100% physical print size—ideally dropped right into your compiled manuscript PDF. Zoom in briefly to hunt for clipped labels, vanished strokes, or compression artifacts, then zoom back out to real reading distance. Handing the finished figure to a colleague and asking them to name the main comparison without any verbal hints is still the quickest way to catch a confusing label or panel grouping before submission [[9]](#ref-layout-rougier2014).
 
 <a id="layout-checklist"></a>**Before submission**
 
@@ -207,4 +207,4 @@ Original teaching graphics; the reporter trace is invented.
 
 9. <a id="ref-layout-rougier2014"></a>[Rougier, N. P., Droettboom, M., & Bourne, P. E. (2014). **Ten Simple Rules for Better Figures.** *PLOS Computational Biology*, 10, e1003833.](https://doi.org/10.1371/journal.pcbi.1003833)
 
-10. <a id="ref-layout-froehlichsizing"></a>[Froehlich, J. (n.d.). **Research figures: practical formatting targets.** *Awesome Life Science Resources*, GitHub. Accessed September 18, 2026.](https://github.com/jjfroehlich/awesome-life-science-resources/blob/main/pages/figure-fonts-sizing.md)
+10. <a id="ref-layout-froehlichsizing"></a>[Froehlich, J. (n.d.). **Research figures: practical formatting targets.** *Awesome Life Science Resources*, GitHub. Accessed December 1, 2026.](https://github.com/jjfroehlich/awesome-life-science-resources/blob/main/pages/figure-fonts-sizing.md)

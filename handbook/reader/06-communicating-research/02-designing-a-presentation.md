@@ -6,17 +6,17 @@
 
 # Designing a presentation
 
-Before polishing individual slides, arrange the questions and results into a sequence your audience can follow. Work out what listeners need to understand before each experiment appears.
+It’s tempting to open slide software and start tweaking fonts and layouts right away, especially when a talk deadline is close. You’ll save yourself hours—and end up with a much clearer talk—if you first map out the sequence of questions and results so listeners always know what they need before the next experiment appears.
 
 <a id="slide-sequence"></a>
 
 ## Plan the sequence
 
-Write a short sentence for each main point and place the supporting results beneath it. Arrange these groups so that each result answers a question the audience already understands. Add the background and experimental design needed to interpret it. A research talk will often move from the biological problem through a few connected questions to the answer and its implications. A lab meeting about a proposed experiment may instead compare designs and end with a decision for discussion. [[1]](#ref-slide-nsestructure); [[2]](#ref-slide-broadslides).
+A good deck starts as an outline, not a set of slides. Jotting down one short sentence for each main point, with the supporting results grouped underneath, lets you arrange the talk so every experiment answers a question the room already understands—with just enough background and design detail to interpret it. Most research talks move from the biological puzzle through two or three linked questions to the answer and what it means, whereas a lab meeting on a proposed experiment might compare competing designs and end with a concrete decision for the group [[1]](#ref-slide-nsestructure); [[2]](#ref-slide-broadslides).
 
-Sketch each slide with a proposed title, its figure or diagram, and a note about what you will say. Paper, a whiteboard or an unformatted slide list all work. Then read the titles in order. If one finding does not lead clearly to the next question, add the missing explanation or rearrange the slides before working on their layout. [[4]](#ref-slide-duarte2008).
+Before you spend time on layout, try sketching each slide on paper, a whiteboard, or an unformatted outline: a working title, the figure or diagram it needs, and a quick note on what you’ll say. Then read just the titles in order. Whenever one finding doesn’t naturally prompt the next question, you’ve spotted a gap or a sequencing problem that’s ten times easier to fix now than after the slides are built [[4]](#ref-slide-duarte2008).
 
-The following four-slide sequence uses the fictional Brake study. It introduces the unfamiliar route before asking listeners to interpret the decisive experiments.
+The four-slide storyboard below uses the Brake study to show how an unfamiliar pathway can be introduced before asking listeners to interpret the decisive controls.
 
 <a id="slide-sequence-example"></a>**Example: a connected four-slide storyboard**
 
@@ -44,31 +44,31 @@ The following four-slide sequence uses the fictional Brake study. It introduces 
 
 **Spoken transition:** “So Brake uses an RNA template to make the gene for a defence protein. The genetic tests establish the protein’s role, but we still do not know its molecular target.”
 
-The third slide can use the quantitative plot below. The fourth needs the translation-disruption and restoration results: the three-condition culture plot alone cannot establish the protein’s role.
+The third slide can use the quantitative plot below. The fourth needs the translation-disruption and restoration results, since the three-condition culture plot alone cannot establish the protein’s role.
 
-Decide which details belong in the main talk and which can be reserved for questions. A control that distinguishes two explanations belongs with the result it supports; an extended protocol can usually wait unless the method itself is under discussion. End with the answer or current status of the opening question and its significance. A conclusion display can support questions, with acknowledgments preceding or alongside it; another endpoint can fit the session, provided credit and consequential limitations survive. [[1]](#ref-slide-nsestructure); [[3]](#ref-slide-naegle2021).
+Early on, it also pays to separate what belongs in the main deck from what can wait in backup slides. Any control that distinguishes two competing explanations belongs right beside the result it supports, while an extended protocol can usually sit in reserve unless the method itself is what you’re there to discuss. At the end, come back to the opening question with your supported answer or current status and why it matters. Leaving a clear conclusion slide up during Q&A (with acknowledgments just before or right alongside it) gives people something useful to look at while they frame questions, though other endings work fine as long as credit and key limitations don’t get dropped [[1]](#ref-slide-nsestructure); [[3]](#ref-slide-naegle2021).
 
-Allow more time for an unfamiliar experiment than for a short transition. A fixed slides-per-minute target is unreliable when some slides build a diagram and others contain several comparisons. Determine the length by [rehearsing the explanation aloud](03-delivering-a-talk-and-answering-questions.md#delivery-rehearse). [[5]](#ref-slide-reynolds2012); [[1]](#ref-slide-nsestructure).
+Be careful with the old “one slide per minute” rule of thumb. It falls apart as soon as one slide builds a schematic in three steps while another carries a dense quantitative comparison. Unfamiliar experiments simply take longer to explain than quick transitions, so the only reliable way to judge your length is by [rehearsing the explanation aloud](03-delivering-a-talk-and-answering-questions.md#delivery-rehearse) [[5]](#ref-slide-reynolds2012).
 
 <a id="slide-message"></a>
 
 ## Give each slide a clear message
 
-For a findings slide, a title stating the supported result tells listeners what to look for. “Brake reduces the yield of infectious phage A” gives more direction than “Phage restriction assay.” A question can introduce a test or an unresolved choice; a concise topic can identify a technical view whose purpose is already clear. Choose the title for that task, keep it readable and check that its strength matches the evidence below it. An association must not become a causal finding to make a stronger headline. [[3]](#ref-slide-naegle2021); [[2]](#ref-slide-broadslides).
+When a slide presents a result, a title that states the actual finding immediately tells the room what to look for. “Brake reduces the yield of infectious phage A” does far more work than “Phage restriction assay.” A question works well when you’re introducing a test or an open choice, and a brief topic label is fine for a technical view whose purpose is already obvious. Whatever you choose, make sure the headline never outruns the data beneath it—an association shouldn’t get upgraded into a causal claim just to sound punchier [[3]](#ref-slide-naegle2021); [[2]](#ref-slide-broadslides).
 
-Choose the slide’s function before deciding how much it should contain. A findings slide can develop one main claim through two related plots, an image and its quantification, or a schematic beside the result. An overview or status display may retain several explicit questions when seeing them together helps the discussion. Split independent material when one point crowds another or makes its evidence hard to inspect. Keep plots together when listeners need to compare them directly. [[3]](#ref-slide-naegle2021).
+How much belongs on one slide depends on what the slide is doing. A findings slide can comfortably support one main claim with two paired plots, a microscopy image next to its quantification, or a small schematic alongside the data. An overview or progress slide might deliberately list several open questions together when seeing them side by side helps the discussion. If two independent points start crowding each other or shrinking the evidence, split them across slides. On the other hand, if listeners have to compare two plots directly, keep them on the same slide so they aren’t forced to rely on memory [[3]](#ref-slide-naegle2021).
 
-Write extended spoken explanation in your notes. On the slide, retain the identification, labels and brief annotations that help people interpret the visual. Replace a paragraph describing an experimental sequence with a diagram when the sequence is easier to see than to read. Short text can still be the best choice for a definition, a question or a small set of alternatives; a necessary passage needs time to be read, and a decorative image adds little. [[3]](#ref-slide-naegle2021); [[4]](#ref-slide-duarte2008).
+Most people put far too much prose on their slides because they’re using the screen as a teleprompter. Your fuller spoken explanation belongs in presenter notes, leaving the slide with just the labels, identifiers, and brief callouts that help listeners read the visual. When you catch yourself writing a paragraph to describe an experimental workflow, a simple diagram is almost always faster to follow. Short text still earns its keep for a key definition, a central question, or a compact list of alternatives—just remember that people need a moment to read any text you put up, and decorative clip art rarely helps [[3]](#ref-slide-naegle2021); [[4]](#ref-slide-duarte2008).
 
 <a id="slide-evidence"></a>
 
 ## Adapt figures for live viewing
 
-Prepare a presentation version of a manuscript figure. Select the relevant panels, enlarge the labels and place brief explanations beside the features you will discuss. Keep the units, controls, observations and uncertainty needed to assess the claim. If these cannot fit legibly, spread the explanation across slides rather than shrinking the complete publication figure. [[2]](#ref-slide-broadslides); [[4]](#ref-slide-duarte2008).
+Manuscript figures are built to be studied at arm’s length on a page, not decoded in thirty seconds from the back of a seminar room. Make a dedicated presentation version: pull out only the panels you’re actually going to discuss, enlarge the axis labels, and put short callouts right next to the features that matter. You still need the units, controls, individual observations, and uncertainty that make the claim interpretable. If all of that won’t fit legibly on one slide, spread the figure across two slides rather than shrinking the whole publication panel to fit [[2]](#ref-slide-broadslides); [[4]](#ref-slide-duarte2008).
 
-For an unfamiliar assay or display, first explain the experimental comparison and how to read the result. A small schematic or an illustration of the expected patterns can help. Distinguish predictions from measurements. For a familiar plot, a brief spoken orientation to the conditions and axes may be enough. [[2]](#ref-slide-broadslides).
+If your audience hasn’t seen an assay or plot type before, spend a few seconds orienting them to the comparison and how to read it before jumping to the punchline. A small schematic or a sketch of what different outcomes would look like can do wonders—just keep predicted patterns visually distinct from actual measurements. For a plot everyone in the room already knows, a quick spoken walkthrough of the conditions and axes is plenty [[2]](#ref-slide-broadslides).
 
-The following slides use the fictional Brake study, inspired by Tang and colleagues (2024) [[6]](#ref-slide-tang2024). Brake is a bacterial defence system containing a reverse transcriptase. The experiment compares the infectious yield of phage A from cultures carrying an empty vector, intact Brake or Brake with an inactive reverse transcriptase.
+The example below continues the Brake study, inspired by Tang and colleagues (2024) [[6]](#ref-slide-tang2024). Here, the experiment compares the infectious yield of phage A from cultures carrying an empty vector, intact Brake, or Brake with an inactive reverse transcriptase.
 
 <a id="slide-figure-example"></a>**Example: turning a manuscript result into a slide**
 
@@ -80,35 +80,35 @@ A draft slide with a method-based title, a small three-condition graph and a man
 
 The revised slide enlarges the same observations and states the finding in the title. The annotation reports a 79-fold reduction in infectious phage A yield versus empty vector (95% CI: 55–116 fold).
 
-Both slides retain all observations, day matching and the inactive-enzyme control. The revised slide gives more space to the comparison and replaces the paragraph with labels. The presenter can explain how the cultures were assayed while listeners inspect the result. The control remains visible, although the numerical estimate refers specifically to Brake versus empty vector.
+Both slides keep every observation, the day-by-day matching, and the inactive-enzyme control. The revised slide hands the visual space back to the data and swaps the dense paragraph for direct labels, so the speaker can explain the assay aloud while the room inspects the result. The control stays clearly visible even though the numerical estimate specifically compares intact Brake with the empty vector.
 
 Original teaching figure; all plotted values are illustrative.
 
-Highlight the condition or region you are discussing while keeping the other evidence visible. Across slides, preserve condition colors, axis limits and plot positions when viewers need to compare results. If a scale changes, make the change explicit. [[4]](#ref-slide-duarte2008).
+When you’re walking through one condition or region of a dense plot, subtle highlighting draws the eye without hiding the rest of the evidence. Across consecutive slides, keeping condition colors, axis limits, and plot positions locked in place lets viewers compare results effortlessly—and if a scale has to change, flag it explicitly so nobody misreads the jump [[4]](#ref-slide-duarte2008).
 
 <a id="slide-readability"></a>
 
 ## Make the slide readable
 
-Build a simple layout with a consistent title position, generous margins and aligned visual elements. Put labels next to what they describe and separate unrelated groups with space. Give the central figure most of the slide rather than squeezing it between a large institutional banner and a long caption. [[4]](#ref-slide-duarte2008).
+Clean layout is mostly about removing friction. Consistent title placement, generous margins, and neatly aligned elements let listeners focus on the science instead of hunting for where to look next. Labels work best right beside the feature they describe, with whitespace separating unrelated groups, and the main figure should claim most of the canvas rather than getting squeezed between an oversized institutional banner and a three-line caption [[4]](#ref-slide-duarte2008).
 
-Check the smallest essential label at the size and distance the audience will see it. A graph that is readable on your laptop may fail on a projector or in a shared screen. Increase the figure and its labels together; enlarging the title alone does not help. If the slide is still crowded, remove a secondary point or split the explanation. [[3]](#ref-slide-naegle2021).
+The real readability test is the smallest essential label viewed at actual room distance. A plot that looks crisp on a laptop screen twelve inches from your face often turns into illegible fuzz on a dim lecture-hall projector or a compressed video call. When something looks tight, scale the figure and its labels up together—bumping the slide title up to 36 point won’t save an 8-point axis. If the slide still feels cramped, drop a secondary point or split the story across two slides [[3]](#ref-slide-naegle2021).
 
-Use strong text–background contrast and consistent sizes for titles, labels and annotations. Pair color with labels, symbols or line styles so that viewers can distinguish conditions with poor projection or differences in color vision. Avoid placing text directly over a photograph; put it on a solid background if the image interferes with reading. For ways to distinguish groups without relying on color alone, see [Color, symbols and accessibility](../03-data-visualization/03-color-symbols-and-accessibility.md#color-chapter). [[3]](#ref-slide-naegle2021).
+Strong contrast between text and background and consistent type sizes across titles, labels, and annotations go a long way in poor lighting. Pairing color with direct labels, distinct symbols, or line styles also protects your talk against washed-out projectors and differences in color vision. Text laid straight over a photograph or micrograph is notoriously hard to read, so tuck it onto a solid background whenever the image gets busy. For more on encoding groups without relying on color alone, see [Color, symbols and accessibility](../03-data-visualization/03-color-symbols-and-accessibility.md#color-chapter) [[3]](#ref-slide-naegle2021).
 
 <a id="slide-builds"></a>
 
 ## Use builds and prepare the shared version
 
-Reveal a complex diagram in stages when you need to explain its parts in sequence. Keep existing elements in place as new ones appear, and explain a change of identity, state or time. A few duplicate slides with additional labels or arrows can be easier to edit and export than a complicated animation. Check every copy after a revision so that an old label or value does not reappear. For a comparison that requires simultaneous inspection, show both alternatives together; a staged introduction can end with the complete comparison. [[3]](#ref-slide-naegle2021); [[4]](#ref-slide-duarte2008).
+Stepping through a complex diagram in stages can keep listeners from feeling overwhelmed, as long as earlier pieces stay anchored in place while new ones appear and you narrate any change in state, identity, or time. In practice, three or four duplicate slides with added labels or arrows are often much easier to edit—and far safer to export to PDF—than a fragile chain of click animations. Just double-check every duplicate after last-minute edits so an outdated label or number doesn’t sneak back in. And when viewers need to compare two alternatives directly, show them side by side (a staged build can always finish on the full comparison) [[3]](#ref-slide-naegle2021); [[4]](#ref-slide-duarte2008).
 
-Use video or animation when motion, timing or a change in state is part of the explanation. Plan where to pause and what to point out. Keep a still image or short sequence that supports the explanation if playback fails, and test the exported deck as well as the editable file. [[3]](#ref-slide-naegle2021).
+Videos and animations earn their spot when motion, timing, or a transition in state is part of the biology you’re explaining. Decide ahead of time where you’ll pause and what you’ll point out, keep a still frame or short image sequence ready in case playback stalls on the venue machine, and test the exported deck alongside your editable file [[3]](#ref-slide-naegle2021).
 
-Credit published figures and ideas on the slide where they appear, and identify collaborators’ contributions. A compact author–year reference can point to full details in the notes or reference slides; retain any required image credit. Credit alone does not establish reuse permission. For unpublished work, agree with collaborators what can be shown and shared. [[3]](#ref-slide-naegle2021).
+Credit published figures, ideas, and collaborators’ contributions right on the slide where they appear. A compact author–year tag can point to full details in your notes or a closing reference slide, while preserving any required image credit—keeping in mind that attribution alone doesn’t grant permission to reuse copyrighted artwork. If you’re showing unpublished work, align with your collaborators beforehand on what can be projected and what can be circulated afterward [[3]](#ref-slide-naegle2021).
 
-If people will read the deck afterward, add the explanations they would otherwise hear from you in notes or a companion document. Check that the shared file includes those notes or explanations, and that diagrams revealed in stages can still be followed in the exported format. [[5]](#ref-slide-reynolds2012); [[3]](#ref-slide-naegle2021).
+If people are going to read the deck on their own later, a minimalist visual slide can turn cryptic without your voiceover. Putting the spoken context into slide notes or a short companion handout fixes that—just verify that your exported file actually includes the notes and that any staged diagrams still make sense as static pages [[5]](#ref-slide-reynolds2012).
 
-Before rehearsal, review the sequence in slide-sorter view. Then display the slides at presentation size to check small labels and crowded figures.
+Right before you start rehearsing, scan the whole deck in slide-sorter view to check the visual pacing, then flip through it full screen to catch tiny labels or cramped figures while they’re still easy to fix.
 
 <a id="slide-references"></a>
 

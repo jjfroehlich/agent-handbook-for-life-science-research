@@ -1,75 +1,57 @@
 # Abstracts
 
-Use this when the user is drafting, compressing, diagnosing, or revising an abstract or brief paper summary.
-
-## The job of this topic
-
-An abstract lets readers recognize the contribution and understand the evidence without the full paper. Supply the context, purpose, approach, findings and meaning needed for that task. These jobs can share sentences; an established theme can supply the opening, and a substantive finding can supply the ending. Do not invent a gap or add an impact claim merely to complete a pattern.
+Use when drafting, compressing, diagnosing, or revising an abstract or brief summary. Supply context, purpose, approach, findings, and meaning so readers can assess the contribution without the full paper—combining jobs naturally, without inventing a gap or impact claim to fill a template.
 
 ## Default workflow
 
-1. Use supplied constraints and identify the actual contribution and audience. Ask about a missing limit or format only when it changes the requested work. Local copyediting need not become a full structural review.
-2. For structural revision, identify what the reader cannot yet recover and what repeats. Sentence/job annotation can help diagnose a tangled draft; keep it optional and internal unless requested.
-3. Order the necessary context and evidence so the contribution is understandable. Explain an unfamiliar approach before its result; combine familiar methods with findings when that is clearer. A completed study needs its actual result, not only its objective. Label incomplete work accurately.
-4. Compress repeated setup and secondary detail before deleting method identity, the measured quantity, comparator or a qualification that changes the conclusion. Use only supplied findings and validation.
-5. Read the result independently of the title, then compare it with the final paper. Check terminology, scope, evidence and the actual destination's requirements.
+1. **Confirm constraints & audience**: use supplied limits, format, and contribution; ask about missing limits only if they change the work. Keep local copyedits local.
+2. **Diagnose gaps**: spot unrecoverable claims and repetition (sentence-job annotation is optional/internal).
+3. **Order for comprehension**: explain unfamiliar approaches before results; pair familiar methods with findings when clearer. Completed studies state actual results, not just objectives; label incomplete work accurately.
+4. **Compress safely**: cut repeated setup/secondary detail before method identity, measured quantity, comparator, or conclusion-changing limits. Use supplied findings/validation only.
+5. **Verify standalone**: read without title; check terminology, scope, evidence, and venue rules against the paper.
 
 ## Decision rules
 
-- Test a generic opening by temporarily removing it. Cut or sharpen it if understanding is unchanged; retain it when it supplies context the intended reader needs. A long opening can be useful, and a reusable field fact is not automatically irrelevant.
-- For a method, tool, dataset or resource, explain what it is, its distinctive capability and its name when supplied. Report demonstrations or benchmarks actually performed; do not manufacture comparative performance. If biological observations merely demonstrate a method, emphasize the capability. If they are a substantial second contribution, retain their findings and evidence rather than treating them as expendable detail.
-- Preserve important method, system and comparison terms. Explain an essential technical term's function or use a familiar equivalent only when it means the same thing. An unfamiliar abbreviation is not a substitute for explanation.
-- Give quantities with their comparator and conditions when they help identify the contribution. Preserve a limitation whose omission would misrepresent the answer. More numbers are not automatically more informative.
-- Replace unsupported impact language with the demonstrated contribution. If the final result already explains what was learned, a separate “so what” sentence may only repeat it. A possible use must remain prospective.
-- Follow actual structured headings and counting rules. Broad-to-specific-to-broad organization is a useful option for broad audiences, not a universal sequence. Archived examples and provisional drafting budgets do not establish current journal limits.
+- **Generic opening** -> test by temporary removal; cut/sharpen if understanding holds, keep if readers need that context (long/familiar openings aren't automatically expendable).
+- **Method, tool, dataset, or resource** -> state what it is, capability, supplied name, and actual demos/benchmarks (never manufacture comparisons). Emphasize capability if biology is only a demo; retain biological findings/evidence if they are a substantial second contribution.
+- **Technical terms** -> keep key method, system, and comparison terms; explain essential terms functionally or use an exact familiar equivalent (unfamiliar abbreviation ≠ explanation).
+- **Numbers & limits** -> include quantities with comparator/conditions when clarifying the contribution, plus limits whose omission misrepresents the answer (more numbers ≠ better).
+- **Impact claims** -> replace unsupported impact with demonstrated contribution; drop redundant "so what" if the final result already states what was learned; keep possible uses prospective.
+- **Structure & limits** -> follow actual venue headings/counting rules. Broad-to-specific-to-broad is optional for broad audiences; archived examples and drafting budgets ≠ current limits.
 
 ## Variants and edge cases
 
-- For a very short abstract, combine functions and preserve what makes the contribution assessable; do not enforce a sentence quota or sacrifice the finding to a closing slogan.
-- A specialist audience may need a precise technical opening; a broader audience may need more context and functional explanation. Neither needs a generic claim about the importance of all biology.
-- A review or thesis abstract should convey its actual synthesis or combined contribution. It need not imitate an experimental paper's method/result sequence.
-- Standalone abstracts usually avoid dependencies on figures or a separate bibliography. Check actual venue exceptions and define necessary abbreviations independently of their definition in the paper.
+- **Very short abstracts**: combine functions and keep assessable evidence; never enforce sentence quotas or trade findings for a slogan.
+- **Specialist vs. broad audience**: specialists may need a technical opening; broad readers need context/functional explanation—neither needs generic claims about all biology.
+- **Review/thesis abstracts**: convey actual synthesis or combined contribution rather than imitating an experimental sequence.
+- **Standalone abstracts**: avoid figure/bibliography dependencies unless permitted; define abbreviations independently.
 
 ## Anti-patterns
 
-- Filling a template with an invented gap, benchmark or benefit.
-- Treating every methods paper as exclusively methodological.
-- Removing necessary context because the opening is long or familiar.
-- Listing activities instead of the completed work's contribution.
-- Claiming that a shorter abstract or particular wording guarantees citations, acceptance or reader understanding.
+- Invented gaps, benchmarks, or benefits to fill a template; treating every methods paper as exclusively methodological; cutting needed context just because an opening is long/familiar; listing activities instead of results; claiming shorter abstracts or specific phrasing guarantee citations, acceptance, or comprehension.
 
 ## Diagnostic questions
 
-Use only questions relevant to the requested edit: Can the reader identify the contribution and why it matters? Is enough approach/evidence present to understand it? Does compression preserve the comparison and its limits? Does the abstract make sense without the title? An optional outside reader can expose unfamiliar terms; do not claim that comprehension testing occurred unless it did.
+- Are contribution, importance, and approach/evidence clear?
+- Does compression keep comparator and key limits? Does it stand alone without the title?
+- Would an outside reader flag unfamiliar terms? *(Never claim comprehension testing occurred unless it did.)*
 
 ## Output patterns / mini-templates
 
-Return the requested rewrite. When useful, add a short note identifying a consequential missing fact or a change in claim strength. A structural diagnosis can use `reader need -> missing or repeated information -> revision`; it need not produce labels for every sentence. Any draft scaffold is provisional, not a source of facts.
+- Return the rewrite + brief note on missing facts or claim-strength shifts.
+- **Diagnosis**: `reader need -> missing/repeated info -> revision` *(scaffolds are provisional, not fact sources).*
 
 ## Examples
 
-Each pair below is a fictional teaching case. Use the fixed facts stated for that pair; the sparse before sentences alone do not establish the added gap, design or outcome. If equivalent facts are absent from a user's material, preserve the known text and mark missing details.
+*Fictional supplied facts; if absent in a user's draft, keep known text and flag missing details.*
 
-Fixed facts: cell-type resolution of early developmental enhancer changes is unresolved; the study profiles enhancer-linked transcription across staged samples and finds recurrent regulatory shifts at early lineage transitions.
+- **Experimental** *(early developmental enhancer resolution unclear; staged profiling finds recurrent shifts at lineage transitions)*:
+  `Many studies have investigated gene regulation in development. We used sequencing to examine enhancer activity.` -> `How enhancer activity changes across early development remains unclear at cell-type resolution. Profiling enhancer-linked transcription across staged samples revealed recurrent regulatory shifts at early lineage transitions.`
+- **Method** *(CellMark: intensity cues + shape priors; 3 dense-microscopy benchmarks show improved instance recovery, preserved cell-size estimates)*:
+  `Here we present a new computational method and show that it works better than existing tools.` -> `CellMark combines local intensity cues with shape priors to segment touching cells, improving instance recovery while preserving cell-size estimates across three dense-microscopy benchmarks.` *(Image demo only -> drop "improving"; central biological finding -> retain rather than forcing a method-only budget.)*
+- **Associational** *(vaccine-response transcriptional changes unclear; pre/post immune transcriptomes in younger vs. older adults show pre-existing inflammatory program predicted weaker response; association only)*:
+  `This study investigated immune aging using transcriptomics and found many changes.` -> `Which transcriptional changes precede age-related loss of vaccine responsiveness remains unclear. Pre- and post-vaccination immune transcriptomes in younger and older adults showed a pre-existing inflammatory program predicted weaker response, identifying an early molecular state associated with reduced vaccine responsiveness in aging.`
 
-Before: `Many studies have investigated gene regulation in development. We used sequencing to examine enhancer activity.`
+## When not to apply
 
-After: `How enhancer activity changes across early development remains difficult to resolve at cell-type resolution. We profiled enhancer-linked transcription across staged samples and found recurrent regulatory shifts at early lineage transitions.`
-
-Fixed facts: CellMark combines local intensity cues with shape priors to segment touching cells; three benchmark datasets show improved instance recovery and preserved cell-size estimates in dense microscopy images.
-
-Before: `Here we present a new computational method and show that it works better than existing tools.`
-
-After: `CellMark combines local intensity cues with shape priors to segment touching cells. Across three benchmark datasets of dense microscopy images, CellMark improved instance recovery while preserving cell-size estimates.`
-
-Changed condition: if the supplied work only demonstrates CellMark on images and provides no comparative benchmark, describe that demonstration and omit comparative claims such as “improved.” If a separately supported biological finding is also a central contribution, retain its result and comparison rather than applying a method-only word allocation. Neither change permits inventing the missing evaluation or biological result.
-
-Fixed facts: the unresolved question concerns transcriptional changes before age-related loss of vaccine responsiveness; immune-cell transcriptomes were profiled before and after vaccination in younger and older adults; a pre-existing inflammatory program predicted weaker response. The design supports association.
-
-Before: `This study investigated immune aging using transcriptomics and found many changes.`
-
-After: `Which transcriptional changes precede age-related loss of vaccine responsiveness remains unclear. We profiled immune-cell transcriptomes before and after vaccination in younger and older adults and found that a pre-existing inflammatory program predicted weaker response. These results identify an early molecular state associated with reduced vaccine responsiveness in aging.`
-
-## When not to apply this
-
-Do not use this as the main playbook for full introductions, discussions, or figure legends; route those sections to their own reference files.
+Route full introductions, discussions, or figure legends to their own reference files.

@@ -4,51 +4,55 @@
 
 # Agent Handbook and Skills for Life Science Research
 
-Scientific reasoning and professional practice in life science research for agents! Based on a collection of **317 sources**, inspired by [awesome-life-science-resources](https://github.com/jjfroehlich/awesome-life-science-resources). The handbook covers explanations, examples, and references, while the skills apply these principles. 
+A 48-chapter handbook and 10 portable agent skills for everyday research practice. Synthesized from 348 sources and inspired by [awesome-life-science-resources](https://github.com/jjfroehlich/awesome-life-science-resources). The handbook provides explanations, examples, and references; the skills apply them inside your agent system. 
 
-## Handbook
+Read the handbook: [HTML](https://jjfroehlich.github.io/agent-handbook-for-life-science-research/handbook/) · [PDF](handbook/life-science-research-handbook.pdf) · [Install the skills](#install-and-use)
 
-Due to slop it might be hard to read for humans, here available as [HTML](https://jjfroehlich.github.io/agent-handbook-for-life-science-research/handbook/) or [PDF](handbook/life-science-research-handbook.pdf). 
+## Skills and handbook coverage
 
-## Skills
+The 10-part handbook and the task skills below cover the same core stages of a research project:
 
 | Skill | Used for |
 | --- | --- |
-| `career-development` | Explore career options, choose advisors and research environments, and prepare applications, CVs and interviews. |
-| `data-visualization-and-figures` | Choose suitable plots, communicate uncertainty, and improve scientific images and figure layouts. |
-| `grant-writing` | Choose funding opportunities, develop proposals and budgets, and prepare for funding interviews. |
-| `literature-reading-and-synthesis` | Read papers critically, assess their evidence, and compare findings across studies. |
-| `mentoring-management-and-lab-culture` | Improve mentoring, delegation, lab policies, feedback and collaboration within research groups. |
-| `publishing-and-peer-review` | Choose journals, prepare submissions, review manuscripts and respond to reviewers. |
-| `research-strategy-and-project-design` | Develop research questions, hypotheses and experimental designs, and decide how projects should proceed. |
-| `scientific-communication` | Prepare scientific talks, slides, posters, chalk talks and explanations for different audiences. |
-| `scientific-feedback` | Get an integrated critique of a manuscript, presentation, proposal, figure or lab policy. |
-| `scientific-writing` | Plan, draft and revise papers, thesis chapters, abstracts and figure captions. |
-| `life-science-research-handbook` | Handbook reference for the other skills, with automatic triggering disabled where supported. |
+| [`research-strategy-and-project-design`](skills/research-strategy-and-project-design/SKILL.md) | Develop research questions, hypotheses, and experimental designs, and set go/no-go criteria. |
+| [`literature-reading-and-synthesis`](skills/literature-reading-and-synthesis/SKILL.md) | Read papers critically, evaluate evidence, and compare findings across studies. |
+| [`data-visualization-and-figures`](skills/data-visualization-and-figures/SKILL.md) | Choose plots, show uncertainty, and improve scientific images and multi-panel figures. |
+| [`scientific-writing`](skills/scientific-writing/SKILL.md) | Plan, draft, and revise manuscripts, thesis chapters, abstracts, and figure legends. |
+| [`scientific-communication`](skills/scientific-communication/SKILL.md) | Prepare talks, slides, posters, chalk talks, and explanations for varied audiences. |
+| [`grant-writing`](skills/grant-writing/SKILL.md) | Select funding schemes, draft Specific Aims and budgets, and prepare for interviews. |
+| [`publishing-and-peer-review`](skills/publishing-and-peer-review/SKILL.md) | Choose journals, prepare submissions, review papers, and draft reviewer rebuttals. |
+| [`career-development`](skills/career-development/SKILL.md) | Compare career paths, advisors, and labs, and refine CVs, applications, and interviews. |
+| [`mentoring-management-and-lab-culture`](skills/mentoring-management-and-lab-culture/SKILL.md) | Improve mentoring, delegation, lab policies, feedback, and team collaboration. |
+| [`scientific-feedback`](skills/scientific-feedback/SKILL.md) | Get an integrated critique of a manuscript, talk, poster, grant proposal, or lab policy. |
+| [`life-science-research-handbook`](skills/life-science-research-handbook/SKILL.md) | Local handbook reference consulted by the task skills (auto-triggering disabled where supported). |
 
+## Install and use
 
-## How to Install
+Ask your agent to install the repository directly:
 
-Give your agent the repository link and let it install. For example `Please install the skills at https://github.com/jjfroehlich/agent-handbook-for-life-science-research`. Alternatively, copy one or more folders from `skills/` into your agent's skill directory. Skills are portable across different agent systems.
+```text
+Please install the skills from https://github.com/jjfroehlich/agent-handbook-for-life-science-research
+```
 
-## How to Use 
+Alternatively, copy one or more folders from `skills/` into your agent's skill directory. Once installed, the task skills trigger automatically when you ask for help, for example:
 
-The skills should be triggered automatically in the right conditions. Just ask for advice on anything related to the above topics.
-
-## Related Work
-Some existing skills also cover research workflows or scientific writing: [Imbad0202 academic research skills](https://github.com/Imbad0202/academic-research-skills), [K-Dense-AI science-superpowers](https://github.com/K-Dense-AI/science-superpowers), [John Kitchin research skills](https://github.com/jkitchin/skillz/tree/main/skills/research), and [K-Dense-AI scientific writer](https://github.com/K-Dense-AI/claude-scientific-writer/tree/main). Many others focus on bioinformatics: [GPTomics bioSkills](https://github.com/GPTomics/bioSkills), [ClawBio skills](https://github.com/ClawBio/ClawBio/tree/main/skills), [Google Deepmind science-skills](https://github.com/google-deepmind/science-skills), and [K-Dense-AI scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills). 
-
+- *"Critique my Specific Aims page before NIH submission and flag weak hypotheses."*
+- *"Suggest a clearer plot for these nested mouse-and-cell replicate measurements."*
+- *"Help me structure a point-by-point response to Reviewer 2's concern about controls."*
 
 ## Limitations
 
-- This handbook and the skills are experimental. I am unsure if they are useful, useless or harmful.
-- The synthesis process can miss context or overgeneralize from the source material.
-- Cannot replace advice from human experts.
+- The handbook and skills are experimental; treat them as a starting point only.
+- Might have missing context or overgeneralized advice.
+- Cannot replace advice from mentors, collaborators, and domain experts.
 
+## Related work
 
-## Repository Layout
+Other skill collections cover research workflows or scientific writing—including [Imbad0202 academic research skills](https://github.com/Imbad0202/academic-research-skills), [K-Dense-AI science-superpowers](https://github.com/K-Dense-AI/science-superpowers), [John Kitchin research skills](https://github.com/jkitchin/skillz/tree/main/skills/research), and [K-Dense-AI scientific writer](https://github.com/K-Dense-AI/claude-scientific-writer/tree/main). Bioinformatics-focused collections include [GPTomics bioSkills](https://github.com/GPTomics/bioSkills), [ClawBio skills](https://github.com/ClawBio/ClawBio/tree/main/skills), [Google DeepMind science-skills](https://github.com/google-deepmind/science-skills), and [K-Dense-AI scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills).
 
-Each skill is a self-contained folder with a `SKILL.md` entry point plus supporting references, checklists, and examples. `SKILL.md` defines when the skill should trigger, how the agent should work, which reference files to open, or what output formats to use. 
+## Repository layout
+
+Each skill is a self-contained folder with a `SKILL.md` entry point plus supporting references, checklists, and examples.
 
 ```text
 README.md
@@ -61,17 +65,16 @@ handbook/                             # Reading edition; can be served online
   reader/                             # Agent-readable Markdown chapters
   ...                                 # HTML chapters and supporting assets
 skills/
-  <task-skill>/                        # Ten task skills
+  <task-skill>/                       # Ten task skills
     SKILL.md
     references/
     checklists/
     examples/
-  life-science-research-handbook/     # "Skill" that works as a reference package
+  life-science-research-handbook/     # Local reference package for the task skills
     SKILL.md
     agents/openai.yaml                # Disables automatic triggering
     references/handbook/              # Complete local handbook edition
 ```
-
 
 ## License
 

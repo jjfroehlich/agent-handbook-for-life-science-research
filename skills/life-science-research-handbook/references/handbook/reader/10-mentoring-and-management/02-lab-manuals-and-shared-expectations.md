@@ -6,95 +6,101 @@
 
 # Lab manuals and shared expectations
 
-A lab manual helps members find the group’s shared practices without having to learn every convention by watching others. Explain who is responsible for routine work and whom to ask when an arrangement does not fit.
+Every lab has unwritten rules—how late you can cancel a microscope slot, who restocks buffers, how fast you’re expected to answer Slack. A good lab manual gets those shared norms out of people’s heads so newcomers don’t have to guess by trial and error. It also spells out who owns routine chores and where to go when a norm isn’t working.
 
-The manual need not contain every protocol, personal agreement or university rule. Operational instructions and checklists can sit in the same document when a small group can keep it navigable; a larger group may link separate protocol, safety and data records. Choose the arrangement that lets a member find the current instruction and its owner [[5]](#ref-manuals-mehr2020).
+You don’t need to cram every bench protocol, personal mentoring plan, or university HR rule into one giant file. A small lab can often keep operational instructions and checklists right inside the manual, while a bigger group is better off linking out to separate protocol, safety, and data systems. The only real test is whether a lab member can quickly find the current rule and the person who owns it [[5]](#ref-manuals-mehr2020).
 
 <a id="manuals-scope"></a>
 
 ## Decide what needs documenting
 
-List the recurring questions first. Ask current members what they had to learn by watching others, which questions receive different answers and which unstated expectations have delayed work or made them reluctant to ask for help. Review onboarding questions, repeated booking or handover problems and decisions that depend on seniority. Include technicians, managers, students, postdocs and research staff so that the manual covers the responsibilities and support each needs, including the work of maintaining shared resources.
+Start with the questions that keep coming up. Ask current lab members what they had to figure out by watching others, which questions get different answers depending on whom you ask, and which unspoken rules slowed them down or made them hesitate to speak up. Onboarding questions, recurring booking or handover snags, and calls that seem to depend on seniority are all gold mines. Make sure you ask technicians, lab managers, students, postdocs, and research staff alike—otherwise the manual will quietly miss the work of keeping shared resources running.
 
-Write down a practice when it recurs across members and knowing it in advance changes what someone does. Common candidates include communication and response times, meetings, shared equipment, routine responsibilities, time away, data and code, mistakes, feedback, joining and leaving. Choose among these topics according to the group’s work: field seasons, clinical data and shared instruments raise different questions from those of a small theoretical group. Published manuals illustrate those choices; they do not establish a universal policy.
+A practice belongs in the manual when it comes up across the group and knowing it ahead of time actually changes what someone does. Common sections cover communication and response times, meetings, shared equipment, routine lab chores, time off, data and code, mistakes, feedback, and joining or leaving. Tailor that list to how your group actually works: a field-ecology crew, a clinical-data team, and a small theory lab don’t share the same friction points. Published lab manuals are great inspiration, not a universal template.
 
-Keep shared practices in the **lab manual**: routine workflow, reciprocal expectations, responsible roles and routes for questions or concerns. Keep an individual’s goals, supervision, feedback and development in a **personal mentoring agreement**; see [mentoring](01-mentoring.md#mentoring-chapter). Keep employment conditions, safety rules, ethics approvals, data-management plans, access controls and collaboration-specific decisions in the responsible **institutional or project record**. The lab manual can link to those records and explain what members need to do.
+It also helps to keep three kinds of documents cleanly separated:
 
-Keeping these records separate prevents a local preference from appearing to be an institutional requirement and keeps private matters out of a group document. Mentor–mentee expectations should be tailored and revisited as the relationship changes [[4]](#ref-manuals-masterskreeger2017).
+- **The lab manual** holds shared group practices: everyday workflows, reciprocal expectations, who owns what, and where to take questions or concerns.
 
-Decide which material can be public, which belongs on an internal group site and which should remain in an access-controlled project or institutional system. Prospective members can benefit from seeing genuine expectations. Keep sensitive contact details, restricted data procedures and individual accommodations in the appropriate protected record.
+- **A personal mentoring agreement** holds one person’s goals, supervision rhythm, feedback preferences, and career development—see [mentoring](01-mentoring.md#mentoring-chapter).
+
+- **Institutional or project records** hold employment terms, safety rules, ethics approvals, data-management plans, access controls, and collaboration-specific decisions. The manual can link to them and explain what people need to do.
+
+Keeping those layers apart stops a PI’s personal preference from looking like university policy and keeps private details out of a shared group document. Individual mentor–mentee expectations belong in a tailored agreement that you revisit as the relationship evolves [[4]](#ref-manuals-masterskreeger2017).
+
+Before you publish anything, decide what can live on a public webpage, what belongs on an internal lab wiki, and what needs to stay in an access-controlled institutional system. Sharing genuine expectations publicly helps prospective trainees decide if your lab fits them, while personal phone numbers, restricted-data procedures, and individual accommodations obviously belong behind locked doors.
 
 <a id="manuals-policy"></a>
 
 ## Writing the policies
 
-A value such as “respect people’s time” can introduce a section, but it does not settle a booking clash. State when the policy applies, what people should normally do and who is responsible. Then explain what changes in a foreseeable exception and where someone can take a question or concern. Name who keeps the policy current. These points can fit into a short paragraph; they do not each need a separate heading.
+High-level values like “respect people’s time” make a nice opener, but they won’t settle a Tuesday afternoon microscope clash. A useful policy tells you when it applies, what people normally do, and who’s in charge. From there, it spells out what changes in an obvious exception, where to take a question or complaint, and who keeps the text up to date. All of that can fit into one short paragraph—you don’t need six subheadings for every rule.
 
-Use reciprocal language where responsibility is reciprocal. If members should flag a delayed analysis, state when and to whom; if the project lead promises a response or decision, state that too. Include a route that does not depend solely on the person whose conduct might be questioned. A manual can name an institutional ombud, graduate programme, staff representative or reporting office using the organization’s current terminology. It should not promise confidentiality, remedies or authority that the group cannot provide.
+When expectations go both ways, write them that way. If trainees are expected to flag a delayed analysis, say when and to whom—and if the PI promises a turnaround time on drafts or decisions, put that in writing too. Every manual should also point to a route that doesn’t run through the person whose behavior might be the problem, naming your institution’s current ombuds office, graduate program, staff rep, or reporting office. Just don’t promise confidentiality, remedies, or authority that the lab itself can’t guarantee.
 
-The SAFE Labs authors similarly turn broad aspirations into actions that can be documented while leaving groups to choose policies suited to their setting [[3]](#ref-manuals-dona2025).
+The SAFE Labs Handbook takes a similar approach, turning broad cultural aspirations into concrete, inspectable actions while letting each group pick policies that fit its real setup [[3]](#ref-manuals-dona2025).
 
-Distinguish a public commitment, an internal record and an established practice. A prospective member may be able to read a promise about mentoring while the group still needs to arrange the promised meetings and support. Documentation makes a commitment inspectable; it does not demonstrate that it is fair or effective. A handbook or engagement badge cannot certify culture quality or remove the need for independent support when conduct is harmful [[3]](#ref-manuals-dona2025).
+Still, keep a clear line between a public promise, an internal record, and what actually happens on a Wednesday morning. A prospective student can read a glowing mentoring pledge online while the lab is still scrambling to hold the meetings it promised. Writing a policy down makes it inspectable—it doesn’t prove the policy is fair or working, and no handbook or culture badge replaces independent support when someone is being mistreated [[3]](#ref-manuals-dona2025).
 
 <a id="manuals-policy-example"></a>**Example: a shared-equipment policy**
 
 **Northbank Imaging Group manual — shared microscope bookings, version 1.1**
 
-Finish at the booked end time whenever possible. If an acquisition is likely to run over, the current user updates the calendar and contacts the next user as soon as they know. The next user decides whether moving their start is workable; silence does not mean agreement. If the users cannot agree, each tells the lab manager how time-critical the session is, what preparation is already committed and whether the work can be repeated. The manager decides, records the reason and arranges a replacement slot when one is needed. If the manager is involved in the clash, the facility director makes the booking decision. Concerns about unfair treatment can also go to the institution’s staff-advice office.
+Wrap up by your booked end time whenever you can. If a run is going to spill over, update the calendar and message the next user as soon as you know. The next user decides whether shifting their start time works for them—no reply doesn’t mean yes. If you can’t work it out directly, both of you tell the lab manager how time-sensitive the session is, what prep is already committed, and whether the run can be repeated. The manager makes the call, logs why, and helps find a replacement slot if needed. If the lab manager is one of the people in the clash, the facility director decides instead. Anyone concerned about unfair treatment can also go directly to the institution’s staff-advice office.
 
-Live-cell acquisitions may need a longer window because the useful endpoint depends on cell behaviour. Label this when booking and include a realistic buffer. This exception does not change institutional access or lone-working rules.
+Live-cell runs sometimes need a longer window because the real endpoint depends on how the cells behave. Flag that when you book and build in a realistic buffer. This exception doesn’t override institutional access or lone-working rules.
 
-The current user remains responsible for the acquisition log, shutdown or handover and cleaning. The lab manager owns the booking policy. Repeated overruns or an exception that the policy does not handle trigger an earlier review; otherwise the next review is 1 March 2027.
+The current user is responsible for the acquisition log, shutdown or handover, and cleaning. The lab manager owns this policy. We’ll review it on 1 March 2027—or sooner if overruns keep happening or an exception pops up that these rules don’t cover.
 
-This is one fictional group’s arrangement. Another facility could reserve fixed changeover periods, assign priority by study stage or prohibit overruns.
+That’s just one group’s setup. Another facility might build in fixed changeover buffers, prioritize by study stage, or ban overruns altogether.
 
 <a id="manuals-drafting"></a>
 
 ## Draft the manual with the people affected
 
-The person accountable for the group should state the constraints and promises they can actually uphold. One starting point is an honest leader draft followed by consultation; another is a short skeleton written with members. Choose a process the group can support rather than waiting for one ideal method. A meeting can expose differing interpretations; a short form or private route lets members raise concerns they may not voice in front of a supervisor. Asking members to contribute does not transfer the leader’s responsibility for employment, safety or fair treatment [[3]](#ref-manuals-dona2025); [[5]](#ref-manuals-mehr2020).
+Whoever leads the group has to be upfront about which constraints can’t move and which promises they can actually keep. Some PIs start with an honest first draft and open it up for comments, while others sketch a bare outline with the lab and fill it in together. Pick whichever process your group has the energy to finish rather than waiting for a textbook method. A group meeting is great for surfacing conflicting assumptions, whereas a short form or private channel lets people flag things they’d never say in front of their boss. Inviting input is valuable, though it never shifts the leader’s legal and ethical responsibility for employment, safety, or fair treatment onto the trainees [[3]](#ref-manuals-dona2025); [[5]](#ref-manuals-mehr2020).
 
-Scale the drafting process to the group. A small lab may revise a short draft together. A larger group can assign topic teams, exchange drafts and use several meetings to resolve inconsistent language. The WIN Physics group used volunteer teams, cross-review and advice from departmental and human-resources specialists for its multi-PI group of about 30 people [[6]](#ref-manuals-tendler2023).
+Match the drafting effort to your lab’s size. A six-person group can hammer out a short draft together over a couple of meetings. A thirty-person multi-PI group—like the WIN Physics team—often works better with volunteer topic teams, cross-review, and a sanity check from departmental and HR specialists [[6]](#ref-manuals-tendler2023).
 
-For each section, compare an ordinary case with an awkward one. Check whether the responsible person has the authority and capacity to act and whether the exception is clear. Ask the appropriate institutional office to review policy-sensitive sections. The responsible leader then confirms what the group can adopt. Record unresolved concerns and keep a route outside the direct supervisor for a member who cannot safely resolve a matter within the group.
+As you draft each section, stress-test it against both a normal day and an awkward edge case. Does the named owner actually have the authority and bandwidth to act? Is the exception crystal clear? Have the right institutional office look over anything policy-sensitive, then have the group leader sign off on what the lab can genuinely commit to. If a concern stays unresolved, log it—and keep a clear route outside the direct supervisor for anyone who can’t safely hash it out inside the lab.
 
-Keep the first version short enough to finish. Mehr selected topics around his group’s asynchronous collaborations, left specialist platform detail elsewhere and observed which sections members ignored or could not understand [[5]](#ref-manuals-mehr2020).
+Most importantly, keep version 1.0 short enough to actually finish. When Samuel Mehr wrote his lab handbook, he focused on his group’s asynchronous collaborations, left platform-specific minutiae elsewhere, and watched closely to see which sections people skipped or misread [[5]](#ref-manuals-mehr2020).
 
 <a id="manuals-maintenance"></a>
 
 ## Introduce, use and revise it
 
-Publish a version, effective date and named owner. Walk through the document with current members, then discuss the relevant sections with a prospective or new member rather than sending a link without context. An acknowledgement can record that the person received the current version and had a chance to ask questions. It should not be presented as blanket consent, a waiver of rights or proof that every expectation is fair.
+A manual that sits in a forgotten folder helps no one. Give it a version number, an effective date, and a named owner. Walk through it together with current members, and talk through the relevant pieces with prospective or incoming labmates instead of just dropping a link in an email. Having someone acknowledge they received the current version and had a chance to ask questions is fine—just never treat that sign-off as blanket consent, a waiver of rights, or proof that every rule is fair.
 
-Refer to the manual when the described situation occurs. If practice differs from the text, either correct the practice or revise the document. Mariam Aly describes using her manual during onboarding, holding herself to its promises and sharing maintenance of a separate practical wiki [[1]](#ref-manuals-aly2018).
+The real test is using the manual when the situation actually arises. Whenever daily practice drifts away from what’s written, you have two honest choices: fix the practice or update the text. Mariam Aly describes walking through her manual during onboarding, holding herself to the promises in it, and sharing upkeep of a separate practical wiki with her lab [[1]](#ref-manuals-aly2018).
 
-Review the manual on a set date, and revise it sooner after a new instrument, changed institutional rule, repeated exception or unclear responsibility. Communicate material changes directly and keep a short change log so that members can tell which expectation applied when. A [review of how the group works](03-leading-and-reviewing-a-research-group.md#group-review-prepare) can reveal when the practice itself needs to change before its description is updated.
+Put a review date on the calendar, and open it sooner if you buy a new instrument, institutional rules shift, exceptions pile up, or nobody is sure who owns a task. When you make a real change, tell the group directly and keep a brief change log so people know which rule applied when. Often, a broader [review of how the group works](03-leading-and-reviewing-a-research-group.md#group-review-prepare) shows that the underlying practice needs fixing before you touch a word of the manual.
 
 <a id="manuals-revision-example"></a>**Example: adopting and revising the booking policy**
 
-The Northbank lab manager begins with two recurring cases: unannounced overruns and unrealistically short bookings made to secure scarce time. Current users discuss both at a lab meeting and can add examples through an anonymous form. The manager drafts two options, checks the facility’s access rules and asks the affected users to test each option against a normal fixed-sample session and a variable live-cell acquisition.
+The Northbank lab manager starts with two headaches everyone recognizes: unannounced overruns and unrealistically short bookings made just to grab prime slots. The team talks through both at lab meeting, and anyone can drop extra examples into an anonymous form. The manager drafts two options, checks the facility’s access rules, and asks regular users to test both versions against a routine fixed-sample run and a variable live-cell experiment.
 
-The group leader confirms which arrangement the lab can support. The manager publishes version 1.0, explains it at a meeting and includes the booking section in onboarding. Members are asked to report unclear cases to the manager; a person concerned about unfair treatment can also use the institution’s staff or student route.
+The PI confirms what the group can realistically support. The manager posts version 1.0, walks through it at lab meeting, and folds it into onboarding. Members know to flag fuzzy cases to the manager—and anyone worried about unfair treatment can also go straight to the university’s staff or student support office.
 
-During the six-week trial, members interpret “a short shift” differently. Version 1.1 removes that phrase: affected users must agree directly, and the lab manager decides when they cannot. The change log records the reason. The next review is scheduled for six months later, with an earlier review if the same exception recurs.
+Six weeks in, one snag surfaces: people read “a short shift” very differently. Version 1.1 cuts that phrase altogether, spelling out that the two users have to agree directly and the lab manager steps in if they can’t. The change log notes why. They put the next review on the calendar for six months out, or earlier if the same clash comes back.
 
 <a id="manuals-data-ai"></a>
 
 ## Data and AI practices
 
-The data section should help a member find an approved place to store and work with their data and the person who can arrange access. Explain which kinds of data each environment can hold and how to record versions or changes during active work. Point to the project record used when someone joins or leaves. Keep dataset-specific retention, consent, transfer and access conditions in the data-management or ethics record that governs the project. Link to that record and explain what members need to do, rather than creating a second copy of rules that may change.
+Your data section doesn’t need to reinvent university IT policy—it just needs to tell a new lab member where they’re allowed to store and analyze data and who can grant access. Spell out which kinds of data belong in each environment, how to track versions while work is active, and where the project handover record lives when someone joins or leaves. Dataset-specific retention, consent, transfer, and access rules belong in the governing data-management or ethics record. Link to that record and explain what lab members need to do rather than pasting a second copy that will quietly go stale.
 
-For generative AI, separate the policies that govern the work from the learning practice a mentor proposes. Check the applicable institutional, funder, partner, data and publication requirements rather than assume the lab can authorize a tool or disclosure. Record confirmed requirements and unresolved questions as such.
+With generative AI, keep formal rules separate from mentoring advice. Check what your institution, funder, collaborators, data agreements, and target journals actually allow before assuming the lab can greenlight a tool or a disclosure format. Write down what’s confirmed and flag what’s still unsettled.
 
-A trainee may be able to check generated syntax while still needing to develop the judgment required to choose an analysis or interpret a result. Discuss concrete tasks and connect assistance to what the member can explain and verify. Blekhman describes a local choice for trainees to write the first substantive manuscript draft themselves before using AI for revision. It is an educational practice, rather than a demonstrated universal learning rule or a policy on privacy and disclosure [[2]](#ref-manuals-blekhman2026). Detailed questions about contribution and authorship belong in [collaboration, authorship and credit](04-collaboration-authorship-and-credit.md#collaboration-chapter).
+Learning judgment is a separate question. A trainee might easily spot a bug in AI-generated code while still needing to build the judgment to pick an analysis or interpret a tricky result. Talk through concrete tasks and tie AI use to what the person can genuinely explain and verify. Ran Blekhman, for instance, asks trainees in his group to write the first substantive manuscript draft themselves before using AI for editing—a thoughtful local teaching choice, though not a universal learning law or a substitute for privacy and disclosure rules [[2]](#ref-manuals-blekhman2026). Questions about contribution and authorship belong in [collaboration, authorship and credit](04-collaboration-authorship-and-credit.md#collaboration-chapter).
 
 <a id="manuals-check"></a>
 
 ## Check whether the manual works
 
-Give one section to a member who did not draft it. Ask them what they would do in the ordinary case, what would change in the stated exception and whom they would contact if the responsible person were involved in the concern. If those answers require unwritten knowledge, revise the section.
+Before calling a manual done, hand one section to someone who didn’t write it. Ask them what they’d do in the normal case, what changes in the listed exception, and who they’d contact if the named owner were part of the problem. If they need tribal knowledge to answer any of those three, rewrite the section.
 
-Check that links open, named roles still exist, public and internal material are separated, and each promised response has an owner with capacity to provide it. Compare the written rule with recent practice. Where they differ, establish whether the practice needs correcting or the manual needs updating before revising the text.
+It’s also worth a quick sanity check every review cycle: do the links still open, do the named roles still exist, are public and internal pages cleanly separated, and does every promised turnaround have an owner with the actual time to deliver it? Most of all, compare what’s on the page with what happened last month. Whenever they don’t match, decide whether the habit needs fixing or the manual needs updating before you edit the text.
 
 <a id="manuals-references"></a>
 

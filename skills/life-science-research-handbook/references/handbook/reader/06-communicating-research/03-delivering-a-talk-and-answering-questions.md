@@ -10,19 +10,19 @@
 
 ## Rehearse and revise
 
-Rehearse the complete talk aloud while it is still easy to change. Listen for awkward wording and results whose explanation takes longer than expected. Where the move from one result to the next feels abrupt, check whether you have explained the question the next experiment answers. Revise the transition or reorder the material before trying another run. [[3]](#ref-delivery-nsedelivery).
+A talk almost always sounds smoother in your head than it does out loud. Running through the full talk aloud while you still have time to edit will immediately expose clunky phrasing and results that take twice as long to explain as you expected. Whenever a jump from one slide to the next feels abrupt, you probably haven’t voiced the question the next experiment answers—so fix the transition or reorder the slides before doing another run [[3]](#ref-delivery-nsedelivery).
 
-Time the complete talk, including the opening, transitions and close. If the run reaches the end of the allotted slot, remove a secondary result, shorten a detour or move a detail to material for discussion. Keep the comparison that makes the central claim credible, and leave the agreed time for questions. [[2]](#ref-delivery-mole2023).
+When you time a practice run, include the opening, the transitions, and the closing—not just the data slides. If you’re bumping up against the clock, the answer isn’t talking faster; it’s cutting a secondary result, trimming a detour, or parking extra detail in backup slides. The comparison that carries your central claim has to stay intact, and you still need to leave the agreed time for questions [[2]](#ref-delivery-mole2023).
 
-Mark personally useful timing checkpoints in your notes, and decide which slides you can skip if questions or interruptions use the spare time. A visible timer can help when the setup permits it. A delay before the start may call for a shorter route; a late loss of time may require a concise supported conclusion that accurately identifies evidence not shown. Preserve the decisive comparison rather than imply it was unnecessary or already demonstrated. [[1]](#ref-delivery-edwards2014).
+Talks rarely run on a Swiss-watch schedule, so it helps to jot a few timing checkpoints in your notes and decide ahead of time which slides you can safely skip if questions or late starts eat into your slot. A visible timer helps when the podium allows it. A late start might call for taking a pre-planned shorter route, while running short near the end may mean moving straight to a concise, supported conclusion and stating plainly which evidence you didn’t get to show. Never gloss over a decisive control as if it were unnecessary or already proven [[1]](#ref-delivery-edwards2014).
 
-Rehearse the shorter version, including what you will say between the slides that remain. Skipping a result may leave a later reference or explanation without its context.
+If you plan a shorter backup route, run through that version aloud too—especially the bridging sentences between the slides that remain. Skipping a slide on the fly can easily leave a later figure stranded without its setup.
 
-Practice the beginning and end until you can deliver them without searching for the next sentence. They need not be memorized verbatim. The opening can introduce the question and help listeners follow the first result; the close can state the answer and what remains unresolved. If possible, rehearse with someone outside the immediate project, who is less likely to fill in missing explanations from memory. Ask what they took to be the main claim, which comparison supported it and where they lost the thread. [[4]](#ref-delivery-winston2018).
+Most speakers feel steadier once the opening and closing come naturally without hunting for words. You don’t need to memorize them word for word: a solid opening simply frames the question and sets up the first result, and a solid close states the answer alongside what’s still unresolved. If you can, practice in front of someone outside your immediate project—labmates who already know the story will unconsciously fill in missing logic from memory. Afterward, ask what they heard as the main claim, which comparison convinced them, and where they lost the thread [[4]](#ref-delivery-winston2018).
 
 <a id="delivery-rehearsal-tool"></a>**Rehearsal tool: revise after each complete run**
 
-Choose the checks that address the talk’s current problems. These are revision options, not five required runs or a validated practice dose.
+Pick whichever checks match the problems you’re actually seeing—these are options for targeted revision, not five mandatory runs.
 
 <table>
 <colgroup>
@@ -66,39 +66,39 @@ Choose the checks that address the talk’s current problems. These are revision
 </tbody>
 </table>
 
-Record a run if it is useful, feasible and permitted. Check whether you rush through transitions or spend long stretches speaking to the screen. Notice whether a repeated movement distracts from what you are explaining. Choose a specific change to try in the next run; gaze, posture and visible confidence are not tests of scientific competence. [[3]](#ref-delivery-nsedelivery).
+Recording a practice run can be eye-opening when it’s practical and permitted. Watching it back shows you whether you’re racing through transitions, talking mostly to the screen, or repeating a gesture that pulls attention away from the data. Pick one concrete adjustment to try on the next run—and don’t overthink stage polish, because eye contact, posture, and visible confidence aren’t tests of scientific competence [[3]](#ref-delivery-nsedelivery).
 
 <a id="delivery-speak"></a>
 
 ## Explaining figures aloud
 
-Before explaining a dense figure, tell the audience what to look at. Describe the observation and what you conclude from it, then introduce the next question: “This shows that the DNA is made. The remaining question is whether its encoded protein causes defence.” [[3]](#ref-delivery-nsedelivery).
+When a dense figure first appears, listeners need a quick guide to where to look before you interpret it. Walk them through what the data show, state what you conclude from it, and then hand off to the next question: “This shows that the DNA is made. The remaining question is whether its encoded protein causes defence” [[3]](#ref-delivery-nsedelivery).
 
-Give listeners time to read unfamiliar axes and locate the groups being compared before explaining the result. A pause after the display appears can help. Speak clearly enough for the room or call, at a volume you can sustain. If nerves make you rush, pause at the next transition and take a breath before continuing.
+Unfamiliar axes and group labels take a few seconds to parse, so a brief pause right after a slide comes up pays off. Speak at a volume you can hold comfortably for the whole session without straining. If nerves start speeding you up—and they do for almost everyone—use the next slide transition to stop, take a breath, and reset your pace.
 
-Use a pointer briefly to identify a feature, then hold it still or switch it off. Put essential arrows, labels or staged annotations in the displayed material so the explanation still works without it. Explain the visual material in the order in which you want it inspected, then turn back to the listeners. [[3]](#ref-delivery-nsedelivery); [[2]](#ref-delivery-mole2023).
+Laser pointers are easy to overuse: a quick tap to single out a feature works well, whereas circling the screen makes people dizzy. Putting the key arrows, labels, or staged highlights directly onto the slide means your explanation holds up even if the pointer dies. Walk through the visual in the order you want people to read it, then turn back toward the room [[3]](#ref-delivery-nsedelivery); [[2]](#ref-delivery-mole2023).
 
 <a id="delivery-setup"></a>
 
 ## Room, equipment and remote setup
 
-Before an in-person talk, check the room’s display and audio, or ask the host what is available. Confirm how your computer connects and whether you need an adapter. Open the deck you will use and check that the figures are legible from the audience’s seats. Test the slide controls, bring a backup copy and decide how you will continue if the pointer or clicker fails. Confirm whether questions will come during or after the talk and how much time is reserved for them. [[3]](#ref-delivery-nsedelivery).
+A five-minute tech check before an in-person talk prevents most avoidable disasters. Check the room’s screen and microphone (or ask the host what’s there), confirm which adapter your laptop needs, and open your actual deck to make sure the figures are legible from halfway back in the room. It’s also worth testing the clicker, carrying a backup copy of your slides, knowing how you’ll advance them if the clicker fails, and confirming with the host whether questions happen during the talk or at the end—and how much time is set aside for them [[3]](#ref-delivery-nsedelivery).
 
-For a remote talk, test screen sharing, microphone and camera in the meeting software. Check what a participant can see and hear, and how you would reconnect if the connection drops. Ask the host about captions and question handling. Tell listeners whether to use chat or speak when both are available.
+For a remote talk, do a quick dry run of screen sharing, microphone, and camera inside the actual meeting platform. Check what an attendee sees and hears, know how you’ll rejoin if your connection drops, and ask the host how captions and questions will be handled so you can tell listeners up front whether to use chat or unmute.
 
-Keep additional slides ready for likely questions, such as optional methods detail or a further comparison. A control essential to the visible claim stays in the main explanation. Practice finding reserve material and returning to the slide where you left off. [[3]](#ref-delivery-nsedelivery).
+Backup slides are great for predictable follow-ups like extra method details or secondary comparisons, as long as any control essential to your main claim stays in the talk itself. Practice jumping to your reserve slides and getting back to your main deck cleanly so you aren’t clicking frantically through thirty thumbnails mid-answer [[3]](#ref-delivery-nsedelivery).
 
 <a id="delivery-questions"></a>
 
 ## Answering questions
 
-Let the question finish. If its target is unclear, ask a short clarification or repeat the part you will answer: “Are you asking whether the protein, rather than the DNA intermediate, accounts for phage restriction?” Repeating the question lets the room hear it and gives you a moment to formulate the response. Then answer that part first, using the relevant comparison. [[3]](#ref-delivery-nsedelivery).
+Even when you think you know where a question is heading, let the questioner finish. If the question is tangled or multi-part, a quick clarification or paraphrase helps everyone: “Are you asking whether the protein, rather than the DNA intermediate, accounts for phage restriction?” Repeating it ensures the back of the room heard it and buys you a couple of seconds to organize your thought. Answer that core point first, grounded in the relevant comparison [[3]](#ref-delivery-nsedelivery).
 
-If you do not know the answer, say so. Explain what the study can establish about the question and, when useful, suggest how the unresolved point could be tested. Label that test as proposed: a missing control cannot become a completed experiment to make the answer reassuring. If a challenge reveals a limitation, acknowledge it and explain how it affects the conclusion. If it rests on a false premise, correct that premise before answering. Related prepared material can help after the unanswered part is explicit; it must not replace the question with an easier one. When repeated interruptions prevent you from continuing, ask the chair to help or suggest returning to the discussion in the question period. [[1]](#ref-delivery-edwards2014).
+When you don’t know the answer, saying so directly builds far more credibility than bluffing. Lay out what your data *can* say about the issue and, if it helps, sketch how you’d test the open question—being explicit that it’s a proposed experiment rather than a completed control. If a question uncovers a real limitation, own it and explain how it bounds your conclusion. If it rests on a misunderstanding of your design, gently clear up that premise before answering. Backup slides are useful once you’ve been upfront about what remains unanswered, but don’t use a prepared slide to dodge the real question. And if repeated interruptions start derailing the talk, look to the chair for help or offer to pick the thread back up in the Q&A [[1]](#ref-delivery-edwards2014).
 
-When a question requires a separate conversation, say so and offer to continue after the session. If the chair closes the discussion, stop. [[2]](#ref-delivery-mole2023).
+Some questions really need a whiteboard and ten minutes, not a thirty-second reply; in that case, say so and offer to talk right after the session. And when the chair calls time, wrap up promptly [[2]](#ref-delivery-mole2023).
 
-The fictional Brake study below is inspired by Tang and colleagues (2024) [[5]](#ref-delivery-tang2024).
+The exchange below uses the Brake study, inspired by Tang and colleagues (2024) [[5]](#ref-delivery-tang2024).
 
 <a id="delivery-brake-question"></a>**Example: a focused answer to a mechanistic challenge**
 

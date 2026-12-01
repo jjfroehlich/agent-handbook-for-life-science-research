@@ -6,23 +6,31 @@
 
 # Comparing and synthesizing papers
 
-Before deciding whether papers agree, check what each study measured and under which conditions. An increase in RNA and no detectable increase in protein may both be accurate observations. To explain what the studies show together, you need to keep that difference in view.
+Before deciding whether two papers agree or contradict each other, look at what each study actually measured and under what conditions. One group seeing an RNA increase and another seeing no detectable protein change can both be right—and you can’t explain what the field knows until you keep that difference in plain view.
 
 <a id="synthesis-question"></a>
 
 ## Defining the review question
 
-State the question you want the papers to answer. “Does this pathway matter?” could mean a role in development, a molecular response or survival after treatment. “Does inhibiting the pathway reduce cell survival in this model?” is specific enough to guide paper selection. A developmental study may suggest a mechanism to investigate, but it does not directly answer the survival question.
+A synthesis goes off the rails fast when the question is too vague. Asking “Does this pathway matter?” could mean a developmental role, an acute signaling response, or cell survival after drug treatment. Asking “Does inhibiting this pathway reduce cell survival in this model?” immediately tells you which studies belong in the pile. A developmental paper might still suggest a mechanism worth testing later, even though it doesn’t directly answer your survival question.
 
-Decide which systems, interventions and outcomes belong in the comparison before selecting papers by their conclusions. Record how you searched, when you searched and why you excluded papers; note papers you could not obtain. A reader should be able to tell whether your account covers a few selected studies or a search intended to find all the evidence on the question [[3]](#ref-synthesis-pautasso2013).
+It helps to settle which systems, interventions, and outcomes count *before* you start cherry-picking papers by their conclusions. Keep a short log of how you searched, when you searched, why you left certain papers out, and any articles you couldn’t access. That way a reader can tell right away whether you’re summarizing a curated handful of studies or trying to capture all the evidence on the question [[3]](#ref-synthesis-pautasso2013).
 
-A review can orient you to the concepts and point toward original work. For a conclusion that depends on a particular experiment, inspect that experiment’s paper and relevant supplementary material. Keep a review’s account separate from your assessment of the primary evidence. Before describing an unresolved question, check both recent work and older studies that the current discussion may have overlooked [[3]](#ref-synthesis-pautasso2013).
+Review articles are great for getting your bearings and tracking down original studies, yet whenever a point in your synthesis hinges on a specific experiment, go read that primary paper and its supplement yourself. Keep a review’s summary separate from your own reading of the primary data. And before declaring a question “unresolved,” look past the last two years of papers—older work often tackled pieces of the problem that recent discussions forgot [[3]](#ref-synthesis-pautasso2013).
 
 <a id="synthesis-comparison"></a>
 
 ## Comparing methods and evidence
 
-Compare studies using the details that could change your answer. A side-by-side table helps when there are several dimensions to track; a short comparison may need only a paragraph. Record where you found consequential details so you can return to the figure, table or Methods passage when a difference needs checking.
+<a id="fig-synthesis-matrix"></a>
+
+![Side-by-side comparison showing paper-by-paper summaries on the left (where contradictions stay buried in prose) transforming into a concept-by-study synthesis matrix on the right with rows for papers and columns for system, perturbation, key readout, and limitations.](../../assets/images/diagram-synthesis-matrix.png)
+
+<a id="fig-synthesis-matrix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"></a>
+
+Figure 1: Shifting from paper-by-paper summaries to a concept-by-study synthesis matrix makes contradictions and experimental differences visible at a glance. Original schematic diagram.
+
+Line studies up on the details that could actually change your answer. When you’re juggling several dimensions across five or ten papers, a side-by-side table pays for itself quickly, whereas a two-paper comparison might only need a paragraph. Jot down the exact figure, table, or Methods section where each key detail lives so you can recheck it the moment an apparent conflict pops up.
 
 <table>
 <colgroup>
@@ -67,33 +75,33 @@ Compare studies using the details that could change your answer. A side-by-side 
 </tbody>
 </table>
 
-Do not fill an absent detail with an assumption. Mark it as unreported or not yet checked and return to the source if it affects comparability. These fields extend the distinction between question, approach, observation and interpretation used by Carey and colleagues [[1]](#ref-synthesis-carey2020reading).
+When a paper leaves a detail out, don’t fill the blank with a guess. Mark it as unreported or unchecked, and go back to the source if it affects whether two studies are truly comparable. Those fields build directly on the separation of question, approach, observation, and interpretation used by Carey and colleagues [[1]](#ref-synthesis-carey2020reading).
 
-Check what each study means by “pathway inhibition.” A drug may only partly inhibit its target and may affect other targets too. Deleting a gene produces a different perturbation. Check how long each treatment acts before treating the experiments as equivalent.
+Watch out for identical labels hiding very different experiments. Two papers might both talk about “pathway inhibition,” yet a small-molecule inhibitor can partially block its target while hitting off-target kinases, whereas a gene knockout is a completely different perturbation. Exposure time matters just as much—a 30-minute drug treatment and a 72-hour knockdown aren’t interchangeable.
 
-Also check how the measurements were normalized. Total fluorescence per well depends on how many cells are present as well as their fluorescence. A measurement divided by the number of viable cells accounts for cell number differently; the two values cannot be compared directly. For fold changes, identify the baseline in each study before comparing the reported effects.
+Normalization is another quiet trap. Total fluorescence per well reflects both how many cells are present and how brightly each cell signals, whereas fluorescence divided by viable cell number accounts for cell loss. Those two readouts can’t be compared directly. With fold changes, always check what baseline each study divided by before comparing effect sizes across papers.
 
-Evaluate the evidence for the particular claim you need. A strong observational association may establish a relationship while leaving its cause unresolved. An intervention can narrow causal explanations, but its controls and possible additional effects still matter. Likewise, many measurements from a few cultures do not provide the same biological replication as independently initiated cultures [[2]](#ref-synthesis-makin2019).
+Match the strength of the evidence to the claim you actually want to make. A solid observational association can nail down a relationship while leaving causality open. An intervention narrows the causal options, though its controls and side effects still matter. And twenty technical readouts from a few wells still don’t give you the biological replication of independently initiated cultures [[2]](#ref-synthesis-makin2019).
 
-Check whether papers reuse a cohort, dataset or experimental series. Analyses of the same observations may answer different questions, but they do not show that a finding recurs in a new sample. Record which papers share data. When studies address different questions or measurements, compare them in separate groups and explain how the groups relate.
+It’s also worth checking whether multiple papers recycle the same cohort, dataset, or experimental series. Reanalyzing existing data can answer a fresh question, but it doesn’t count as an independent replication in a new sample—so flag which papers share data. When studies tackle genuinely different questions or readouts, group them separately and explain how the groups connect.
 
-Repeating an experiment in independent samples tests whether the finding recurs. Using a different method may help determine whether it depends on a weakness of the first assay. Check what changed in each additional study: repeating the same assay can repeat its bias, and a second method needs its own validation.
+Repeating an experiment in independent samples tells you whether a result holds up, while switching to an orthogonal method tests whether the finding was an artifact of the first assay. Pay attention to what actually changed in each follow-up: running the exact same assay twice can just reproduce its bias, and a second method still needs its own validation.
 
 <a id="synthesis-disagreement"></a>
 
 ## Explaining differences between studies
 
-First ask whether the studies disagree about the same quantity under comparable conditions. An increase in mRNA and an unchanged protein estimate are distinct observations. They can both be accurate; neither alone establishes how RNA changes lead to protein changes. Similarly, a short perturbation and a long depletion can reveal different parts of a response.
+The first check for any apparent conflict is simple: are the two studies even measuring the same thing under comparable conditions? An increase in mRNA alongside unchanged protein abundance isn’t a contradiction—both measurements can be completely accurate, and neither by itself tells you how RNA shifts translate into protein levels. Likewise, an acute perturbation and a prolonged depletion often capture different stages of a biological response.
 
-Compare the estimated effects and their uncertainty, not just their significance labels. A statistically significant result in one study and a non-significant result in another do not establish that their effects differ. The second estimate may be too imprecise to distinguish no effect from an effect as large as the first study reports. To claim that the effects differ, you need an analysis of that difference; judging overlap or nonoverlap of their separate confidence intervals is not a general substitute [[2]](#ref-synthesis-makin2019). See [showing observations and uncertainty](../03-data-visualization/02-showing-observations-and-uncertainty.md#uncertainty-effects) for the distinction between separate estimates and an estimate of their difference.
+Next, look at the actual effect estimates and their uncertainty intervals instead of sorting papers into “significant” and “non-significant” bins. A significant finding in Study A and a non-significant finding in Study B don’t mean the two effects disagree—Study B’s estimate may simply be too imprecise to tell zero apart from the effect Study A reported. Showing that two studies truly differ takes a direct comparison of their difference, because eyeballing whether separate confidence intervals overlap isn’t a reliable shortcut [[2]](#ref-synthesis-makin2019) (see [showing observations and uncertainty](../03-data-visualization/02-showing-observations-and-uncertainty.md#uncertainty-effects) for why separate intervals and difference estimates diverge).
 
-When studies of the same outcome still give different findings, examine how their methods differ. Start with differences that could affect the measurement or the biological response. For example, a longer exposure might allow a response to develop. That explanation predicts a change over time that could be tested. Finding a difference in exposure time does not by itself establish why the results differ.
+When two studies measure the same outcome and still disagree, look to the methods that could realistically shift either the biology or the readout. A longer exposure, for instance, might give a slow response time to appear—a concrete hypothesis you could test with a time course. Just remember that spotting a difference in exposure time is a candidate explanation, not proof that it caused the discrepancy.
 
-If several explanations remain possible, say which ones and what evidence would distinguish them. Apply the same scrutiny to findings you favor and those you doubt. An unexplained disagreement belongs in the synthesis even when you cannot yet resolve it [[4]](#ref-synthesis-yanaicontradictions2021).
+If more than one explanation stays standing, lay them out plainly and say what experiment would tell them apart. Give findings you like the exact same scrutiny you give findings that annoy you. An unresolved contradiction belongs right in the synthesis—often it’s the most useful thing you can highlight [[4]](#ref-synthesis-yanaicontradictions2021).
 
 <a id="synthesis-comparison-example"></a>**Example: compare the evidence behind different conclusions**
 
-The following three study summaries are fictional. They ask whether ligand L changes marker M in cultured epithelial cells. All use the same stated cell model, ligand dose, exposure conditions, vehicle comparator and two-hour endpoint. Independently initiated cultures are the biological replication units. The values are authored study reports, not results calculated from a dataset. Fold changes compare L with vehicle; CI denotes the reported confidence interval.
+Consider three studies asking whether ligand L changes marker M in cultured epithelial cells. All three use the same cell model, ligand dose, exposure conditions, vehicle control, and two-hour endpoint, with independently initiated cultures as the biological replicates. Fold changes compare L with vehicle, and CI denotes the reported confidence interval.
 
 <table>
 <thead>
@@ -126,31 +134,31 @@ The following three study summaries are fictional. They ask whether ligand L cha
 </tbody>
 </table>
 
-A fold change of 1 means equal abundance. Study A supports increased mRNA. Study C’s estimate is in the same direction but is less precise, allowing no change as well as an increase. Its interval crossing 1 does not show that it contradicts A. No direct comparison of the study effects is supplied.
+Here a fold change of 1 means no change. Study A points clearly to higher mRNA. Study C lands in the same direction (1.3 vs. 1.4) with a much wider interval that spans both no change and a clear increase—so its interval crossing 1 doesn’t contradict Study A, and neither paper gives a direct test of the difference between them.
 
-B measures a different outcome. Its protein estimate is near 1 with the stated interval; this does not refute A’s mRNA finding or prove that protein abundance cannot respond. A delay between the RNA and protein responses is one possible explanation, but these reports contain no later measurement that tests it.
+Study B measures a different readout altogether. Seeing protein abundance sit near 1.0 at two hours neither refutes Study A’s mRNA rise nor proves protein can’t respond. A lag between transcription and protein accumulation is a plausible explanation, though none of these studies tested a later time point.
 
-Suppose you need to choose a follow-up now. If you need to know whether the RNA increase recurs, repeat the two-hour RNA measurement. If you need to know whether protein abundance rises later, measure it at later times. The reports alone do not tell you which question to prioritize, and they leave the delay explanation untested.
+What you do next depends on the decision in front of you. If you need to know whether the two-hour RNA bump replicates, repeat the RNA measurement at two hours. If you need to know whether protein catches up later, run a time course past two hours. These three reports can’t choose your priority for you, and they leave the lag hypothesis untested.
 
 <a id="synthesis-writing"></a>
 
 ## Writing the synthesis
 
-Choose the form for the purpose. A descriptive inventory can introduce what each selected study addresses. An integrative synthesis explains how the findings relate and what they establish together. Either can be useful if its scope is clear; a selected overview should not imply that it exhausts the evidence. For an interdisciplinary question, concentrate on the relevant connection rather than attempting to summarize both fields in full [[3]](#ref-synthesis-pautasso2013).
+Match the format to what your reader actually needs. A descriptive inventory works when you just want to map what each study covers, whereas an integrative synthesis explains how the pieces fit together and what they establish as a whole. Either approach is fine as long as you’re upfront about its scope—a selective overview shouldn’t read as if it exhausted the literature. On an interdisciplinary topic, zero in on the exact bridge between the fields rather than trying to summarize both from scratch [[3]](#ref-synthesis-pautasso2013).
 
-Organize each paragraph around a question that the studies help answer. You might first explain whether the outcome changes, then discuss the evidence for a mechanism or for a response in other systems. Within each paragraph, show how the findings relate: one study may establish an observation while another tests whether it occurs under different conditions [[3]](#ref-synthesis-pautasso2013).
+A synthesis reads much better when each paragraph is organized around a question rather than walking paper by paper (“Smith found X; Jones found Y”). You might open with whether the outcome changes at all, then move to mechanism, and then ask whether the effect holds in other systems. Inside each paragraph, spell out how the papers speak to one another—one study establishing an observation while another tests whether it survives a different condition [[3]](#ref-synthesis-pautasso2013).
 
-State what the studies establish together and explain which findings support that answer. Keep the relevant conditions and uncertainty beside the conclusion. “These results are consistent with a delayed protein response” allows other explanations; “the protein response is delayed” asserts that this explanation has been established. If the studies still conflict, identify what remains unresolved.
+Say plainly what the studies establish together and which data back that up, keeping the key conditions and uncertainty right beside your takeaway. Writing “these results are consistent with a delayed protein response” leaves room for other explanations, whereas writing “the protein response is delayed” claims something nobody has shown yet. Where studies still clash, state what remains open.
 
-For the fictional studies, the completed synthesis could read:
+Using studies A–C above, a finished synthesis paragraph could read:
 
 <a id="synthesis-worked-output"></a>**Synthesis of studies A–C**
 
 Ligand L increased marker M mRNA after two hours in the epithelial-cell model examined by study A. Study C estimated an increase of similar magnitude, although its uncertainty interval also allowed no change. The mRNA findings therefore do not establish a disagreement between these studies. Study B measured protein abundance and reported an estimate near no change at the same endpoint. Together, the studies support an mRNA response at two hours more clearly than a protein response at that endpoint. Whether the mRNA change produces a later protein increase remains unresolved; measurements of both outcomes over time would help distinguish that possibility from a response confined to mRNA abundance.
 
-Check each conclusion against the original studies. In the example, the measurements concern a particular marker in one cell model at two hours; they do not establish a general effect on gene expression or a response at later times. For a substantial synthesis, a colleague with complementary expertise can help identify missing details or competing interpretations [[3]](#ref-synthesis-pautasso2013). Agreement between readers does not itself validate the conclusion.
+Before you sign off on a synthesis, check every conclusion back against the primary papers. In the example above, all three studies looked at one marker in one cell model at two hours—they don’t license a sweeping claim about gene expression in general or about what happens later. For a major review, asking a colleague with complementary expertise to read the draft is a great way to catch missing details or alternative interpretations [[3]](#ref-synthesis-pautasso2013), even though two people agreeing still isn’t proof on its own.
 
-A synthesis for a whole field needs a search and appraisal design suited to that purpose. Quantitative pooling also requires comparable quantities and an analysis that accounts for their uncertainty and dependence.
+Finally, keep scale in mind: synthesizing an entire field calls for a formal search and appraisal plan built for that job, and pooling numbers quantitatively requires comparable outcomes plus an analysis that accounts for both uncertainty and dependence across studies.
 
 <a id="synthesis-references"></a>
 

@@ -1,85 +1,52 @@
 ---
 name: publishing-and-peer-review
-description: "Handle journal submissions, peer reviews, editorial decisions, and reviewer responses. Exclude prose-only edits and work outside an active publication process."
+description: "Handle journal submissions, presubmission inquiries, cover letters, preprints, preprint licensing and open peer review, AI disclosure and review confidentiality, peer-review reports, editorial decisions, point-by-point reviewer rebuttals, and post-publication corrections or retractions. Exclude prose-only manuscript rewrites and work outside an active publication process."
 license: MIT
 metadata:
   author: jjfroehlich
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Publishing And Peer Review
 
-## Purpose
+Help the user make publication-process decisions and produce bounded artifacts for submission, preprints, peer review, editorial communication, revision, response-to-reviewers, and post-publication error-handling work.
 
-Help the user make publication-process decisions and produce bounded artifacts for submission, peer review, editorial communication, revision, and response-to-reviewers work.
+## Scope and boundaries
 
-## Use this skill when
+Use this skill for journal submission strategy, presubmission inquiries, cover letters, preprint timing/licensing/open review, AI authorship/disclosure and peer-review confidentiality, rejection/transfer/appeal decisions, writing or evaluating peer-review reports, reviewer ethics/COI questions, interpreting editorial decisions, point-by-point reviewer responses, and post-publication correction or retraction triage.
 
-- The user needs a journal submission, presubmission inquiry, cover letter, rejection strategy, transfer decision, or resubmission package.
-- The user is writing, revising, or evaluating a peer-review report.
-- The request concerns reviewer ethics, conflicts of interest, confidentiality, confidential comments, open review, or reviewer overreach.
-- The user needs a response-to-reviewers plan, point-by-point response, or respectful disagreement with reviewer comments.
-- The user asks how to interpret an editorial decision, revision request, or reviewer recommendation.
-
-## Do not use this skill when
-
-- The user primarily wants manuscript prose rewritten; apply a scientific-writing lens instead.
-- The task is figure design, chart choice, or visual communication.
-- The request is about grant review, thesis supervision, career planning, or literature synthesis without a publication-process decision.
-- The user asks for journal rankings or impact-factor strategy without a concrete submission or review artifact.
+Do not use this skill when:
+- The user primarily wants manuscript prose rewritten (apply `scientific-writing` instead).
+- The task is figure design or visual encoding (apply `data-visualization-and-figures` instead).
+- The user wants a multi-lens pre-submission critique across prose and figures together (apply `scientific-feedback` instead).
+- The request is grant review, thesis supervision, career planning, or literature synthesis without a publication-process decision (apply the corresponding domain lens instead).
 
 ## Core workflow
 
-1. Identify the role: author, reviewer, editor-facing correspondent, or mixed role.
-2. Identify the next process action: submit, revise, appeal, transfer, decline, review, respond, or ask the editor a focused question.
-3. Ask only for missing facts that change the next action: decision letter, target journal, review invitation, manuscript type, deadline, or policy constraint.
-4. Route to the narrow playbook: journal submission, editorial process, peer reviewing, reviewer ethics, or response to reviewers.
-5. Separate process guidance from manuscript-quality feedback. Reviewers advise; editors decide. Scientific necessity follows the retained claim, while journal fit and actual procedural requirements are separate judgments.
-6. Produce the requested artifact or decision at the needed scale. Use a response map or checklist when it helps track a substantial package; a short process question may need only a direct answer.
-7. Check ethics, confidentiality, reviewer overreach, or unsupported claims when relevant to the requested publication action; a local editor inquiry does not require a full submission or review audit.
-
-## Output formats
-
-Select only the format that fits the requested deliverable; these are patterns, not mandatory response sections.
-
-- Submission-readiness review with journal-fit risks and missing package items.
-- Cover-letter or presubmission-inquiry outline.
-- Editorial-decision diagnosis with next-step options.
-- Peer-review report outline with major/minor comments and confidential-note guidance.
-- Reviewer-ethics decision memo.
-- Point-by-point response-to-reviewers plan or draft.
+1. Identify the role (author, reviewer, editor-facing correspondent, or mixed) and the next process action (submit, revise, appeal, transfer, decline, review, respond, or ask the editor a focused question).
+2. Ask only for missing facts that change the next action (decision letter, target journal, review invitation, manuscript type, deadline, or policy constraint).
+3. Route to the narrowest matching reference below. Keep process guidance separate from manuscript-quality feedback: reviewers advise, editors decide; scientific necessity follows the retained claim while journal fit and procedures are separate judgments.
+4. Return the requested artifact or decision at the needed scale (submission-readiness review, cover letter/presubmission outline, decision diagnosis, peer-review report, ethics memo, or point-by-point response plan).
+5. Check ethics, confidentiality, coauthor authorization, reviewer overreach, and unsupported claims whenever relevant to the requested publication action.
 
 ## Reference routing
 
-- `references/journal-submission.md`: Use for journal fit, cover letters, submission packages, rejection strategy, appeal, transfer, and resubmission decisions.
-- `references/editorial-process.md`: Use for interpreting editor decisions, revision expectations, reviewer synthesis, and editor communication.
-- `references/peer-reviewing.md`: Use for review invitations, manuscript review workflow, review structure, constructive comments, reviewer overreach, and statistical-review triage.
-- `references/reviewer-ethics.md`: Use for conflict, confidentiality, privileged information, misconduct concerns, confidential comments, open review, or review transfer.
-- `references/response-to-reviewers.md`: Use for response letters, point-by-point plans, respectful disagreement, reviewer misunderstandings, and out-of-scope requested experiments.
-- Open `references/handbook-access.md` when a fuller explanation or worked example would help with the current task.
+- `references/journal-submission.md`: journal fit, cover letters, submission packages, AI authorship/disclosure notes, post-publication error triage, rejection strategy, appeal, transfer, and resubmission decisions.
+- `references/preprints-and-open-review.md`: preprint timing, priority/scooping, CC license trade-offs, portable/collaborative open review, and FAST preprint feedback.
+- `references/editorial-process.md`: interpreting editor decisions, revision expectations, reviewer synthesis, and editor communication.
+- `references/peer-reviewing.md`: review invitations, manuscript review workflow, review structure, constructive comments, reviewer overreach, and statistical-review triage.
+- `references/reviewer-ethics.md`: conflicts of interest, confidentiality, AI tools in peer review, privileged information, misconduct concerns, confidential comments, open review, and review transfer.
+- `references/response-to-reviewers.md`: response letters, point-by-point plans, respectful disagreement, reviewer misunderstandings, and out-of-scope requested experiments.
+- `references/handbook-access.md`: optional fuller explanation or worked examples.
+- `checklists/submission-readiness.md`: pre-submission package, authorization, and fit check.
+- `checklists/review-checklist.md`: structured peer-review report quality and ethics check.
+- `checklists/response-to-reviewers.md`: completeness and tone check for rebuttal packages.
+- `examples/decision-and-response-examples.md`: worked editorial-decision and point-by-point response examples.
+- `examples/reviewer-comment-examples.md`: constructive vs. overreaching reviewer-comment examples.
 
-## Quick checklist
+## Guardrails
 
-Apply only the checks relevant to the requested scope and artifact. Inspect supplied context first; treat `identify` or `clarify` as analysis when the answer is already available, and ask only for missing information that could change the result.
-
-- Role and next process action are explicit.
-- Advice is bounded to the current journal, manuscript, review invitation, or decision letter.
-- Major issues are separated from minor polish.
-- Any requested experiment or analysis is tied to a claim that actually needs it.
-- Sensitive process concerns use the appropriate confidential channel; substantive scientific criticism remains visible to authors and consistent with the recommendation.
-- Submission, public release and reuse have the actual coauthor authorization and permissions; one person's signoff is not authority for everyone.
-- The output tells the user what to send, revise, decline, or ask next.
-
-## Common pitfalls
-
-- Treating a rejection as an appeal problem before diagnosing scope, evidence, novelty, or process error.
-- Writing peer reviews as unprioritized reactions instead of evidence-linked major and minor comments.
-- Asking authors for open-ended new projects when a claim limit, analysis clarification, or future-work statement would address the concern.
-- Responding defensively to reviewers without changing the manuscript or giving a clear rationale.
-
-## Quality bar
-
-- The answer must be role-aware, process-aware, and ethically bounded.
-- The answer must produce a concrete next artifact or decision, not generic publication advice.
-- Reviewer and response language must be calm, specific, actionable, and traceable to manuscript claims.
-- Disagreements must state the concern, evidence or constraint, and the bounded change or non-change.
+- Separate major issues from minor polish, and tie any requested experiment or analysis to a claim that actually depends on it.
+- Keep sensitive process concerns in the confidential channel while keeping substantive scientific criticism visible to authors and consistent with the recommendation.
+- Never assume one coauthor's signoff authorizes submission, public release, or reuse for everyone.
+- Keep disagreements calm, specific, and traceable: state the concern, the evidence or constraint, and the bounded change or non-change.

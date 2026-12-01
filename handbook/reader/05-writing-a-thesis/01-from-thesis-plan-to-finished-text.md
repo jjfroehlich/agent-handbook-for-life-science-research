@@ -6,41 +6,49 @@
 
 # From thesis plan to finished text
 
-A thesis explains the contribution of your research. Published papers may supply much of the material; the thesis also needs to explain how the projects relate and what their findings establish together.
+A thesis does more than staple your PhD projects into one binder. Even if published papers supply most of the data, your examiners want to see how the projects connect and what your body of work establishes as a whole.
 
 <a id="thesis-scope"></a>
 
 ## Choose the thesis scope and structure
 
+<a id="fig-thesis-assembly"></a>
+
+![Diagram showing three left-hand project inputs (published or submitted paper, manuscript in preparation, and unpublished or negative chapter) feeding into a cohesive thesis structure on the right: 1. General Introduction, 2. Data Chapters with consistent notation and credit, 3. General Discussion and Outlook synthesizing across chapters, and 4. Appendices.](../../assets/images/diagram-thesis-assembly.png)
+
+<a id="fig-thesis-assembly-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"></a>
+
+Figure 5.1: Published papers, manuscripts in preparation, and unpublished chapters combine into one thesis through an overarching General Introduction and an integrative General Discussion. Original schematic diagram.
+
 <a id="thesis-local-expectations"></a>**Agree the local expectations.**
 
-Thesis format and length vary between countries, universities and programmes, and with supervisors’ expectations. Check the current requirements and look at recent accepted theses. Before substantial drafting, agree a provisional contents page and length with supervisors, including how much background and general discussion they expect. If you plan to include papers, check the conditions for doing so. [[8]](#ref-thesis-uclthesisformat).
+Thesis formats and length norms vary wildly across countries, universities, and departments—and even between supervisors in the same hallway. Before you write a single full chapter, it’s worth checking your programme’s current rules and skimming two or three recent accepted theses from your group. Once you know what’s allowed, sit down with your supervisors to agree on a provisional table of contents, target length, and how much background and general discussion they expect. If you plan to include published or submitted papers, check the exact conditions for doing so up front [[8]](#ref-thesis-uclthesisformat).
 
 <a id="thesis-length"></a>**Plan the length as well as the contents.**
 
-Check which components count toward the word limit. [[7]](#ref-thesis-cambridgethesislimits). Agree provisional lengths for the chapters, allowing more space for those that need fuller explanation. Page counts are harder to compare because figures, spacing and appended papers affect them. Revisit the estimates after drafting a representative chapter.
+Word-limit rules can catch you off guard late in the game, so find out early which parts count toward the cap—tables, figure legends, references, and appendices are treated differently depending on the university [[7]](#ref-thesis-cambridgethesislimits). From there, you can sketch rough length targets for each chapter, giving more room to studies that need fuller explanation. Word counts are much more reliable than page counts, which shift dramatically with figures, spacing, and appended papers. Once you’ve drafted one representative chapter, revisit your estimates so the rest of the plan stays realistic.
 
 <a id="thesis-question"></a>**State the thesis question and contribution.**
 
-Write a short statement of what the thesis investigates and what the completed work adds. If the projects do not answer one question, explain the topic or approach that connects them.
+Start by writing a short paragraph that names what your thesis investigates and what the completed work adds. If your projects don’t all answer one tidy question, explain the shared biological problem or methodological thread that ties them together.
 
-Identify how the projects relate. For example, one may test an explanation suggested by another, or provide a method used in a later study. Projects can also examine different aspects of the same problem. An unfinished project can belong if its available findings contribute to the thesis; explain what those findings establish and what remains unresolved.
+That framing makes it much easier to see how the projects relate. One study might test an explanation raised by an earlier one, or build a method that a later chapter puts to work, or tackle a different angle of the same problem. An unfinished project can still earn its place if the data you have genuinely contribute to the story—just be candid about what those findings establish and what remains open.
 
-Develop the agreed contents into headings, figure and table titles, with notes about what each chapter will explain. [[1]](#ref-thesis-goslingnoordam2022thesis).
+Once the big picture holds together, you can flesh out your agreed contents into chapter headings, working figure and table titles, and brief notes on what each chapter needs to explain [[1]](#ref-thesis-goslingnoordam2022thesis).
 
 <a id="thesis-format"></a>**Select a format that the programme permits.**
 
-Three useful starting patterns are:
+Most life-science theses follow one of three patterns:
 
-**A continuous monograph.** An introduction establishes the problem, a literature review develops the background, and methods, results and discussion build one sustained account. The review may sit within the introduction, and results and discussion may be combined. This arrangement works when the studies are best understood as parts of one argument. [[5]](#ref-thesis-monashthesisstructure).
+**A continuous monograph.** An introduction sets up the problem, a literature review builds the background, and methods, results, and discussion carry a single sustained argument from start to finish. Depending on local norms, the review can sit inside the introduction, and results and discussion may be combined. This layout shines when your studies are really parts of one continuous story [[5]](#ref-thesis-monashthesisstructure).
 
-**A monograph organized around studies or themes.** A general introduction and, where useful, shared methods precede several research chapters. Each chapter introduces its own question, explains its methods, presents findings and discusses them. A general discussion then brings the studies together. This is a useful option for several related projects, including work that has not become a paper. Whether that work is sufficient for the degree remains a local academic judgment.
+**A monograph organized around studies or themes.** A general introduction—and shared methods, where that saves repetition—leads into several self-contained research chapters, each with its own question, methods, results, and discussion. A general discussion then pulls the threads together at the end. This works well when you have several related projects, including chapters that haven’t been turned into papers yet. Whether unpublished work is sufficient for the degree is always a local academic judgment.
 
-**An article-based, compilation or cumulative thesis.** Papers form part of a larger account that explains their shared background, aims and combined contribution. Connecting chapters may surround the articles, or an integrative account may precede the collected papers. The arrangement and terminology vary, but the intellectual task is similar: explain how the studies fit together and what they establish beyond their individual conclusions. The integrating text needs its own critical argument, even when the papers are already published. [[9]](#ref-thesis-kithesiscompilation).
+**An article-based, compilation, or cumulative thesis.** Published or submitted papers form the core of the thesis, framed by connecting text that explains their shared background, aims, and combined contribution. Some programmes wrap the papers in connecting chapters, while others put an integrative “kappa” or overview chapter up front. Whatever the local layout, the intellectual job is the same: the framing text has to build its own critical argument rather than merely summarizing papers that are already in print [[9]](#ref-thesis-kithesiscompilation).
 
-Front matter usually includes the title, declarations, abstract and contents; references and appendices complete the document. Their required order, additional summaries and any separate impact statement are local choices or requirements. A hybrid structure can be sensible where permitted, but agree its logic before drafting.
+Front matter typically covers the title page, declarations, abstract, and contents, with references and appendices at the back. Their exact order—plus any lay summary or separate impact statement—depends on local rules. A hybrid structure can also make good sense where permitted, as long as you and your supervisors agree on its logic before you start drafting.
 
-Check which parts of published papers you may edit for the thesis. Where changes are permitted, adapt the opening to explain the paper’s place in the thesis, update references and remove repeated overview figures that add no new information. Shared methods can reduce repetition, but each chapter still needs enough context to understand its experiments and assess its findings. [[1]](#ref-thesis-goslingnoordam2022thesis).
+If you’re folding published papers into the thesis, find out what you’re allowed to edit. Where revisions are permitted, it helps to adapt each paper’s opening so its role in the thesis is clear, update the references, and trim repeated overview figures that don’t add new information. Pulling shared methods into a common section cuts down on boilerplate, though every chapter still needs enough local detail for a reader to follow the experiments and judge the results [[1]](#ref-thesis-goslingnoordam2022thesis).
 
 <a id="thesis-map"></a>
 
@@ -48,11 +56,11 @@ Check which parts of published papers you may edit for the thesis. Where changes
 
 <a id="thesis-map-artifact"></a>**Map the chapters.**
 
-Before drafting the general introduction, list each research chapter’s question, main finding and contribution to the thesis. Add the shared background and final synthesis. Check whether readers will understand why one project follows another and which findings the synthesis needs to compare.
+Before drafting the general introduction, it helps to sketch a one-page map listing each research chapter’s question, main finding, and role in the thesis, flanked by the shared background and final synthesis. That overview quickly reveals whether a reader will understand why one project follows another and which results the final synthesis needs to put side by side.
 
 <a id="thesis-example-map"></a>**Example: connecting three completed projects**
 
-In this fictional thesis, three projects examine whether brief heat pulses affect lateral-root emergence in young seedlings.
+Suppose a thesis brings together three projects examining whether brief heat pulses alter lateral-root emergence in young seedlings.
 
 <table>
 <colgroup>
@@ -98,9 +106,9 @@ In this fictional thesis, three projects examine whether brief heat pulses affec
 
 <a id="thesis-local-context"></a>**Give chapters enough local context.**
 
-Put broad background and shared methods in a common chapter where the format permits. Give each research chapter a short introduction to its question and enough methodological context to interpret its results. Cross-reference the common account for detail. [[1]](#ref-thesis-goslingnoordam2022thesis).
+Where your format allows it, moving broad background and shared protocols into a common chapter keeps the thesis from feeling repetitive. Even so, each research chapter needs a brief opening that frames its specific question and enough methodological context to make the results readable on their own, with cross-references back to the common chapter for full details [[1]](#ref-thesis-goslingnoordam2022thesis).
 
-A schematic may need to appear again if readers use it to understand a new comparison. A general overview figure usually belongs in the introduction. Revisit the literature for paper-derived chapters: work published since submission may change how you interpret their findings.
+You don’t have to forbid every repeated figure, either. A general overview schematic belongs in the introduction, but reprinting a focused diagram later is fine when readers need it right in front of them to follow a new comparison. And for chapters adapted from older papers, it’s worth checking the recent literature: a study published since your paper came out may sharpen—or complicate—how you interpret those findings now.
 
 <a id="thesis-integration"></a>
 
@@ -108,79 +116,79 @@ A schematic may need to appear again if readers use it to understand a new compa
 
 <a id="thesis-general-introduction"></a>**Write an introduction for the whole thesis.**
 
-Introduce the research area, explain the unresolved problem and state the thesis contribution early. Use the chapter map to select the background readers need before the first research chapter. Explain the scope of the work and finish with a brief account of how the chapters develop the answer. [[2]](#ref-thesis-jansen2025thesisintroduction); [[3]](#ref-thesis-lemprierethesisintroduction).
+A strong thesis introduction gets to the point early: it introduces the research area, explains the unresolved problem, and states what your thesis contributes [[2]](#ref-thesis-jansen2025thesisintroduction). Your chapter map is the best filter for deciding what background readers actually need before Project 1, so you don’t wander into textbook territory. Close the introduction by clarifying the scope of the work and walking the reader briefly through how the chapters build the answer [[3]](#ref-thesis-lemprierethesisintroduction).
 
-Draft a short introduction early to test the proposed structure. Keep collecting relevant literature and notes, then develop the full account once the research chapters are stable. [[1]](#ref-thesis-goslingnoordam2022thesis). For project-level openings and literature transitions, see [Titles, abstracts and introductions](../04-writing-a-paper/02-titles-abstracts-and-introductions.md#opening-chapter).
+Many writers find it easiest to draft a short working introduction early to stress-test the thesis structure, keep gathering notes and papers as they write, and then polish the full introduction once the research chapters have settled [[1]](#ref-thesis-goslingnoordam2022thesis). For project-level openings and literature transitions, see [Titles, abstracts and introductions](../04-writing-a-paper/02-titles-abstracts-and-introductions.md#opening-chapter).
 
 <a id="thesis-opening-functions"></a>**Introduction, background, motivation and significance**
 
-These are functions, not mandatory headings. Their order and emphasis depend on the work and the agreed format. [[6]](#ref-thesis-monashthesisintro).
+The six elements below are jobs your opening needs to do, not mandatory section headings. Their order and weight will depend on your projects and agreed format [[6]](#ref-thesis-monashthesisintro).
 
-**Introduction: orient the reader.** Establish the topic, question and route through the thesis. The opening may lead to a separate background chapter or incorporate the fuller literature review.
+**Introduction: orient the reader.** Establish the topic, the central question, and the route through the thesis. Depending on your format, this opening can either lead into a separate background chapter or house the full literature review itself.
 
-**Background or literature review: establish the basis for the question.** Explain the necessary concepts and critically compare what is known, disputed or missing. Include the breadth needed to understand the studies, while connecting each topic to a later question, design choice or interpretation.
+**Background or literature review: establish the basis for the question.** Walk the reader through the core concepts and critically compare what’s established, disputed, or missing. Cover enough breadth to make the studies intelligible, while tying each thread to a later question, design choice, or interpretation.
 
-A separate literature chapter helps when several studies rely on a substantial shared account. Integrating the review into the introduction can work for a shorter, tightly connected thesis; study-specific context can remain in each research chapter. For the seedling example, a common account of root development avoids repeating it three times, while the timing study still needs its own account of developmental stages. Choose the arrangement that makes the argument accessible within the permitted format, rather than treating a separate review chapter as evidence of greater rigor.
+A separate literature chapter pays off when several projects lean on a large body of shared background. Folding the review into the introduction often works better for a tighter, shorter thesis, leaving study-specific context inside each research chapter. In the seedling example, a shared account of root development avoids repeating the same anatomy three times, while the timing study still needs its own explanation of developmental stages. Pick whichever layout makes the argument easiest to follow within your programme’s rules—a standalone review chapter isn’t automatically more rigorous.
 
-**Motivation or rationale: explain why the investigation matters.** Explain why the question is worth answering and how your approach could help. Saying that little is known leaves the reader to work out why knowing more would be useful.
+**Motivation or rationale: explain why the investigation matters.** Spell out why the question is worth answering and how your approach moves things forward. Simply noting that “little is known” leaves examiners wondering why anyone should care.
 
-**Aims, questions or hypotheses: specify the task.** State what the thesis investigates and how the studies contribute. If a study tests a hypothesis, explain the prediction used to test it. Do not invent prior hypotheses for exploratory or resource-building work.
+**Aims, questions or hypotheses: specify the task.** Lay out what the thesis investigates and what each study contributes. When a project tests a specific hypothesis, state the prediction that puts it on the line. For exploratory or resource-building work, say so plainly instead of retrofitting a hypothesis after the fact.
 
-**Contribution and significance: preview what the thesis adds.** Name the new evidence, method, resource or understanding and why it matters. Keep this preview proportionate to the completed work; develop the interpretation in the discussion.
+**Contribution and significance: preview what the thesis adds.** Point directly to the new evidence, method, resource, or understanding and explain why it matters. Keep this preview proportional to what you actually completed, saving the full interpretation for the discussion.
 
-**Impact: explain possible or demonstrated use.** Identify who could use the work and how. Benefits may lie within research itself. Distinguish prospective uses from demonstrated effects, and place this account where it fits the thesis rather than assuming a separate statement is needed. [[10]](#ref-thesis-uclthesisimpact).
+**Impact: explain possible or demonstrated use.** Name who could use the work and how, keeping in mind that genuine impact often lives within research itself. Be careful to separate demonstrated effects from prospective applications, and place this discussion where it fits naturally rather than assuming you need a separate impact statement [[10]](#ref-thesis-uclthesisimpact).
 
 <a id="thesis-background-plan"></a>**Build the background around the thesis questions.**
 
-Work backward from the chapter map to select the background and arrange it so that the aims follow naturally. [Comparing and synthesizing papers](../02-reading-the-literature/03-comparing-and-synthesizing-papers.md#synthesis-chapter) explains how to compare evidence and evaluate conflicting accounts.
+Working backward from your chapter map is the surest way to choose background material so that your aims feel like the natural next step. [Comparing and synthesizing papers](../02-reading-the-literature/03-comparing-and-synthesizing-papers.md#synthesis-chapter) covers how to weigh evidence and handle conflicting studies.
 
-For the fictional seedling thesis, introduce heat exposure and root development, then explain why lateral-root emergence and primary-root length are different outcomes. Review what is known about their dependence on developmental timing. Because conditions other than heat differed in the greenhouse, the second project tests heat exposure under controlled conditions. The third asks whether the response differs with the seedlings’ age. Together, the studies help identify which effect needs a mechanistic explanation. They may guide later experiments, but do not demonstrate improved crop performance.
+In the seedling thesis, that means introducing heat exposure and root development first, then explaining why lateral-root emergence and primary-root length measure different biological outcomes, and finally reviewing what’s known about developmental timing. Because greenhouse conditions varied beyond temperature alone, Project 2 isolates heat exposure under controlled conditions, and Project 3 asks whether seedling age changes the response. Together, the three studies pin down which effect calls for a mechanistic explanation. They can guide follow-up experiments, though they don’t demonstrate improved crop performance in the field.
 
 <a id="thesis-methods-results"></a>
 
 ## Write the methods and results chapters
 
-The principles in [Methods, results and figure legends](../04-writing-a-paper/03-methods-results-and-figure-legends.md#reporting-chapter) apply to theses too: describe what was done reproducibly, organize findings around questions and comparisons, report uncertainty, and keep prose, figures and legends consistent. A thesis gives these principles more room and may distribute them across several chapters.
+The reporting principles in [Methods, results and figure legends](../04-writing-a-paper/03-methods-results-and-figure-legends.md#reporting-chapter) hold for theses just as much as for journal articles: describe what you did clearly enough to reproduce, organize results around questions and comparisons, report uncertainty, and keep prose, figures, and legends in sync. A thesis simply gives you more room to do that well, often spread across several chapters.
 
-**Methods explain both how and why.** Describe the procedures and analysis, including why you chose them and which assumptions or limitations affect the conclusions. Include validation or method development needed to show that a measurement can answer the research question. Common procedures can appear in a shared account; explain each study’s design and modifications in its own chapter. [[11]](#ref-thesis-monashthesismethods).
+**Methods explain both how and why.** Beyond listing procedures and analyses, explain why you chose them and which assumptions or limitations shape what you can conclude. If you had to validate or adapt an assay to show it could answer your question, that belongs here too. Shared protocols can live in a common methods section, leaving each research chapter free to explain its own experimental design and modifications [[11]](#ref-thesis-monashthesismethods).
 
-**Results establish what the evidence shows.** Introduce each question or comparison, present the finding and direct readers to its support. Include negative or inconclusive findings when they affect the answer. A thesis can accommodate fuller controls, validation and exploratory work than a short article, but each addition should serve the argument. Keep essential evidence in the main account and use appendices for supporting detail. Whether interpretation accompanies each result or follows in a separate discussion, make the distinction between observation and explanation clear.
+**Results establish what the evidence shows.** Frame each question or comparison, state what you found, and point readers to the supporting figure or table. Negative and inconclusive results belong in the main text whenever they affect the answer. A thesis has space for fuller controls, validation runs, and exploratory checks than a tight journal paper, though every addition still has to earn its keep in the argument. Keep the essential evidence up front and tuck supporting details into appendices. Whether you interpret results as you go or save interpretation for a separate discussion, keep the boundary between observation and explanation unmistakable.
 
 <a id="thesis-synthesis"></a>
 
 ## Bring the findings together
 
-Begin the final synthesis with what the thesis establishes. Use the findings from different chapters to explain that answer: one study may test an explanation suggested by another, or show that a result depends on particular conditions. Discuss disagreements and explain which conclusions remain uncertain. A reader should finish with an understanding of the combined contribution, rather than another summary of each chapter.
+The final synthesis works best when it opens with what the thesis actually establishes, rather than recapping Chapter 1, then Chapter 2, then Chapter 3. Pull findings from different chapters together to build that answer—showing how one study tests an explanation suggested by another, or reveals that an effect depends on specific conditions. Address disagreements candidly and flag what’s still uncertain so the reader walks away with a clear view of the combined contribution.
 
 <a id="thesis-discussion-functions"></a>**Discussion, synthesis and implications**
 
-A research chapter’s discussion interprets that study; the general discussion asks what the whole thesis establishes. The functions below may form sections or recur within a discussion organized by theme. Use the detailed advice in [Discussion and conclusions](../04-writing-a-paper/04-discussion-and-conclusions.md#discussion-chapter) at both scales.
+A research chapter’s discussion interprets that individual study, while the general discussion asks what the whole thesis adds up to. The six functions below can serve as headings or weave through a discussion organized by theme. For detailed guidance at both scales, see [Discussion and conclusions](../04-writing-a-paper/04-discussion-and-conclusions.md#discussion-chapter).
 
-**Overall answer: return to the thesis question.** State what can now be concluded, including a partial answer where necessary. Use a brief summary of the decisive findings to support it.
+**Overall answer: return to the thesis question.** State clearly what can now be concluded—including a partial answer if that’s what the data support—backed by a crisp summary of the decisive findings.
 
-**Interpretation and synthesis: explain the relationships.** Show whether studies reinforce, qualify or challenge one another. Differences between systems, measurements or conditions may explain an apparent conflict. A methodological chapter may enable a later result rather than provide another test of the same claim.
+**Interpretation and synthesis: explain the relationships.** Show where your studies reinforce, qualify, or push against one another. An apparent conflict often comes down to differences in systems, measurements, or conditions. Remember, too, that a methods chapter may enable a later result rather than offer an independent test of the same claim.
 
-**Comparison with the literature: locate the contribution.** Explain how the combined findings change, extend or support existing understanding. Discuss relevant evidence that disagrees, and distinguish what your work establishes from explanations proposed by others. [[12]](#ref-thesis-monashthesisdiscussion).
+**Comparison with the literature: locate the contribution.** Spell out how your combined findings extend, refine, or challenge current thinking. Engage fairly with studies that disagree, and keep a clean line between what your experiments establish and explanations proposed by others [[12]](#ref-thesis-monashthesisdiscussion).
 
-**Limitations and alternatives: explain what remains uncertain.** Identify conclusions that depend on an untested assumption or a measurement limitation, and discuss other explanations that still fit the findings. Consider weaknesses shared by the studies: repeating a result does not remove a bias present in every experiment.
+**Limitations and alternatives: explain what remains uncertain.** Point out conclusions that rest on an untested assumption or a measurement constraint, and weigh alternative explanations that still fit the data. Pay special attention to weaknesses shared across chapters, since repeating a result doesn’t erase a bias baked into every experiment.
 
-**Significance and implications: explain what follows.** Develop the contribution previewed in the introduction. Separate a change in scientific understanding from a potential application, and state what further evidence the application would require.
+**Significance and implications: explain what follows.** Build out the contribution you previewed in the introduction. Keep a clear boundary between a shift in scientific understanding and a potential practical application, spelling out what further evidence an application would take.
 
-**Future work: choose the questions that follow.** Select a few unresolved questions raised by the findings. For each, explain what the proposed experiment would help you learn.
+**Future work: choose the questions that follow.** Rather than listing every conceivable follow-up, pick a few sharp unresolved questions raised by your findings and explain what each proposed experiment would actually let you learn.
 
-For the fictional thesis, the central synthesis paragraph could read:
+For the seedling thesis, the opening paragraph of the general synthesis might read like this:
 
 <a id="thesis-example-synthesis"></a>**Example: a general-synthesis paragraph**
 
 Brief heat pulses reduced lateral-root emergence in sterile culture, with a stronger response to exposure early in seedling development. Primary-root length remained unchanged, suggesting that the treatment affected root branching rather than uniformly slowing root growth. These controlled experiments provide a possible explanation for the reduced emergence observed under the greenhouse heat regime, where other environmental conditions also varied. The timing result now directs attention to the developmental processes that make early seedlings more sensitive to heat exposure.
 
-The synthesis starts with the controlled result, then uses it to interpret the greenhouse pattern. Its order differs from the chapter map because the paragraph is organized around the answer.
+Notice how the paragraph opens with the controlled result and then uses it to interpret the greenhouse pattern. The order flips the chapter map because the synthesis is organized around the answer rather than chronology.
 
-For a complex synthesis, use a table to compare what different projects establish about the same question, including conditions under which their findings differ.
+When you’re juggling a complex synthesis across several projects, a summary table can help readers see at a glance what each study establishes about the same question and where their conditions diverge.
 
 <a id="thesis-conclusion"></a>**The conclusion**
 
-A separate conclusion can be useful after a substantial general discussion; a combined ending can suffice where the format permits and the answer is already clear. State the overall contribution, its scope and, where useful, the next question that follows from it. Develop detailed interpretations and present essential evidence in the preceding chapters. [[4]](#ref-thesis-georgemccombes2024thesisconclusion).
+After a long general discussion, a short standalone conclusion can give the thesis a clean landing, though a combined ending works fine when your format allows it and the answer is already unmistakable. Either way, keep it focused on the overall contribution, its scope, and the main question that follows—your evidence and detailed arguments should already be on the page in earlier chapters [[4]](#ref-thesis-georgemccombes2024thesisconclusion).
 
 <a id="thesis-completion"></a>
 
@@ -188,9 +196,9 @@ A separate conclusion can be useful after a substantial general discussion; a co
 
 <a id="thesis-backward-plan"></a>**Work backward from the submission date.**
 
-List what already exists and what each unfinished chapter still needs. Working backward from submission, allow time for final checks and approvals, review of the complete draft, chapter revisions and any unfinished analysis or figures. Include permissions and declarations. Assign each task to a person and agree when it will be ready, leaving time for anyone whose work depends on it.
+Most thesis crunches happen because people schedule only the writing and forget how long review, formatting, and sign-offs take. Start by taking stock of what’s already drafted and what each remaining chapter still needs. Then work backward from your submission deadline, blocking out real time for final checks and approvals, a full-draft read-through, chapter revisions, and any unfinished analyses or figures—plus copyright permissions and declarations. Every task needs a clear owner and a target date that leaves breathing room for whoever is waiting on it next.
 
-For work that may not finish, agree when to decide whether to continue and what you need to know to make that decision. Also agree what the thesis will contain if the work stops. You can then complete the document without leaving its scope dependent on an open-ended experiment.
+If an experiment or analysis might not wrap up in time, agree in advance on a cutoff date for deciding whether to keep going and what evidence you’ll use to make that call. Agree just as clearly on what the thesis will include if you stop. That way your graduation timeline isn’t held hostage by an open-ended experiment.
 
 <table>
 <colgroup>
@@ -229,19 +237,19 @@ For work that may not finish, agree when to decide whether to continue and what 
 </tbody>
 </table>
 
-Discuss what you would do if a critical step is delayed. You may need to narrow a claim, change the chapter order or revise the submission date. Agree the response with supervisors and update the affected chapters and schedule. [[1]](#ref-thesis-goslingnoordam2022thesis).
+It also pays to talk through a fallback plan before a bottleneck hits. If a key step slips, you might need to narrow a claim, reorder chapters, or move the submission date—agree on the response with your supervisors and update the affected chapters and schedule together [[1]](#ref-thesis-goslingnoordam2022thesis).
 
 <a id="thesis-last-project"></a>**Decide what to do with the last project.**
 
-When the last project has not yet become a paper, decide which deadline matters more. Write the paper first if competition, priority or a coauthor commitment requires rapid submission. Write the thesis chapter first if the thesis needs the fuller account and publication timing allows it. Reconsider the choice when the data, competition or graduation deadline changes. [[1]](#ref-thesis-goslingnoordam2022thesis).
+When your final project isn’t a paper yet, the choice between drafting the manuscript or the thesis chapter first comes down to which deadline has sharper teeth. If a competing lab, priority concern, or coauthor timeline demands fast submission, write the paper first. If the thesis needs the fuller account and publication can wait a few months, write the thesis chapter first—and stay ready to revisit that call if the data, competition, or graduation deadline shifts [[1]](#ref-thesis-goslingnoordam2022thesis).
 
-If the selected thesis format requires accepted publications, include that dependency in the submission plan. Finishing the prose cannot substitute for a publication requirement; discuss permitted alternatives early if acceptance is uncertain.
+One catch: if your chosen thesis format requires accepted publications, build that dependency right into your timeline. Clean prose can’t substitute for an acceptance letter, so if a paper’s timeline looks shaky, talk to your supervisors and programme office early about permitted alternatives.
 
 <a id="thesis-check"></a>
 
 ## Check the complete document
 
-Read the general introduction, research-chapter openings and final synthesis together. They should name the same question or framework, assign each chapter a distinct role and state compatible conclusions. Then inspect the rendered thesis against the current programme requirements: chapter order, cross-references, references, figure and table numbering, declarations, permissions, acknowledgements and deposit files. Return to the map if this check exposes a chapter that promises or concludes something different.
+Before you call the draft done, read the general introduction, each research chapter’s opening, and the final synthesis back to back. Together they should point to the same question or framework, give every chapter a clear job, and reach compatible conclusions. If that read-through turns up a chapter promising one thing and concluding another, go back to your chapter map and fix the mismatch. Once the argument holds, inspect the rendered thesis line by line against your programme’s current submission rules—chapter order, cross-references, citations, figure and table numbering, declarations, permissions, acknowledgements, and deposit files.
 
 <a id="thesis-checklist"></a>**Before submitting the thesis**
 

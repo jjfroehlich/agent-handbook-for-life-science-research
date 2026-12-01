@@ -1,10 +1,10 @@
 ---
 name: data-visualization-and-figures
-description: "Choose or critique scientific plots, tables, image panels and explanatory figures. Exclude plotting-code fixes and implementation of settled visual specifications."
+description: "Choose or critique scientific plots, tables, image panels and explanatory figures. Exclude plotting-code fixes, implementation of settled visual specifications, and talk or poster narrative structure."
 license: MIT
 metadata:
   author: jjfroehlich
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Data Visualization And Figures
@@ -31,7 +31,12 @@ Help the reader make the scientific comparison accurately and easily. Use this s
 - `references/conceptual-figures.md`: graphical abstracts, mechanisms, spatial claims, arrows and known versus hypothesized relations.
 - `references/publication-technical-requirements.md`: medium, formats, editable masters, reproducible revisions and export inspection.
 
-Use `checklists/publication-readiness.md` for an actual readiness pass and `examples/` for concrete applications. Consult `references/handbook-access.md` optionally when a fuller explanation or worked figure would help. The bundled reasoning works without the handbook; a text edition alone cannot establish visual quality.
+- `checklists/figure-critique.md`: structured critique pass for plots, image panels, and explanatory figures.
+- `checklists/publication-readiness.md`: final technical and visual readiness pass before export or submission.
+- `examples/figure-review.md` and `examples/visual-readiness-examples.md`: concrete critique and readiness patterns.
+- `references/handbook-access.md`: optional deeper explanation or worked figures. The bundled reasoning works without the handbook; a text edition alone cannot establish visual quality.
+
+For talk or poster narrative structure and delivery, apply the `scientific-communication` lens; for multi-lens critique spanning writing and figures together, apply `scientific-feedback`.
 
 ## Deliver the requested result
 

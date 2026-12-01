@@ -6,13 +6,13 @@
 
 # Choosing an advisor and research environment
 
-Two laboratories can work on equally interesting questions yet offer very different training. Read their work, talk with each prospective advisor, and ask current and former members how projects and supervision develop in practice. Compare the research, the support you need and the working environment before choosing. [[1]](#ref-advisor-barres2013advisor); [[2]](#ref-advisor-kamens2014mentor).
+Two labs can study equally exciting questions and still feel like completely different worlds to work in. One might give you tight feedback, clear expectations, and a launchpad into your next role; the other might leave you drifting for two years wondering whether your project is even working. Before you commit to a PhD or postdoc, look past the papers and reputation. Talk to the advisor, talk privately to current and former lab members, and find out how projects and mentoring actually work day to day [[1]](#ref-advisor-barres2013advisor).
 
 <a id="advisor-stage"></a>
 
 ## Decide what you need from the position
 
-Start with the outcome you need from the training period. A PhD and a postdoc both involve research, but they make different demands of supervision.
+A great lab for one person can be a bad fit for another. What you need from an advisor changes dramatically between a PhD and a postdoc.
 
 <table>
 <colgroup>
@@ -30,26 +30,26 @@ Start with the outcome you need from the training period. A PhD and a postdoc bo
 <tbody>
 <tr>
 <td>PhD</td>
-<td>Learn to frame questions, conduct and interpret research, communicate results, and leave with several viable directions.</td>
-<td>How is a new student taught? How often is feedback available? Who can advise if the first project or supervision arrangement does not work?</td>
+<td>Learn to frame questions, run and interpret experiments, write and present clearly, and finish with viable next options.</td>
+<td>How do new students actually learn the ropes? How often will I get feedback? Who steps in if my first project or supervision stalls?</td>
 </tr>
 <tr>
 <td>Postdoc</td>
-<td>Extend or redirect expertise while developing work, visibility and support for the intended next role.</td>
-<td>What new capability, research direction or independent contribution can this position build? What work can the postdoc lead or carry forward? How does the supervisor support the next search?</td>
+<td>Expand or pivot your expertise while building independent work, visibility, and backing for your next step.</td>
+<td>What new capability or distinct line of work can I own here? What can I take with me when I leave? How actively does the PI back alumni on the job market?</td>
 </tr>
 </tbody>
 </table>
 
-Write down your priorities and any conditions you cannot accept. A student learning to design experiments may need frequent early feedback; a postdoc preparing for an independent position may need opportunities to develop and carry forward a distinct research direction. Ask about support for the career you intend to pursue, including work outside academia. [[2]](#ref-advisor-kamens2014mentor).
+Before you start interviewing, jot down your real priorities and any hard dealbreakers. If you’re entering a PhD and still learning how to design experiments, weekly hands-on feedback might matter far more than total freedom. If you’re a postdoc aiming for an independent group, you’ll care much more about carving out a project you can carry with you. Be honest about your career goals too—including whether you’re open to roles outside academia—and pay attention to how the advisor reacts [[2]](#ref-advisor-kamens2014mentor).
 
-For a PhD, identify who provides advice beyond the primary supervisor, such as a committee member or programme director. Ask how that person becomes involved if supervision or progress is difficult.
+For a PhD, it’s also worth checking who else sits in your corner besides your primary advisor. A thesis committee or program director only helps if they actually step in when a project or mentoring relationship hits trouble.
 
 <a id="advisor-evidence"></a>
 
 ## Learning how the laboratory works
 
-Keep notes for each serious option, recording who described a practice and what you observed yourself. Compare these accounts: do the advisor and trainees describe similar supervision, or do their experiences differ?
+It’s surprisingly easy to walk out of a friendly visit thinking a lab is wonderful, only to realize later that you never asked how anything works. Keep simple notes for each serious option—separating what the advisor told you from what you heard from trainees or saw yourself. The most revealing signal is often whether those accounts line up.
 
 <table>
 <colgroup>
@@ -65,80 +65,88 @@ Keep notes for each serious option, recording who described a practice and what 
 <tbody>
 <tr>
 <td>Supervision</td>
-<td>Meeting patterns, feedback on drafts and data, who provides day-to-day teaching. “Can you describe how a new trainee’s project is discussed in its first few months?”</td>
+<td>Meeting frequency, turnaround time on drafts, and who teaches day-to-day bench or coding skills. <em>“How does a new trainee’s project usually get discussed in the first few months?”</em></td>
 </tr>
 <tr>
 <td>Research and learning</td>
-<td>Questions the group works on, project choice, access to methods and room to develop ideas. “How have recent trainees moved from an initial task to a question they led?”</td>
+<td>How projects get chosen, which methods you’ll learn, and how much room trainees have to shape ideas. <em>“How have recent trainees moved from a starter task to a question they led?”</em></td>
 </tr>
 <tr>
 <td>Credit and collaboration</td>
-<td>How ideas, data, authorship and shared projects are discussed. “Could you describe a recent collaboration and how contributions were decided?”</td>
+<td>How authorship, data ownership, and shared projects are handled before tensions arise. <em>“Could you walk me through a recent collaboration and how authorship was decided?”</em></td>
 </tr>
 <tr>
 <td>Resources and feasibility</td>
-<td>Current support, essential equipment or collaborators, and realistic project scope. “What resources are already committed to this work, and what would require a new decision?”</td>
+<td>What funding, equipment, and collaborator access already exist versus what’s still pending. <em>“What’s already funded for this project, and what depends on a grant that isn’t awarded yet?”</em></td>
 </tr>
 <tr>
 <td>Trainee trajectories</td>
-<td>Completion, publications or other outputs, and the range of next roles people have entered. “May I speak with a recent alumnus about how the group supported their next step?”</td>
+<td>Time to completion, outputs, and where alumni actually land. <em>“Could I talk to a recent alumnus about how the lab supported their next step?”</em></td>
 </tr>
 <tr>
 <td>Environment</td>
-<td>How colleagues help one another, what happens when work stalls, and whether people can ask difficult questions. “What did the group do when a recent project ran into a serious obstacle?”</td>
+<td>How people help each other, what happens when experiments stall, and whether trainees can push back safely. <em>“What happened the last time a project in the lab hit a serious wall?”</em></td>
 </tr>
 </tbody>
 </table>
 
-Read recent papers before these conversations. Ask how a possible project would build on that work, which methods you would need to learn and who would teach them. Confirm the funding and facilities available for your work, including what depends on a pending application. [[1]](#ref-advisor-barres2013advisor).
+Read a couple of the lab’s recent papers before your conversations so you can ask grounded questions. You want to know how a potential project builds on that work, which methods you’ll need to pick up, who will teach them, and whether the money and core equipment are already in place [[1]](#ref-advisor-barres2013advisor).
 
 <a id="advisor-conversations"></a>
 
 ## Conversations and visits
 
-Talk with people at different points in the laboratory: a newer member, someone approaching a transition, and, where possible, a former member. A visit, rotation or attendance at a lab meeting can reveal how questions are handled and who participates. Conversations away from the immediate selection setting may make it easier for people to explain ordinary practice. Ask the same core questions of several people, but leave room for what they think matters. [[2]](#ref-advisor-kamens2014mentor); [[3]](#ref-advisor-sabbagh2021postdoc).
+Try to talk with people at different stages: someone who joined recently, someone getting ready to leave, and—if you can—a former lab member. Sitting in on a lab meeting or doing a rotation shows you things no interview can: who speaks up, how criticism lands, and whether people look engaged or exhausted. Informal chats away from the formal interview schedule usually produce much more candid answers [[3]](#ref-advisor-sabbagh2021postdoc).
 
-Ask for concrete examples: “Could you describe the feedback on the last paper or project proposal?” Follow up on how the advisor helped when a trainee was stuck or a project needed to change direction. Ask how decisions about credit were made. Compare the advisor’s account with those of current and former members.
+General questions like *“Is the PI nice?”* rarely tell you much. Ask for concrete stories instead: *“What was the feedback like on your last draft or fellowship?”* or *“What happened when your project needed to pivot?”* Compare what you hear from trainees with how the advisor described the same situations.
 
-Give people room to decline a question, and keep private accounts confidential. One concerning account is enough to seek support or prefer another option; it does not need to become a proven pattern first. Further accounts may clarify what is happening, but consider what each person can know and what might limit candor. Alumni may still depend on the advisor for credit, references or access. Seek independent advice where useful and safe, especially when the advisor’s explanation conflicts with a member’s account. [[2]](#ref-advisor-kamens2014mentor).
+Always give people an easy out if they’d rather not answer, and keep private conversations confidential. If someone raises a serious red flag, take it seriously—you don’t need three independent witnesses before deciding a lab isn’t right for you. At the same time, remember what each person can realistically know and why they might hold back; even alumni often still rely on their former PI for reference letters or ongoing papers [[2]](#ref-advisor-kamens2014mentor). If a trainee’s warning directly contradicts the advisor’s pitch, talk to someone independent you trust before making a move.
 
-When the concern is concrete harmful conduct, consider the dependencies that shape the next step: funding, degree decisions, residence, authorship, references and access to work. Do not make confrontation, formal reporting, disclosure or immediate exit a condition of receiving support. Before using a channel, find out its remit and what confidentiality it can actually offer. Leaving a group does not necessarily end these dependencies [[4]](#ref-advisor-ayres2022); [[5]](#ref-advisor-bennett2018).
+When you’re already in a lab and dealing with genuinely harmful behavior, slow down and map out what’s tied to the advisor: your stipend, visa or residency, degree sign-offs, authorship, and references. You never owe anyone a direct confrontation or a formal report just to get help. Before you approach an ombuds office, graduate dean, or HR, ask what they can actually do and how confidential the conversation is—and remember that leaving a lab doesn’t automatically untangle every dependency [[4]](#ref-advisor-ayres2022); [[5]](#ref-advisor-bennett2018).
 
-Different problems can need different responses. Absence may call for realistic contact arrangements or another available mentor; delayed required sign-off may call for a deadline and an alternative authorized route. Assess unrelated tasks against workload and training goals. Restricted outside advice or weak advocacy may call for complementary independent mentors; appropriation or coercion may call for safe institutional or change-of-environment options [[6]](#ref-advisor-chopra2016). These are possibilities, not diagnoses or an escalation sequence: safety, readiness and continuing dependencies take precedence over prescriptions to confront or leave.
+Not every advisor problem calls for the same fix. If your PI is simply stretched thin and hard to reach, setting predictable check-ins or adding an active co-mentor can often solve it. If they stall on required signatures or milestones, put a clear deadline in writing and find out who else in the department can sign off. If unrelated chores are eating your training time, measure them against your degree or fellowship goals. And if you’re facing credit theft, bullying, or coercion, that’s a different category altogether—your safety and exit options come first, and confidential institutional support beats trying to argue your way out [[6]](#ref-advisor-chopra2016).
 
-<a id="advisor-evidence-example"></a>**Example: compare a laboratory through evidence**
+<a id="advisor-evidence-example"></a>**Example: comparing two PhD labs on evidence**
 
-In this fictional comparison, Mina is choosing between two PhD laboratories in the same field. She needs structured feedback while learning to frame a project, but she also wants room to develop an independent question.
+Mina is choosing between two PhD labs in the same field. She knows she wants regular feedback while she learns how to frame a project, even though she also hopes to build her own question later.
 
-**Laboratory A:** the advisor and two trainees describe weekly individual meetings. An alumnus recalls detailed feedback on an early proposal. A student explains how a lab discussion helped narrow a stalled project to a related, feasible question. The first-year project would sit within a funded collaboration, so its initial scope is relatively narrow and day-to-day teaching would often come from a senior postdoc.
+**Lab A:** Both the PI and two students mention weekly 1-on-1s. An alumnus remembers getting thorough markup on an early fellowship draft, and a current student describes how a lab meeting helped narrow a stalled screen into a doable question. The trade-off: Mina’s first-year project sits inside a funded collaboration, so the starting scope is narrower and a senior postdoc would handle most of her day-to-day bench training.
 
-**Laboratory B:** the research question matches Mina’s interests more closely, and two trainees value the freedom to shape their projects. The advisor schedules individual meetings every two weeks, and a staff scientist offers regular methods guidance. An alumnus describes developing a question in the group and carrying that line of work into the next position. When one project stalled, the trainee moved to a new question and another researcher took over the original work. The trainee says the advisor supported the change, although the first months required more independent planning than Mina expects to manage comfortably.
+**Lab B:** The science is closer to Mina’s favorite topic, and trainees love having freedom to steer their projects. The PI meets individually every two weeks, while a staff scientist helps with methods. An alumnus built an independent project there and took it to a postdoc. When another trainee’s project stalled, the PI supported a pivot while someone else picked up the original thread—though that trainee admits the first few months took a lot of self-directed planning.
 
-Mina chooses Laboratory A. She accepts a narrower starting project and more day-to-day dependence on a senior postdoc because weekly feedback meets her immediate training need. Laboratory B offers the closer topic, earlier ownership and a credible route to independence, but expects more planning between meetings. A student who already works confidently with that method might reasonably choose it.
+Mina picks **Lab A**. She’s willing to start with a tighter project and lean on a senior postdoc because weekly feedback matches what she needs right now. Lab B offers a closer topic and faster ownership, and a student who already knows the main assay cold might happily pick it instead.
+
+<a id="fig-advisor-comparison"></a>
+
+![Dumbbell dot plot comparing Lab A (blue circles) and Lab B (orange diamonds) across five dimensions from lower to stronger: Structured weekly feedback (Lab A stronger), Early project independence (Lab B stronger), Topic match to interest (Lab B stronger), Day-to-day bench teaching (Lab A stronger), and Alumni track record (both strong).](../../assets/images/diagram-advisor-comparison.png)
+
+<a id="fig-advisor-comparison-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"></a>
+
+Figure 1: Evaluating two prospective labs across separate dimensions—rather than collapsing everything into one vague impression—makes the real trade-off between closer mentoring and earlier independence visible. Original schematic diagram.
 
 <a id="advisor-decision"></a>
 
 ## Compare the opportunities
 
-Compare the opportunities against your priorities. You might accept less freedom in exchange for closer initial supervision, but first establish what that supervision would involve. For a new group with no alumni, ask who will provide day-to-day training while it is being established. Observe scientific discussions where possible and find out what support the department offers. [[1]](#ref-advisor-barres2013advisor).
+Line your options up against what you actually need right now. Trading some early independence for closer mentoring can be a smart move, as long as you know who’s really going to provide that mentoring. If you’re considering a brand-new PI with no alumni yet, ask how day-to-day training will work while the lab is getting off the ground, sit in on a discussion if you can, and check how supportive the surrounding department is [[1]](#ref-advisor-barres2013advisor).
 
-For a PhD, check whether the programme provides alternatives if the initial project or advisor arrangement does not work. For a postdoc, discuss how you could develop a distinct contribution and what support you would receive for the next position. Agree which projects you could take with you and which collaborations would continue. [[2]](#ref-advisor-kamens2014mentor); [[3]](#ref-advisor-sabbagh2021postdoc).
+For a PhD, check whether the program gives you a clean safety net if the first project or lab match doesn’t work out. For a postdoc, talk openly—before accepting—about what distinct line of work you can build, which projects you can take with you, and how the PI supports alumni applying for their next role [[3]](#ref-advisor-sabbagh2021postdoc).
 
-Resolve the questions that could change your choice before accepting. Record the agreed project, supervision and funding arrangements so you and the advisor can revisit them when work begins.
+Clear up any dealbreaker questions before you say yes, and write down what you agreed on regarding project scope, supervision, and funding so you both have a shared reference once you start.
 
-Distinguish implemented support from a written philosophy or a promise. Who has capacity to teach the method, read drafts or help when the advisor is absent? How can the arrangement change as you develop? Boundaries and individual coping do not replace an institution’s responsibility for mentoring, inclusion and accountability. Ask which alternative support routes actually work; a policy alone does not guarantee protection or a particular remedy [[4]](#ref-advisor-ayres2022); [[7]](#ref-advisor-raffington2026).
+Finally, separate real, working support from warm promises or a polished lab-philosophy webpage. Who actually has the bandwidth to teach you the method, read your drafts, or step in if the PI is away? Personal boundaries and resilience help, but they’re no substitute for an institution that takes mentoring and accountability seriously—so check which backup channels actually work in practice rather than assuming a written policy protects you [[4]](#ref-advisor-ayres2022); [[7]](#ref-advisor-raffington2026).
 
 <a id="advisor-checklist"></a>**Before choosing an advisor or environment**
 
-- I know what training and opportunities I need from this PhD or postdoc.
+- I’m clear on what training, support, and next-step opportunities I need from this PhD or postdoc.
 
-- I have assessed research fit, supervision, environment, resources and trainee trajectories separately.
+- I looked at the science, supervision style, lab culture, funding/resources, and alumni outcomes separately—not as one vague impression.
 
-- I have used feasible information channels and considered what each person can know; I have not required corroboration before taking a concern seriously.
+- I talked privately to current trainees (and ideally a former member), kept their candor limits in mind, and took any red flag seriously without waiting for a second victim to confirm it.
 
-- I know which unanswered question would change my decision.
+- I know which unanswered question would change my decision, and I’ve asked it.
 
-- I have not treated prestige, a familiar topic or one positive interaction as sufficient evidence.
+- I’m not choosing purely on prestige, a familiar topic, or one charming interview.
 
 <a id="advisor-references"></a>
 

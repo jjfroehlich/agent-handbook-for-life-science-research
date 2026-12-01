@@ -26,6 +26,7 @@ If the runtime reports the installed handbook skill's directory, use that locati
 | Independent units, pairing, spread or effect uncertainty | C09, Showing observations and uncertainty | `uncertainty-units`, `uncertainty-paired-example`, `uncertainty-intervals`, `uncertainty-effects` |
 | Color meaning, limits or category identification | C10, Color, symbols and accessibility | `color-scales`, `color-limits`, `color-facets-example`, `color-check` |
 | Image scale, channel visibility, intensity or segmentation evidence | C12, Biological images | `bioimage-scale`, `bioimage-overlays`, `bioimage-range`, `bioimage-quantification` |
+| Image duplication red flags, splicing, and pre-submission visual QC | C47, Research integrity, ethics, and handling errors | `integrity-images` |
 | Heatmap order, track scale, intersections or schematic meaning | C13, Specialized displays and explanatory diagrams | `specialist-heatmaps`, `specialist-genome`, `specialist-sets`, `specialist-mechanism` |
 | Panel grouping, practical type settings or export inspection | C11, Preparing figures for publication | `layout-grouping-example`, `layout-sizing-defaults`, `layout-formats`, `layout-check` |
 

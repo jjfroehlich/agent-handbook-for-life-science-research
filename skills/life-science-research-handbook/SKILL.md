@@ -1,9 +1,10 @@
 ---
 name: life-science-research-handbook
 description: Reference edition of the Life Science Research Handbook for selective consultation by companion skills or an explicit handbook request. Not a general research-task workflow.
+license: MIT
 metadata:
   author: jjfroehlich
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Life Science Research Handbook

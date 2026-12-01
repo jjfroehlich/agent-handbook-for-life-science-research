@@ -6,9 +6,9 @@
 
 # Choosing a journal and submitting a paper
 
-While planning the paper, identify the readers who would use its findings and journals that reach them. Return to that shortlist once the results and argument are settled, and compare each journal’s expectations with the evidence you have.
+Choosing a journal works best when you think about readers early, not the night before you want to upload files. While you’re still planning the paper, sketch out who will actually use your findings and which journals they read. Then come back to that shortlist once the results and argument are locked in, and compare what each journal expects against the evidence you actually have.
 
-The examples continue the fictional [Brake study](../04-writing-a-paper/01-planning-the-paper.md#brake-case), inspired by Tang and colleagues (2024) [[10]](#ref-submission-tang2024).
+The examples below continue the [Brake study](../04-writing-a-paper/01-planning-the-paper.md#brake-case), inspired by Tang and colleagues (2024) [[10]](#ref-submission-tang2024).
 
 <a id="submission-choice"></a>
 
@@ -18,25 +18,23 @@ The examples continue the fictional [Brake study](../04-writing-a-paper/01-plann
 
 ### Match the paper to its readers
 
-Summarize the contribution and identify who would use it. Match both the subject and kind of advance: a journal that publishes work on your organism may have little interest in the particular question or method. [[1]](#ref-submission-rightmoves2006).
+Before looking at impact factors or prestige, pin down your core contribution and who needs to see it. Both the topic and the *kind* of advance matter: a journal that publishes plenty of papers on your organism may have zero appetite for a methods paper or a purely descriptive screen [[1]](#ref-submission-rightmoves2006).
 
-Read the aims, scope and article types, then several recent papers close to yours in purpose. Compare their questions, evidence and intended readers with your own. One similar article can suggest a candidate journal; a pattern across several papers gives a firmer basis for judging fit. [[1]](#ref-submission-rightmoves2006); [[3]](#ref-submission-editors2019).
+Skim the journal’s aims, scope, and article types, then read three or four recent papers doing something close to yours. One similar paper is a hint, while a pattern across several tells you what the editors genuinely publish [[3]](#ref-submission-editors2019). Pay attention to the bar they set: a broad-interest journal usually wants an advance that changes how people think outside your immediate system, whereas a methods journal cares most about a genuinely useful capability backed by solid benchmarking.
 
-Use the journal’s editorial criteria to judge what kind of advance it expects. A broad journal may expect relevance beyond the immediate system; a methods journal will usually look for a useful capability and evidence of its performance. [[3]](#ref-submission-editors2019).
-
-Ask a colleague familiar with the journals to read the abstract and main figures. Which journal would they recommend, and what additional evidence might its editors expect? [[1]](#ref-submission-rightmoves2006).
+It also helps to hand your abstract and main figures to a colleague who knows those journals well. Ask where they’d send it—and what extra control or validation an editor there is likely to ask for [[1]](#ref-submission-rightmoves2006).
 
 <a id="submission-shortlist"></a>
 
 ### Make a realistic shortlist
 
-Agree a first choice and a few alternatives with coauthors, weighing scientific fit, practical constraints and likely delay. An ambitious first submission can be reasonable when the case for that readership is clear and the authors accept the time cost of a possible rejection. [[2]](#ref-submission-gosling2022); [[1]](#ref-submission-rightmoves2006).
+With your coauthors, agree on a first-choice journal plus two or three realistic backups, balancing scientific fit, practical constraints, and how long you can afford to wait. Aiming high on your first submission is completely reasonable when you have a genuine case for that readership and everyone accepts the time cost if it gets desk-rejected [[2]](#ref-submission-gosling2022).
 
-First rule out journals whose charges you cannot cover, whose license conflicts with your requirements or whose format would force you to omit essential explanation. Then compare the remaining choices. When weighing delay, check whether advertised decision times cover only the initial editorial assessment or also external review. They are estimates, not promises. Recheck the chosen journal’s current instructions before submission.
+Knock out non-starters first: journals whose publication fees you can’t cover, whose license clashes with your funder’s rules, or whose strict word and figure caps would force you to gut essential methods or controls. When comparing turnaround times, check whether the advertised number covers only the initial desk decision or full external review—and treat those averages as rough guides, not promises. Always recheck the journal’s current author instructions right before submitting.
 
 <a id="submission-comparison"></a>**Journal comparison**
 
-Record brief reasons for keeping or rejecting each journal, including any question that must be resolved before choosing it.
+Jot down quick notes on why each candidate stays on or drops off your shortlist, including any open question you need to settle first.
 
 <table>
 <colgroup>
@@ -54,25 +52,25 @@ Record brief reasons for keeping or rejecting each journal, including any questi
 <tbody>
 <tr>
 <td>Who would use this paper?</td>
-<td>Scope and recent papers addressing comparable questions</td>
-<td>The readers and the contribution that interests them</td>
+<td>Scope and recent papers tackling comparable questions</td>
+<td>The readers and the contribution they care about</td>
 </tr>
 <tr>
-<td>Does the evidence meet the journal’s expectations?</td>
-<td>Article type, editorial criteria and comparable studies</td>
-<td>A good match, or a specific unresolved concern</td>
+<td>Does the evidence meet the journal’s bar?</td>
+<td>Article type, editorial criteria, and comparable studies</td>
+<td>Good match, or a specific unresolved gap</td>
 </tr>
 <tr>
 <td>Is this the right first choice?</td>
-<td>Scientific fit, practical constraints, likely delay and coauthor judgment</td>
-<td>First choice, alternative, or remove from the shortlist</td>
+<td>Scientific fit, fees/licenses, likely delay, and coauthor agreement</td>
+<td>First choice, backup, or drop</td>
 </tr>
 </tbody>
 </table>
 
 <a id="submission-case-choice"></a>**Example: matching a biological finding to a journal**
 
-<a id="submission-imaging-choice"></a>Brake reveals a previously unknown pathway in which an RNA template supplies a protein-coding defence gene.
+<a id="submission-imaging-choice"></a>Brake uncovers a previously unknown pathway where an RNA template generates a protein-coding phage-defense gene.
 
 <table>
 <colgroup>
@@ -89,34 +87,32 @@ Record brief reasons for keeping or rejecting each journal, including any questi
 </thead>
 <tbody>
 <tr>
-<td>General science, such as Science</td>
-<td>Readers interested in gene organization, expression and cellular defence, including researchers outside microbiology.</td>
-<td>The unexpected origin of a functional gene provides the case for broad interest. The sequence and genetic evidence must establish the proposed pathway.</td>
+<td>General science, such as <em>Science</em></td>
+<td>Readers interested in gene organization, expression, and cellular defense—including people outside microbiology.</td>
+<td>An unexpected route to building a functional gene makes a credible case for broad interest, as long as the sequence and genetic evidence lock down the pathway.</td>
 </tr>
 <tr>
 <td>Molecular microbiology</td>
-<td>Researchers investigating bacterial defence and phage–host interactions.</td>
-<td>A close fit for the pathway and the experiments establishing its function; also a natural audience for a narrower follow-up.</td>
+<td>Researchers studying bacterial defense and phage–host interactions.</td>
+<td>A natural home for the pathway and genetic dissection, and also the right fit for a tighter follow-up.</td>
 </tr>
 <tr>
 <td>Microbial biotechnology</td>
-<td>Researchers seeking useful traits in production strains or other applications.</td>
-<td>The current study lacks application tests; an appealing use alone would not make this the strongest fit.</td>
+<td>Researchers looking for practical traits in production strains.</td>
+<td>Without application tests, a cool possible use isn’t enough to make this the strongest venue.</td>
 </tr>
 </tbody>
 </table>
 
-The team chooses Science as its ambitious first submission because the origin of the coding sequence could interest researchers beyond bacterial defence. A molecular-microbiology journal remains an alternative for readers focused on the pathway and its function.
+The team picks *Science* as an ambitious first shot because the origin of the coding sequence reaches beyond bacterial defense, while keeping a molecular-microbiology journal lined up as their solid backup.
 
 <a id="submission-inquiry"></a>
 
 ### Presubmission inquiries
 
-Send a presubmission inquiry when an answer about scope, article type or expected validation would change where or how you submit. Check whether the journal accepts inquiries and use its requested route. [[4]](#ref-submission-chat2021).
+A presubmission inquiry is worth sending whenever a quick answer about scope, article type, or expected validation would actually change where or how you submit. Check first whether the journal accepts inquiries and use their preferred portal or email [[4]](#ref-submission-chat2021).
 
-Briefly explain the scientific question, finding and approach, adding the abstract if requested. Ask the question that affects your decision. For example, if your paper tests a method in one system, ask whether the journal would consider that evidence or expect validation in additional systems.
-
-An encouraging reply does not guarantee external review. Keep the correspondence and refer to it accurately when submitting. You can contact an editor directly without a prior meeting or senior introduction. [[4]](#ref-submission-chat2021); [[1]](#ref-submission-rightmoves2006).
+Keep it crisp: explain the question, the finding, and the approach (attaching the abstract if requested), then ask the concrete question that affects your decision—for instance, whether testing a new method in a single model system fits their criteria or if they’d expect a second system up front. You don’t need a personal introduction or a senior PI’s backing to email an editor. Just remember that an encouraging reply means the paper is worth sending in, not that it’s guaranteed external review—save the email and reference it accurately when you submit [[4]](#ref-submission-chat2021).
 
 <a id="submission-terms"></a>
 
@@ -126,19 +122,17 @@ An encouraging reply does not guarantee external review. Keep the correspondence
 
 ### Investigate unfamiliar journals
 
-For an unfamiliar journal, verify its identity, publisher contacts, editorial board and stated review process. Check indexing and preservation claims with the named services, and verify directory listings or professional memberships at the organization’s own site. Confusingly similar journal names, unclear charges or promises of guaranteed acceptance warrant further investigation. [[7]](#ref-submission-thinkcheck2023).
+If you don’t already know a journal’s reputation from reading it, verify the basics before uploading your manuscript: the publisher’s real contact details, editorial board, and stated peer-review process. Check indexing claims directly on the indexing service’s own site rather than trusting a badge on the journal’s homepage. Look-alike journal titles, vague fees, or promises of guaranteed fast acceptance are all red flags [[7]](#ref-submission-thinkcheck2023).
 
-Establish the total charges, when payment is due, available waivers, the publication license and the terms for sharing the work in a repository. Confirm that the proposed route meets your funder’s and institution’s requirements. A librarian or research-support office can help resolve unclear terms before you commit. Record the policy page and date consulted. [[7]](#ref-submission-thinkcheck2023).
+Pin down the exact costs, when payment is due, whether waivers exist, what license you’ll sign, and whether you can post the paper in a public repository—making sure those terms line up with your funder’s and institution’s policies. Your university library or research-support office can usually clear up confusing terms in a few minutes. Save the policy URL and date you checked it.
 
 <a id="submission-requirements"></a>
 
 ### Distinguish initial submission from later production
 
-Read the instructions for the exact article type and submission stage. Some journals allow flexible initial formatting; others require specific forms or structures. Distinguish what is needed for initial assessment from what will be required later, while keeping editable text, figures and data ready for production. [[5]](#ref-submission-cellsubmission).
+Many journals now accept a flexible format for initial review and only ask for strict reference styling, high-resolution figure masters, and production forms after revision or acceptance [[5]](#ref-submission-cellsubmission). Read the instructions for your exact article type so you don’t waste two days formatting a draft that doesn’t need it yet—just keep your editable text, figures, and raw data organized for later.
 
-Check limits on text, figures and supporting material. If they prevent a clear account, reconsider the article type or journal before removing essential explanation. The [reporting chapter](../04-writing-a-paper/03-methods-results-and-figure-legends.md#reporting-chapter) helps decide what the scientific account needs.
-
-Check policies on preprints, related manuscripts and previous dissemination. Disclose overlapping work where requested. Pursue alternative journals sequentially: the usual declaration requires that the manuscript is not under consideration elsewhere. [[2]](#ref-submission-gosling2022); [[5]](#ref-submission-cellsubmission).
+Check word, figure, and supplement limits early. If a journal’s caps force you to cut essential controls or explanation, pick a different article type or journal instead (see the [reporting chapter](../04-writing-a-paper/03-methods-results-and-figure-legends.md#reporting-chapter) for what the scientific account needs). Also check policies on preprints and related manuscripts, and submit to one journal at a time: almost every submission form requires confirming the paper isn’t under consideration elsewhere [[2]](#ref-submission-gosling2022).
 
 <a id="submission-package"></a>
 
@@ -148,31 +142,25 @@ Check policies on preprints, related manuscripts and previous dissemination. Dis
 
 ### Assemble the agreed manuscript and supporting files
 
-Assign a submission coordinator and agree on corresponding-author responsibilities. Circulate the submission version, resolve coauthor comments and confirm names, order, affiliations and contribution statements. Establish coauthor agreement and the applicable authorization before submission or public release; supervisor signoff alone is not approval on behalf of every author. Resolve authorship disputes before submission. [[2]](#ref-submission-gosling2022).
+Pick one person to coordinate the upload and make sure corresponding-author responsibilities are clear. Circulate the final draft to every coauthor, resolve lingering comments, and verify spelling of names, author order, affiliations, and contribution statements. Every author needs to approve submission and public release—a PI’s sign-off doesn’t automatically speak for the whole team, and authorship disagreements are much easier to settle *before* a paper enters review [[2]](#ref-submission-gosling2022).
 
-Assemble the agreed manuscript, figures, legends, tables, supporting files and forms in one submission folder. Label versions clearly and assign the remaining checks to named coauthors.
+Put the agreed manuscript, figures, legends, tables, supplements, and required forms into one clean folder with obvious version labels. Start data and code repository uploads early, because curation and metadata questions can easily hold things up for a week. Before clicking submit, test every accession number and reviewer link yourself and record the exact code version tied to the paper [[8]](#ref-submission-huber2025).
 
-Start repository preparation early because metadata and access queries can delay release. Before submission, test accession numbers and reviewer links, check access permissions, and identify the code version accompanying the paper. [[8]](#ref-submission-huber2025).
+Gather the required declarations from the right people—funding, conflicts of interest, ethics approvals, consent, contributions, and data availability—along with any reporting checklists or anonymization steps for double-blind review. Also check whether any material-transfer, licensing, or industry-sponsored agreement restricts publication or sharing. If a potential patent or disclosure restriction is in play, talk to your tech-transfer office early and make sure any delay won’t hurt a student’s thesis timeline [[1]](#ref-submission-rightmoves2006).
 
-Check which declarations apply to the study and collect them from the responsible authors, including funding, conflicts of interest, ethics, consent, contributions and data availability as required. Include requested reporting checklists and follow anonymization instructions for blinded review.
-
-Check any material, licensing or sponsored-research agreement that could restrict publication or onward sharing. If a possible invention or disclosure restriction affects the route, consult the responsible institutional office before committing release. Make consequences for a student’s thesis communication visible. An archived example of a publication delay or patent procedure does not establish present rights or permission. [[1]](#ref-submission-rightmoves2006).
-
-At the stage when the journal requests them, give publication summaries their distinct jobs. Highlights provide a quick view of the findings; an In Brief or eTOC paragraph explains the idea, context and significance to broader readers. Follow the current article-type, length and file instructions rather than turn a publisher’s example counts into universal rules. Neither summary should exaggerate the evidence or repeat the abstract mechanically. [[5]](#ref-submission-cellsubmission).
+When a journal asks for short companion summaries like Highlights or an In Brief / eTOC blurb, give each its real job instead of copy-pasting the abstract: Highlights give a fast scan of the main findings, while an eTOC blurb explains the core idea and why it matters to a broader reader. Follow the journal’s actual length rules without exaggerating the evidence [[5]](#ref-submission-cellsubmission).
 
 <a id="submission-letter"></a>
 
 ### Writing the cover letter
 
-Use the cover letter to explain what was unresolved, what the paper establishes and why the finding matters to the journal’s readers. Draw on the abstract, keeping the findings that establish the advance and omitting secondary results or unnecessary technical detail. A concise letter, often about a page, is usually sufficient unless the journal specifies otherwise. [[5]](#ref-submission-cellsubmission); [[6]](#ref-submission-silverman2021).
+A good cover letter answers three questions for a busy editor in about one page: what was unresolved, what your paper establishes, and why their readers will care [[5]](#ref-submission-cellsubmission); [[6]](#ref-submission-silverman2021). Don’t just paste in the abstract or list every control—pull out the core advance and leave secondary details in the manuscript.
 
-Open with the title and article type, then state the scientific advance early. For a broad readership, explain how the finding changes understanding of a wider question. For a specialist readership, identify the particular uncertainty it resolves. Mention earlier work in the journal when the connection helps explain the contribution. [[5]](#ref-submission-cellsubmission); [[1]](#ref-submission-rightmoves2006).
-
-Include requested declarations and relevant editorial information, such as an earlier inquiry, related manuscript or potential reviewer conflict. Use designated portal fields where provided. If you claim to be first, check the relevant prior work and state exactly what is new. [[5]](#ref-submission-cellsubmission).
+Open with the title and article type, then get straight to the finding. For a broad journal, explain how the result shifts thinking on a wider problem; for a specialist journal, name the exact puzzle it resolves. Mentioning related papers the journal recently published can help anchor why it belongs there. Include any required declarations plus practical context the editor needs (an earlier presubmission inquiry, a companion manuscript, or reviewer conflicts), using the portal’s dedicated fields where provided. And if you claim to be “first,” check the literature carefully and state precisely what’s new [[5]](#ref-submission-cellsubmission).
 
 <a id="submission-case-letter"></a>**Example: a discovery paper and a narrower follow-up**
 
-The letters use the same genetic findings in two different publication contexts. Both assume coauthor approval and exclusive submission.
+Both letters draw on the same genetic experiments, but frame the contribution differently depending on what the field already knows.
 
 <table>
 <colgroup>
@@ -190,18 +178,18 @@ The letters use the same genetic findings in two different publication contexts.
 <tbody>
 <tr>
 <td>Starting knowledge</td>
-<td>The route from an RNA template to a functional defence gene is unknown.</td>
-<td>The pathway is known; the effector’s function in Brake remains unresolved.</td>
+<td>The route from an RNA template to a functional defense gene is unknown.</td>
+<td>The pathway is known, but whether the DNA or protein acts as the effector in Brake is unresolved.</td>
 </tr>
 <tr>
 <td>Main contribution</td>
-<td>Establishes an unexpected way of producing a protein-coding gene.</td>
-<td>Distinguishes the protein’s role from a possible direct effect of the DNA product.</td>
+<td>Establishes an unexpected way of assembling a protein-coding gene.</td>
+<td>Separates the protein’s role from a direct effect of the DNA product.</td>
 </tr>
 <tr>
 <td>Reason to read</td>
-<td>Changes how researchers can look for functional genes and defence effectors.</td>
-<td>Resolves a mechanistic question for researchers studying bacterial defence.</td>
+<td>Changes how researchers search for functional genes and defense effectors.</td>
+<td>Resolves a concrete mechanistic question for bacterial-defense specialists.</td>
 </tr>
 </tbody>
 </table>
@@ -246,59 +234,59 @@ Thank you for considering our manuscript.
 Sincerely,
  [Corresponding author], on behalf of the authors
 
-The same experiments make different contributions depending on what was already known. In the discovery letter, the genetic tests help establish the new pathway; in the follow-up, they resolve the identity of its effector.
+Notice how the same genetic controls carry different weight in the two letters: in the discovery paper they anchor a brand-new pathway, whereas in the follow-up they settle the identity of the effector.
 
 <a id="submission-reviewers"></a>
 
 ### Suggest reviewers for complementary expertise
 
-Suggest reviewers with complementary expertise in the paper’s main methods and scientific questions. Give a short reason for each nomination and follow the journal’s requested number and information fields. [[6]](#ref-submission-silverman2021).
+When the portal asks for suggested reviewers, pick people whose expertise covers the paper’s key methods and biological questions—not just famous names—and add a one-line reason for each [[6]](#ref-submission-silverman2021). Screen out institutional colleagues, recent collaborators, mentors, and mentees according to the journal’s conflict rules, and double-check their current email addresses [[9]](#ref-submission-cope2017).
 
-Check potential conflicts involving institutional colleagues, recent collaborators, mentors or mentees. Follow the journal’s definitions, disclose uncertain relationships and verify contact details independently. [[9]](#ref-submission-cope2017).
-
-For permitted exclusions, give a concise reason relevant to fair review. Scientific disagreement alone does not establish bias. Keep exclusions proportionate; the editor makes the appointments. [[5]](#ref-submission-cellsubmission); [[9]](#ref-submission-cope2017); [[3]](#ref-submission-editors2019).
+If the journal allows reviewer exclusions, keep the list short and give a clear, fair-review reason. Ordinary scientific disagreement doesn’t by itself prove bias, and the editor always makes the final call [[3]](#ref-submission-editors2019).
 
 <a id="submission-handling"></a>
 
 ## Submit and follow the paper
 
+<a id="fig-editorial-lifecycle"></a>
+
+![Five-step horizontal editorial pipeline: 1. Submit, 2. Staff check, 3. Editor triage (desk reject or send), 4. Peer review (2 to 3 independent reviewers), and 5. Decision (accept, revise, transfer, or reject), branching below into If rejected (fix technical gaps, then submit to next shortlist journal, evaluate transfer, or appeal only a decisive error) and If revision requested (triage comments, update manuscript and point-by-point letter, resubmit).](../../assets/images/diagram-editorial-lifecycle.png)
+
+<a id="fig-editorial-lifecycle-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"></a>
+
+Figure 6.1: Tracking where a manuscript sits in the editorial pipeline clarifies who handles technical fixes, when to send a status inquiry, and which next paths open after a decision. Original schematic diagram.
+
 <a id="submission-record"></a>
 
 ### Check the actual submission
 
-Enter metadata from the agreed manuscript, checking author order, affiliations, funding and special characters after pasting. Assign files to the correct categories and remove superseded uploads before generating the review PDF.
+Copy metadata carefully from the agreed manuscript, checking author order, affiliations, funding numbers, and special symbols after pasting. Make sure old draft uploads are removed before the portal builds the review PDF.
 
-Inspect the assembled review PDF for text and figure order, legibility, equations and symbols. Open supporting files and check any figures converted or compressed by the system. [[5]](#ref-submission-cellsubmission).
-
-Once the assembled files are correct, complete the final approval step and retain the receipt, manuscript identifier and submitted files. Share them with coauthors and agree who monitors correspondence. If no receipt arrives, check the portal or contact the office before submitting again.
+Always open and read the assembled review PDF yourself—portal converters love to mangle Greek letters, equations, figure order, or image resolution [[5]](#ref-submission-cellsubmission). Once everything looks right, hit final approval and save the receipt, manuscript ID, and exact submitted files in your shared folder. If no confirmation email arrives, check the portal or email the editorial office before accidentally submitting twice.
 
 <a id="submission-follow-up"></a>
 
 ### Following the submission
 
-Journal staff may return a submission for missing files, declarations or unreadable material. Supply the correction with the manuscript identifier. Direct portal problems to staff and scientific questions to the handling editor. [[5]](#ref-submission-cellsubmission).
+Editorial staff often bounce a submission back within a day or two for missing declarations, unreadable figures, or formatting snags. Send the fix with your manuscript ID—direct technical portal questions to staff and scientific questions to the handling editor [[5]](#ref-submission-cellsubmission).
 
-The editor assesses fit, contribution and whether the evidence warrants review. Read the reason for an early rejection before deciding what to change. After external review, the reports inform the editor’s decision. [[3]](#ref-submission-editors2019).
+Next, the editor judges scope, contribution, and whether the evidence warrants external review [[3]](#ref-submission-editors2019). If an advertised decision window passes—or an upcoming grant or job deadline makes an update genuinely necessary—send one brief, polite status inquiry with your manuscript ID and submission date rather than emailing multiple editors [[4]](#ref-submission-chat2021).
 
-Follow the journal’s timing guidance. If an expected interval has passed, or a deadline makes an update necessary, send a brief inquiry with the manuscript identifier, submission date and question. Avoid parallel inquiries to several editors. [[4]](#ref-submission-chat2021).
-
-If you discover a material error after submission, tell the editor promptly, identify the affected files or conclusions and ask how to supply the correction. Keep the coauthors informed. When a decision arrives, circulate the complete message and reports. For a requested revision, continue with [Responding to peer review](03-responding-to-peer-review.md#pilot), which covers revision planning and the response letter.
-
-For a rejection or transfer offer, see [Rejection, transfer and published reviews](04-rejection-transfer-and-published-reviews.md#resubmission-chapter).
+If you catch a serious error after submitting, tell the editor right away, identify the affected files or claims, and ask how to send a correction while keeping your coauthors in the loop. Once a decision arrives, circulate the complete letter and every report to all authors. For a revision request, move to [Responding to peer review](03-responding-to-peer-review.md#pilot); for a rejection or transfer offer, see [Rejection, transfer and published reviews](04-rejection-transfer-and-published-reviews.md#resubmission-chapter).
 
 <a id="submission-checklist"></a>**Before you submit**
 
-- The journal and article type suit the contribution and intended readers; coauthors agree on the choice.
+- The journal and article type fit the contribution and intended readers, and coauthors agree on the choice.
 
-- Publication costs, rights and applicable institutional or funder requirements are resolved.
+- Fees, licenses, and funder or institutional requirements are settled.
 
-- The submitted version, author information and declarations are agreed and complete.
+- The final draft, author list, contributions, and declarations are agreed and complete.
 
-- The cover letter explains the contribution and journal fit; reviewer suggestions provide relevant, independent expertise.
+- The cover letter explains the advance and fit clearly, and reviewer suggestions are independent and relevant.
 
-- Figures, supporting files and data or code access work in the form supplied for review.
+- Figures, supplements, and data/code links actually open and read cleanly in the assembled review PDF.
 
-- The assembled submission has been checked, and the team knows who will confirm receipt and monitor correspondence.
+- Someone is assigned to confirm receipt and track editorial correspondence.
 
 <a id="submission-references"></a>
 

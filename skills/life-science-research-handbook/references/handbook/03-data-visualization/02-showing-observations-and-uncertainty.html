@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b1e86aa134d1406440609b53160c2c75.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-d691c7c7c10039d91e32a5f97934d048.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -76,12 +76,41 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../assets/styles/styles.css">
 <link rel="stylesheet" href="../assets/styles/web.css">
 </head>
 
-<body class="nav-sidebar docked fullcontent quarto-light">
+<body class="nav-sidebar docked quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -275,7 +304,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
- <span class="menu-text">Writing a thesis</span></a>
+ <span class="menu-text">Writing and defending a thesis</span></a>
           <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -284,6 +313,12 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../05-writing-a-thesis/01-from-thesis-plan-to-finished-text.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">From thesis plan to finished text</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../05-writing-a-thesis/02-defending-a-thesis-and-qualifying-exams.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Defending a thesis and qualifying exams</span></a>
   </div>
 </li>
       </ul>
@@ -325,6 +360,12 @@ ul.task-list li input[type="checkbox"] {
   <div class="sidebar-item-container"> 
   <a href="../06-communicating-research/05-elevator-pitches-and-chalk-talks.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Elevator pitches and chalk talks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06-communicating-research/06-meetings-networking-and-collaborations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Scientific meetings, networking, and building collaborations</span></a>
   </div>
 </li>
       </ul>
@@ -389,6 +430,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Rejection, transfer and published reviews</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../08-publishing/05-preprints-and-open-peer-review.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preprints, open peer review, and post-publication discourse</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -441,7 +488,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false">
- <span class="menu-text">Work Culture &amp; Management</span></a>
+ <span class="menu-text">Work culture and management</span></a>
           <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -483,6 +530,18 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Feedback and conflict</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/07-responsible-use-of-ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Responsible use of AI in life-science research</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/08-research-integrity-and-handling-errors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Research integrity, ethics, and handling errors</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -490,7 +549,20 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="1">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#uncertainty-observations" id="toc-uncertainty-observations" class="nav-link active" data-scroll-target="#uncertainty-observations">Identify the observations</a></li>
+  <li><a href="#uncertainty-variation" id="toc-uncertainty-variation" class="nav-link" data-scroll-target="#uncertainty-variation">Show variation and matching</a></li>
+  <li><a href="#uncertainty-estimates" id="toc-uncertainty-estimates" class="nav-link" data-scroll-target="#uncertainty-estimates">Show estimates and uncertainty</a></li>
+  <li><a href="#uncertainty-analysis" id="toc-uncertainty-analysis" class="nav-link" data-scroll-target="#uncertainty-analysis">Align the display with the analysis</a></li>
+  <li><a href="#uncertainty-check" id="toc-uncertainty-check" class="nav-link" data-scroll-target="#uncertainty-check">Check the figure and caption</a></li>
+  <li><a href="#uncertainty-references" id="toc-uncertainty-references" class="nav-link" data-scroll-target="#uncertainty-references">References</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -513,45 +585,45 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>A figure of repeated measurements can show both how much the observations vary and how precisely you have estimated their mean or a treatment effect. These are different quantities, so label the points, summaries and intervals that represent them. <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
+<p>When you plot repeated measurements, you’re usually trying to answer two very different questions at once: how much do the individual observations spread out, and how precisely have we pinned down the mean or treatment effect? Those aren’t the same thing, and readers can’t tell them apart unless your marks, summaries, and error bars are clearly labeled <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
 <section id="uncertainty-observations" class="level2">
 <h2 class="anchored" data-anchor-id="uncertainty-observations">Identify the observations</h2>
 <section id="uncertainty-units" class="level3">
 <h3 class="anchored" data-anchor-id="uncertainty-units">Choose what the points show</h3>
-<p>Plot individual cells when the question concerns cell-to-cell variation. To compare responses across cultures or experimental repeats, show a summary for each culture or repeat. Both can appear in one figure, using smaller marks for cells and larger, distinct marks for sample summaries. <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
-<p>Keep the two levels distinct: the spread of cells within one treated culture shows variation within that culture, not how the treatment response varies across independent cultures. Likewise, repeated instrument readings show technical variation. <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
-<p>Name the quantity you want to estimate before choosing a summary. An average across all measured cells gives cultures with more measured cells more influence; an average of culture means gives each culture equal influence. Those quantities need not agree when cell counts differ. Neither weighting should be selected merely because it produces a cleaner plot. Use the summary that answers the scientific question and agrees with the analysis, and show the culture structure so readers can see what supports it. For complex unbalanced designs, a display of culture means is useful context but does not by itself specify the appropriate analysis. <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>Start by asking what each dot on your plot actually stands for. If your question is about cell-to-cell variability, individual cells belong on the plot. If you’re comparing how independent cultures or experimental runs respond to a treatment, you need a summary for each culture or repeat. Often the cleanest solution is to show both together—small, muted marks for the cells and larger, unmistakable marks for the culture summaries <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>Keeping those two levels visually distinct prevents a classic mistake: the spread of cells inside one dish tells you about variation <em>within</em> that dish, not how consistently the treatment works across independent cultures. The same goes for repeated reads on an instrument, which measure technical noise rather than biological replication.</p>
+<p>Before you pick a summary, decide what quantity you’re actually estimating. Averaging across every measured cell gives dishes with more cells extra weight, whereas averaging the culture means gives every culture equal weight. When cell counts vary across dishes, those two numbers can pull apart. Don’t pick whichever one makes the plot look cleaner—match the summary to your scientific question and your statistical analysis, and keep the culture structure visible so readers can see what’s driving it. (In complex unbalanced designs, plotting culture means is still helpful context, even though the full model has to handle the imbalance.) <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
 </section>
 <section id="uncertainty-nesting" class="level3">
 <h3 class="anchored" data-anchor-id="uncertainty-nesting">Keep samples distinguishable</h3>
-<p>When several measurements come from each sample, show which belong together. Use separate panels or distinguish the samples within a plot. Add a summary for each sample if the comparison concerns differences between samples. Pooling all cells into one cloud hides whether a treatment response occurred in every experiment or was driven by one. <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>Whenever multiple measurements come from the same biological sample, make that grouping easy to see—either with separate panels or by coloring and positioning samples distinctly within a plot. Pooling hundreds of cells into one undifferentiated cloud hides whether an effect showed up in every repeat or was driven by a single outlier culture <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
 <div class="block" data-sticky="true">
 <p><span id="uncertainty-culture-example" class="tool-label"><strong>Cells within cultures and culture summaries</strong></span></p>
 </div>
-<p>Each condition has three independently prepared cultures, with six cell measurements per culture. Small circles show cells; the larger diamond shows that culture’s mean. All plotted values are invented.</p>
+<p>Here, each condition has three independently prepared cultures with six measured cells per culture. Small circles show individual cells, and the larger diamonds mark each culture’s mean. All plotted values are invented.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/images/uncertainty-cultures.png" class="handbook-plot img-fluid figure-img" style="width:5in" alt="A plot of reporter intensity shows control and stimulated conditions, each divided into Culture 1, Culture 2 and Culture 3. Six small blue control or vermilion stimulated circles form each culture group. A dark diamond marks the mean of each group. Culture labels and point positions make the nesting visible."></p>
 <figcaption>Cells form six labeled culture groups within two conditions. Small circles show cell-level reporter intensity and diamonds show the mean of each culture.</figcaption>
 </figure>
 </div>
-<p>The horizontal displacement is <strong>jitter</strong>: it separates overlapping marks without changing their reporter-intensity values. When treatment is applied to cultures, measuring more cells describes each culture more thoroughly but does not add independently treated cultures. Cells can instead be independent units in a design that assigns treatment to cells individually and supports that independence. <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>Notice the slight horizontal spread—that’s <strong>jitter</strong>, which separates overlapping dots without changing their vertical reporter-intensity values. Because treatment was applied to whole cultures, measuring more cells gives you a sharper read on each culture, not more independently treated replicates. (Cells only count as independent units when the experimental design assigns treatment to cells individually.) <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
 </section>
 </section>
 <section id="uncertainty-variation" class="level2">
 <h2 class="anchored" data-anchor-id="uncertainty-variation">Show variation and matching</h2>
 <section id="uncertainty-distributions" class="level3">
 <h3 class="anchored" data-anchor-id="uncertainty-distributions">Show observations and summaries together</h3>
-<p>For repeated continuous measurements, a mean-only bar conceals the distribution, unusual values and overlap between groups. Points reveal observations, but a cloud of points can make the center difficult to compare. Show a clearly identifiable mean or median alongside them when that comparison matters. A bar remains useful when its height is the quantity being reported, such as a count or total amount. <a href="#ref-uncertainty-weissgerber2019">[3]</a>; <a href="#ref-uncertainty-streit2014">[4]</a>.</p>
-<p>Choose complementary layers: a boxplot makes medians and quartiles easy to compare, a violin shows estimated distribution shape, and points show the observations supporting those summaries. A light violin with a narrow box and small circles is often useful when all three matter. Keep the summary visible; use a quieter fill and place points beside or over it without covering the median. A simpler box-and-points plot is enough when density shape adds little. <a href="#ref-uncertainty-wilke2019">[1]</a>; <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
-<p>When points overlap, use horizontal jitter without changing measured values, smaller marks or partial transparency. For many observations, a histogram, density or cumulative distribution may communicate more than a dense cloud. If only a sample of points is drawn, disclose the sampling and calculate summaries from the intended full dataset. <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
-<p>A boxplot can hide separate clusters. A histogram or violin can reveal them, but bin width or smoothing can also create or erase apparent peaks. Assess support separately for each group. For a very small sample, keep all points and a named descriptive center, and omit the smooth violin; a box can also be unhelpful when only a few values determine its quartiles. Keep useful boxes and violins for the better-supported groups. One sparse group does not require a dots-only figure for everyone. <a href="#ref-uncertainty-weissgerber2019">[3]</a>; <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
-<p>Label each group’s sample size and the unit counted. State the violin’s width convention: equal maximum widths help compare shapes but do not show how many observations support each one. Count-scaled widths make sample-size differences visible but can make a small group difficult to inspect. Check density smoothing and boundaries, especially with tied or bounded values. No universal sample-size cutoff guarantees a reliable shape. <a href="#ref-uncertainty-wilke2019">[1]</a>; <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
-<p>A median describes the middle of the ordered values and is less affected by extremes; a mean includes their contribution to the average. Choose according to which quantity you want to report, then keep that choice consistent between the analysis and the figure. Showing the distribution helps readers see why the mean and median differ. <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
-<p>A visible center does not require an inferential interval. With four observations, points and a labeled median can honestly describe the observed sample even when there is too little information to support a smooth density or a useful population estimate. If you add an interval, its calculation needs a defined estimand, sampling unit and method; the plotting layer cannot supply those missing assumptions. <a href="#ref-uncertainty-wilke2019">[1]</a>; <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>Bar charts of means are notorious in life science because they hide almost everything interesting—the shape of the distribution, outliers, and how much two groups overlap. Raw dots fix that problem, yet a dense scatter can make it hard to compare centers at a glance. Pairing individual points with a clear mean or median gives readers both. (Bars still make complete sense when bar height <em>is</em> the quantity itself, like a count or total yield.) <a href="#ref-uncertainty-weissgerber2019">[3]</a>; <a href="#ref-uncertainty-streit2014">[4]</a>.</p>
+<p>When you layer summaries, give each layer a clear job: a boxplot highlights medians and quartiles, a violin sketches distribution shape, and points reveal the underlying observations. A quiet violin behind a narrow box and small circles works well when all three matter—just keep the fill light so the median and points stay crisp. If the distribution shape doesn’t add much, a simple box-and-points plot is cleaner <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
+<p>When dots pile up, try gentle horizontal jitter, smaller markers, or partial transparency. Once a group has hundreds or thousands of observations, a histogram, density curve, or cumulative distribution usually communicates more than an ink-blot cloud. If you subsample points for legibility, say so openly and still compute every summary from the full dataset <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
+<p>Watch out for small samples, though. A boxplot can hide two distinct clusters, while a violin or histogram can invent phantom peaks depending on bin width or smoothing. Judge each group on its own sample size: for a sparse group of four observations, keep all four dots and a named center, and skip the smooth violin (and often the box, since quartiles on four points mean very little). You don’t have to strip boxes and violins from well-supported groups just because one group is small <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
+<p>Always label each group’s exact sample size and what unit you’re counting. If you use violins, state how their widths are scaled: equal maximum widths make shapes easy to compare but hide sample-size differences, whereas count-scaled widths show sample size at the cost of squishing small groups. Check smoothing behavior near hard boundaries or tied values too, since no magic cutoff guarantees a reliable density curve <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
+<p>Choosing between a mean and a median comes down to the question you’re answering. The median marks the middle of the ordered values and shrugs off extremes, while the mean incorporates every value’s magnitude. Pick the one that matches your analysis and stick with it—showing the full distribution makes any gap between mean and median immediately understandable.</p>
+<p>Finally, a descriptive center doesn’t automatically call for an inferential error bar. With four observations, plotting the four points and their median honestly describes what you saw without pretending you have enough data for a reliable population interval. Any inferential interval needs a clear estimand, independent unit, and method behind it <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
 <div class="block" data-breakable="false" data-sticky="true">
 <p><span id="uncertainty-layered-example" class="tool-label"><strong>Different sample sizes, readable centers</strong></span></p>
-<p>All observations are invented sample-level measurements. The same median stroke identifies the center in every group. The sparse group retains its four observations; the other groups add boxes and light violins. Every observation remains visible beside its summary.</p>
+<p>All observations are invented sample-level measurements. A dark horizontal stroke marks the median in every group. The sparse group keeps its four raw points, while the larger groups add boxes and light violins without burying any individual observation.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/images/uncertainty-layered.png" class="handbook-plot img-fluid figure-img" style="width:5in" alt="Three groups on a shared response axis contain 4, 24 and 48 invented observations. The sparse group has points and a median at 3.5; Group B has a violin, box, median at 4.9 and points; Group C has the same layers with a median at 6.7. All groups use the same subdued color and circle symbols."></p>
@@ -561,7 +633,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="block" data-breakable="false" data-sticky="true">
 <p><span id="uncertainty-distribution-example" class="tool-label"><strong>Identical boxplots, different distributions</strong></span></p>
-<p>The two invented datasets below each contain 41 protein-abundance measurements. Their boxplots are identical, although one dataset is evenly spread and the other contains two clusters.</p>
+<p>The two invented datasets below each contain 41 protein-abundance measurements. Their boxplots look identical, even though one dataset is spread evenly and the other splits cleanly into two clusters.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/images/uncertainty-distributions.png" class="handbook-plot img-fluid figure-img" style="width:5in" alt="Two stacked panels compare datasets A and B on the same protein-abundance scale. Their boxplots are identical. With observations added, A is evenly spread from zero to one hundred, while B concentrates around twenty-five and seventy-five, with one observation at fifty and extremes at zero and one hundred."></p>
@@ -569,30 +641,30 @@ ul.task-list li input[type="checkbox"] {
 </figure>
 </div>
 </div>
-<p>Use a boxplot to compare medians and quartiles; add observations or a distribution display when clusters and gaps matter. Retain points beyond the whiskers: the whisker rule does not establish that they are errors. <a href="#ref-uncertainty-streit2014">[4]</a>; <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
+<p>Boxplots are great for comparing medians and quartiles, but add the raw observations or a density view whenever clusters or gaps could change the story. And don’t drop points just because they fall past a boxplot’s whiskers—that rule flags extreme values, not experimental errors <a href="#ref-uncertainty-streit2014">[4]</a>; <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
 </section>
 <section id="uncertainty-matching" class="level3">
 <h3 class="anchored" data-anchor-id="uncertainty-matching">Connect paired measurements</h3>
-<p>Connect measurements from the same sample before and after treatment, or control and treated measurements from the same experimental repeat. The lines show the direction and size of each change. Keep the original pair identities; connecting separately sorted values would create false pairs. <a href="#ref-uncertainty-lord2020">[2]</a>; <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
+<p>Whenever measurements come in pairs—the same sample before and after treatment, or matched control and treated dishes run on the same day—connect each pair with a line. Those lines let readers see the direction and consistency of the change right away. Just be sure you’re linking true pairs, never separately sorted columns <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
 <div class="block" data-sticky="true">
 <p><span id="uncertainty-paired-example" class="tool-label"><strong>Example: showing a response across experiments</strong></span></p>
 </div>
-<p>In eight independent cell-culture experiments, each culture was split into control and stimulated conditions. The percentage of reporter-positive cells was measured in both. The two plots show the same illustrative measurements.</p>
+<p>In eight independent cell-culture experiments, each culture was split into control and stimulated conditions and scored for reporter-positive cells. Both panels plot the exact same measurements.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/images/uncertainty-paired.png" class="handbook-plot img-fluid figure-img" style="width:5in" alt="Two plots show identical percentages for control and stimulated cultures on the same scale. The left plot has separate points. In the right plot, lines connect measurements from the same experiment: seven rise and one falls."></p>
 <figcaption>Connecting the pairs reveals an increase in seven experiments and a slight decrease in one.</figcaption>
 </figure>
 </div>
-<p>The two groups overlap substantially. Without the lines, it is difficult to see that stimulation usually increased the response within an experiment.</p>
-<p>To compare the changes themselves, plot the treated-minus-control difference for each pair, as in the next figure. If many lines overlap, separate subsets into small panels or show the distribution of changes. <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
+<p>Because baseline levels vary across days, the two clouds overlap heavily on the left. Once you add the connecting lines on the right, the pattern jumps out: stimulation increased the response in seven of eight experiments.</p>
+<p>If you want readers to focus on the size of the shift itself, plot the treated-minus-control difference for each pair (as in the next figure). When dozens of lines turn into spaghetti, split subsets into small panels or plot the distribution of differences directly <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
 </section>
 </section>
 <section id="uncertainty-estimates" class="level2">
 <h2 class="anchored" data-anchor-id="uncertainty-estimates">Show estimates and uncertainty</h2>
 <section id="uncertainty-intervals" class="level3">
 <h3 class="anchored" data-anchor-id="uncertainty-intervals">Choose the interval for the question</h3>
-<p>An <strong>error bar</strong> can show standard deviation, standard error or a confidence interval. Use standard deviation to summarize variation among observations; use a confidence interval to show the precision of an estimated mean or effect. Specify which quantity the bars show and identify the independent units in the caption. <a href="#ref-uncertainty-wilke2019">[1]</a>; <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>An <strong>error bar</strong> on a paper figure could mean standard deviation, standard error, or a confidence interval—and readers shouldn’t have to guess which one you picked. Standard deviation (SD) tells you how widely individual observations scatter, while a confidence interval (CI) tells you how precisely you’ve estimated a mean or effect. Always name the interval and the independent units in the caption <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
 <div class="block uncertainty-definitions" data-breakable="false">
 <table class="caption-top table">
 <colgroup>
@@ -611,7 +683,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Standard deviation (SD)</td>
 <td>Spread of observations around their mean.</td>
-<td>Which observations: cells, sample means or paired differences.</td>
+<td>Which observations: cells, sample means, or paired differences.</td>
 </tr>
 <tr class="even">
 <td>Standard error (SE)</td>
@@ -621,73 +693,82 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Confidence interval (CI)</td>
 <td>Precision of an estimate, using a method with a stated confidence level.</td>
-<td>The estimate, confidence level and calculation method.</td>
+<td>The estimate, confidence level, and calculation method.</td>
 </tr>
 <tr class="even">
 <td>Credible interval</td>
 <td>A range containing a stated probability for a parameter under a Bayesian model.</td>
-<td>The probability level, model and prior.</td>
+<td>The probability level, model, and prior.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
-<p>For independent observations, the standard error of the mean is estimated as SD divided by the square root of n.&nbsp;More independent samples usually give a more precise mean, even when the observations remain just as variable. Counting dependent measurements as independent samples makes the SE misleadingly small. <a href="#ref-uncertainty-wilke2019">[1]</a>; <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
-<p>In the culture example, cells from the same culture share its treatment and conditions. To estimate a treatment effect, you can analyze culture summaries or use an analysis that accounts for this dependence among cells. Treating all the cells as independently treated samples would exaggerate the replication and make the treatment estimate appear too precise. <a href="#ref-uncertainty-lord2020">[2]</a>; <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
+<p>For independent observations, the standard error of the mean is simply <span class="math inline">\(\text{SD} / \sqrt{n}\)</span>. Adding more independent repeats shrinks the SE because your estimate of the mean gets sharper, even though the underlying observations are just as variable. That’s why treating dependent sub-measurements as independent replicates is so dangerous: it artificially inflates <span class="math inline">\(n\)</span> and makes the error bars look deceptively tight <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>In the culture example earlier, cells from the same dish share the same treatment and environment. To estimate a treatment effect honestly, either analyze the culture summaries or fit a model that accounts for the nesting of cells within cultures. Treating every cell as an independent replicate exaggerates your precision <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
 <div class="block" data-sticky="true">
 <p><span id="uncertainty-interval-example" class="tool-label"><strong>Example: variation and precision</strong></span></p>
 </div>
-<p>Subtract the control percentage from the stimulated percentage in each of the eight experiments above. The resulting changes range from −1 to 12 percentage points, with a mean of 6.6.</p>
+<p>Take the eight paired experiments above and subtract control from stimulated in each one. The eight differences span −1 to 12 percentage points, with a mean increase of 6.6 percentage points.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/images/uncertainty-intervals.png" class="handbook-plot img-fluid figure-img" style="width:5in" alt="The first row shows eight changes from minus one to twelve percentage points. Three rows below show their mean of 6.625 with plus or minus one SD, plus or minus one SE, and a 95 percent confidence interval. Diamonds distinguish the means from individual observations."></p>
 <figcaption>The same eight changes give different intervals: SD describes their spread; SE and the confidence interval describe precision of the mean.</figcaption>
 </figure>
 </div>
-<p>The SD is 4.5 percentage points; the SE is 1.6. The 95% CI for the mean change is 2.9–10.4 percentage points. It was calculated as the mean ± 2.365 SE, using a Student-t interval with seven degrees of freedom. This calculation assumes independent experiments and approximately normally distributed experimental differences. Use the SD to describe how much the changes vary, and the CI to report how precisely their mean is estimated.</p>
+<p>Here, the SD is 4.5 percentage points and the SE is 1.6. Using a Student-t interval with seven degrees of freedom (mean ± 2.365 SE, assuming independent experiments and approximately normally distributed experimental differences), the 95% CI is 2.9–10.4 percentage points. Use the SD when you want to show how much the individual changes varied from day to day, and the CI when you want to show how precisely you’ve estimated the average shift.</p>
 <p>The values in the paired and interval figures are invented teaching observations.</p>
-<p>The “95%” describes the confidence-interval method: across repeated samples, 95% of the intervals would contain the population mean if the assumptions hold. It does not mean that 95% of individual measurements lie inside the interval. A Bayesian credible interval instead gives a probability for the parameter under its model and prior. <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
-<p>Choose how much of the uncertainty to show. A labeled interval is compact; a density with an interval can reveal asymmetry or multiple plausible regions. Frequency or quantile-dot displays can make probability more concrete for some audiences, provided the denominator and meaning of each dot are clear. Extra marks help only when readers can interpret the added information. For fitted curves, distinguish uncertainty in the mean response from prediction uncertainty, and pointwise intervals from a band with simultaneous coverage. <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
+<p>One common misconception: “95%” describes the reliability of the <em>method</em> over repeated sampling (95% of intervals built this way cover the true mean if the assumptions hold)—it does <em>not</em> mean 95% of individual data points sit inside the bar. If you want a direct probability statement about a parameter under a model and prior, that’s a Bayesian credible interval <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
+<p>Match the richness of your uncertainty display to your audience. A labeled interval bar is compact and familiar, while pairing an interval with a density curve can reveal skew or multiple modes. Quantile-dot plots can make probabilities tangible when the denominator is clear. For fitted curves, spell out whether a shaded ribbon shows uncertainty in the mean curve or prediction uncertainty for new points, and whether coverage is pointwise or simultaneous <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
 </section>
 <section id="uncertainty-effects" class="level3">
 <h3 class="anchored" data-anchor-id="uncertainty-effects">Plot the effect being compared</h3>
-<p>Show the estimated treatment effect and its interval alongside the observations. For a difference, mark zero; for a ratio, mark one. Label the direction and units, such as “stimulated − control, percentage points.” <a href="#ref-uncertainty-ho2019">[5]</a>; <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
-<p>Calculate the interval for the comparison itself. For paired data, use an analysis that preserves pairing. For an adjusted estimate, use the model’s effect estimate and interval, labeled separately from the raw measurements. Overlap between two groups’ error bars is not a reliable test of their difference. <a href="#ref-uncertainty-wilke2019">[1]</a>; <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
-<p>Compare the interval with the size of effect your question concerns. If it includes both no change and an increase of the size predicted by the proposed biological explanation, the estimate does not distinguish those possibilities. Reporting only “not significant” would hide that uncertainty. A small P value, in turn, does not show that an effect is large enough to matter biologically. <a href="#ref-uncertainty-ho2019">[5]</a>; <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
-<p>An interval describes uncertainty under the analysis assumptions. If every treated sample was measured in one batch and every control in another, even a narrow interval cannot tell you whether treatment or batch caused the difference. Check the design and controls before interpreting the effect as causal. <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
+<p>Instead of making readers mentally subtract two group means, plot the estimated treatment effect and its confidence interval right next to the observations. Mark the no-effect line cleanly—zero for a difference, one for a ratio—and label both direction and units (for example, <em>“stimulated − control, percentage points”</em>) <a href="#ref-uncertainty-ho2019">[5]</a>.</p>
+<div id="fig-uncertainty-estimation" class="handbook-plot quarto-float quarto-figure quarto-figure-center anchored" alt="Two-panel paired estimation plot. Left panel shows eight paired control and stimulated percentages connected by lines. Right panel shows the eight stimulated-minus-control differences as jittered points beside the mean difference (+6.6 percentage points) and 95 percent confidence interval (2.9 to 10.4) with a dashed zero line.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-uncertainty-estimation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../assets/images/uncertainty-estimation.png" class="handbook-plot img-fluid figure-img" style="width:5.2in" alt="Two-panel paired estimation plot. Left panel shows eight paired control and stimulated percentages connected by lines. Right panel shows the eight stimulated-minus-control differences as jittered points beside the mean difference (+6.6 percentage points) and 95 percent confidence interval (2.9 to 10.4) with a dashed zero line.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-uncertainty-estimation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2.1: A paired estimation plot places the raw paired trajectories beside the individual differences, mean effect (+6.6 percentage points), and 95% confidence interval (2.9–10.4), making both the data and the treatment estimate readable at a glance. The values in the paired and interval figures are invented teaching observations.
+</figcaption>
+</figure>
+</div>
+<p>Compute that interval directly for the comparison you’re claiming. For paired designs, keep the pairing intact; for adjusted models, plot the model’s effect estimate and label it separately from raw measurements. Don’t judge whether two groups differ just by eyeballing whether their separate error bars overlap—that visual heuristic is notoriously unreliable <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
+<p>Then compare the interval against the size of effect that would actually matter biologically. If a 95% CI spans both zero and a large, meaningful increase, your data simply can’t tell them apart yet—calling that result “not significant” hides the real ambiguity. Conversely, a tiny <em>P</em> value never guarantees an effect is big enough to care about <a href="#ref-uncertainty-ho2019">[5]</a>; <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
+<p>Keep in mind that an interval only captures random variation <em>under the model’s assumptions</em>. If all your treated samples were processed on Monday and all controls on Tuesday, even a razor-thin confidence interval can’t separate the drug from the batch effect. Always check the design and controls before reading an estimate as causal <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
 </section>
 </section>
 <section id="uncertainty-analysis" class="level2">
 <h2 class="anchored" data-anchor-id="uncertainty-analysis">Align the display with the analysis</h2>
 <section id="uncertainty-scales" class="level3">
 <h3 class="anchored" data-anchor-id="uncertainty-scales">Keep transformations visible</h3>
-<p>Place observations, summaries and intervals on the same labeled scale. A logarithmic axis changes their positions, not how the mean was calculated. If you display a log-scale difference as a ratio, back-transform both the estimate and its interval. <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
-<p>Normalizing each treated value to its paired control makes every control equal to one and hides the original control variation. Show the unnormalized measurements when that variation matters, and explain how it was included in the analysis. Connecting paired measurements may make normalization unnecessary, as in the <a href="#uncertainty-paired-example">paired-measurement example</a>. <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
-<p>Smoothing and detrending also change what readers see. A trailing moving average can lag a response; a centered window loses information at the ends, and a flexible smoother can erase or introduce apparent features. Compare plausible settings and retain meaningful departures. Additive residuals show absolute departures, whereas ratios can show departures relative to an appropriate trend. Fitting on a log scale changes error weighting, so choose it for the analytical question rather than a smoother-looking line. A decomposition remainder is not automatically random noise. <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
+<p>Put observations, summaries, and intervals on the same clearly labeled scale. Plotting data on a log axis changes visual spacing, not how the underlying mean was calculated. If you analyze differences on a log scale and present them as fold-change ratios, back-transform both the estimate and its interval bounds together <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
+<p>Be careful with normalizing every treated value to its paired control: setting every control to 1 erases how variable the controls actually were. Show the unnormalized values whenever baseline variation matters, or connect paired raw measurements directly as in the <a href="#uncertainty-paired-example">paired-measurement example</a> <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>Smoothers and trend lines also reshape what readers see. A trailing moving average lags behind real shifts, a centered window clips the ends, and an overly flexible smoother can iron out genuine features or invent bumps. Compare a couple of sensible settings and keep real departures visible. Similarly, fitting on a log scale changes how errors are weighted, so choose it because it fits the biology and noise structure—not just because the curve looks smoother <a href="#ref-uncertainty-wilke2019">[1]</a>.</p>
 </section>
 <section id="uncertainty-exclusions" class="level3">
 <h3 class="anchored" data-anchor-id="uncertainty-exclusions">Show which observations enter the comparison</h3>
-<p>Use a distinct symbol for displayed observations excluded from the analysis, and explain it in the caption. If an extreme value compresses the rest of the plot, add a zoomed view while retaining the full-range view. <a href="#ref-uncertainty-weissgerber2019">[3]</a>; <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
-<p>Arrange groups and panels around the comparisons being analyzed. If the question is whether a treatment works differently in two groups, show the difference between their effects and its uncertainty. Separate significance labels for the two groups do not show whether their effects differ. <a href="#ref-uncertainty-weissgerber2019">[3]</a>; <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
+<p>If you exclude an observation from an analysis, keep it visible with a distinct symbol and explain why in the caption. When one extreme outlier squashes the rest of the plot, pair the full-range view with a zoomed inset rather than silently cropping the axis <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
+<p>Finally, arrange groups and panels around the comparison you actually tested. If your claim is that a drug works better in genotype A than genotype B, plot the difference between those two effects and its uncertainty. Putting a star over genotype A and “ns” over genotype B does not test whether the two genotypes responded differently <a href="#ref-uncertainty-makin2019">[6]</a>.</p>
 </section>
 </section>
 <section id="uncertainty-check" class="level2">
 <h2 class="anchored" data-anchor-id="uncertainty-check">Check the figure and caption</h2>
-<p>Use the caption to explain how to read the figure. Define the points, lines, summaries and intervals. For a boxplot, specify the median, quartiles and whisker rule; whiskers may show the range or use a rule based on the interquartile range. <a href="#ref-uncertainty-streit2014">[4]</a>.</p>
-<p>Give exact sample sizes for each group and level—for example, cultures and cells per culture—and the number of complete pairs for a paired comparison. “Biological replicates” or “n = 3–8” alone is insufficient. <a href="#ref-uncertainty-lord2020">[2]</a>; <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
-<p>State whether summaries use raw, transformed or normalized values. Account for missing and excluded observations, with reasons. Identify any adjustment for multiple comparisons and which comparisons it covers. Name the analysis and refer to Methods for fuller details. See <a href="../04-writing-a-paper/03-methods-results-and-figure-legends.html#reporting-chapter">Methods, results and figure legends</a> for legend structure. <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
+<p>A good caption tells a reader how to decode every mark without hunting through Methods. Define points, lines, summaries, and intervals—and for boxplots, always specify what the center line, box edges, and whiskers represent <a href="#ref-uncertainty-streit2014">[4]</a>.</p>
+<p>Give exact sample sizes at every relevant level (for instance, both cultures and cells per culture, or the number of complete pairs). Vague shorthand like <em>“biological replicates”</em> or <em>“n = 3–8”</em> leaves readers guessing <a href="#ref-uncertainty-lord2020">[2]</a>.</p>
+<p>Note whether summaries use raw, transformed, or normalized values, account for any missing or excluded data with reasons, and mention multiple-testing adjustments where used. Name the statistical test and point to Methods for full details—see <a href="../04-writing-a-paper/03-methods-results-and-figure-legends.html#reporting-chapter">Methods, results and figure legends</a> for full legend structure <a href="#ref-uncertainty-weissgerber2019">[3]</a>.</p>
 <div class="example block" data-breakable="false">
 <p><span id="uncertainty-caption" class="tool-label"><strong>Caption for the interval comparison</strong></span></p>
-<p>Changes in reporter-positive cells after stimulation in eight independent experiments. Circles show stimulated-minus-control differences, one per experiment. Diamonds show the mean; bars indicate ±1 SD, ±1 SE or the two-sided 95% Student-t confidence interval (7 degrees of freedom), as labeled. Each experiment included both conditions; no observations were excluded.</p>
+<p>Changes in reporter-positive cells after stimulation in eight independent experiments. Circles show stimulated-minus-control differences, one per experiment. Diamonds show the mean; bars indicate ±1 SD, ±1 SE, or the two-sided 95% Student-t confidence interval (7 degrees of freedom), as labeled. Each experiment included both conditions; no observations were excluded.</p>
 </div>
 <div class="block" data-breakable="false" data-sticky="true">
 <p><span id="uncertainty-checklist" class="tool-label"><strong>Before finalizing the figure</strong></span></p>
 <ul>
-<li>Define each mark and give sample sizes at the relevant levels.</li>
-<li>Show individual measurements, grouping and pairing where needed.</li>
-<li>Name the summary and interval, including its level and calculation method.</li>
-<li>Check units, comparison direction, transformations and exclusions against the analysis.</li>
-<li>Show the effect’s magnitude and uncertainty, not only its significance.</li>
+<li>Every mark is defined, and exact sample sizes are given at each relevant level.</li>
+<li>Individual measurements, nesting, and pairing are visible wherever they affect interpretation.</li>
+<li>Every summary and error bar is named along with its confidence level and calculation method.</li>
+<li>Units, comparison direction, transformations, and exclusions match the statistical analysis.</li>
+<li>The figure shows effect size and uncertainty—not just a significance star.</li>
 </ul>
 </div>
 </section>

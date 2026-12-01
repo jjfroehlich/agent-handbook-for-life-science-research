@@ -41,5 +41,10 @@
   "C40": {"reader_questions": ["How can I lead a group within its actual capacity?", "How can we diagnose and improve recurring working arrangements?"], "required_context": {"group-review-example": ["group-review-discuss", "group-review-decide"], "leadership-staffing-example": ["leadership-resources", "leadership-hiring"]}},
   "C41": {"reader_questions": ["How should collaborators agree responsibilities, authorship and credit?"]},
   "C42": {"reader_questions": ["Which working arrangements support sustainable and fair participation?"]},
-  "C43": {"reader_questions": ["How should I give feedback or respond to conflict?"], "applicability": "Power, confidentiality and retaliation risk may require an independent support route instead of a direct conversation."}
+  "C43": {"reader_questions": ["How should I give feedback or respond to conflict?"], "applicability": "Power, confidentiality and retaliation risk may require an independent support route instead of a direct conversation."},
+  "C44": {"reader_questions": ["How can I use LLMs and agentic AI responsibly without breaching confidentiality or integrity?", "How should I disclose AI use in a manuscript or set lab AI norms?"], "applicability": "AI capabilities and organizational policies evolve rapidly; verify current funder, journal and institutional rules."},
+  "C45": {"reader_questions": ["When should I post a preprint, which license should I choose, and how do open or portable reviews work?"], "applicability": "Check current journal preprint policies and clinical, privacy or intellectual-property constraints before posting."},
+  "C46": {"reader_questions": ["How should I prepare for a thesis defense, viva or qualifying exam?"], "applicability": "Examination formats and regulations vary widely by country, university and doctoral program; verify local rules first."},
+  "C47": {"reader_questions": ["How do I maintain everyday research integrity, check figures for duplication, and handle errors or concerns?"], "applicability": "Institutional investigation procedures and reporting duties depend on local policy and jurisdiction."},
+  "C48": {"reader_questions": ["How can I get value from scientific conferences, network without burnout, and build productive collaborations?"]}
 }

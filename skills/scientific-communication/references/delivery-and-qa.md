@@ -1,49 +1,39 @@
-# Delivery and questions
+# Delivery and Questions
 
-Use for voiced rehearsal, time management, setup, accessible participation, speaking support or scientific Q&A. A local delivery problem can be repaired directly; structural revision is needed only when the problem reveals a missing explanation or overloaded route.
+Use for voiced rehearsal, time management, setup, accessible participation, speaking support, or scientific Q&A. Fix local delivery issues directly; revise structure only when delivery exposes a missing explanation or overloaded route.
 
-## Rehearse to learn what needs revision
+## Rehearse to Revise
 
-Rehearse aloud early enough to change the talk. Include the spoken opening, transitions, visual work and ending; silent reading and slide count cannot establish duration. Use notes, a precise script, personally useful checkpoints or an optional recording as needed. A suitable candid listener may notice premises that project colleagues silently supply. Ask what comparison supported the claim and where the connection disappeared.
+- Rehearse aloud early enough to change the talk (opening, transitions, visuals, close); silent reading and slide counts don't measure duration. Use notes, script, checkpoints, or optional recording as needed. A candid outside listener catches unspoken premises—ask what comparison supported the claim and where logic broke.
+- Revise between runs. If over time, cut a detour/secondary topic and re-rehearse surviving transitions; preserve decisive evidence, limitations, close, and Q&A time. Pre-start delays allow rerouting; late time loss requires a concise supported conclusion plus honest disclosure of omitted evidence—never rush core science or imply omitted work is done.
+- Improvisation and scripting coexist; respect time, permission, and speaker ownership (decline late unwanted overhauls). Arrange a consenting note-taker for questions if helpful. Repetition counts, prep ratios, attention windows, and training doses are heuristics, not prescriptions.
+- Once secure, strip competing presenter-only reminders from slides while keeping private notes, precise wording, and audience-facing labels/uncertainty. Use read-then-discuss docs, boards, or self-paced accounts when better than a sparse deck.
 
-Revise between runs. If time runs long, remove a detour or secondary topic, then rehearse the surviving transitions. Preserve decisive evidence, limitations and the close, and leave the discussion time the session actually allows. A delay before the start can permit a different route; a late time loss may require a concise supported conclusion with an accurate account of evidence not shown. Do not speed through necessary science or pretend an omitted experiment has been completed.
+## Support Speaker and Explanation
 
-Useful improvisation and scripted precision can coexist. Feedback works within available time, permission and speaker ownership; a late unwanted overhaul may be declined. If retaining questions would help, arrange a consenting note-taker or another feasible record rather than assume the speaker can remember everything. Repetition counts, preparation ratios, attention windows and training doses are heuristics, not validated prescriptions or guaranteed mastery.
+- Give listeners time to read unfamiliar axes, conditions, and state changes. Cue features via speech, labels, pointers, or annotations—never make a pointer the sole way to recover a key comparison. Pauses and purposeful vocal/pace shifts help; louder, theatrical, or always-facing delivery isn't inherently better.
+- Match support to the barrier: practiced opening, notes, pauses, optional recording, or focusing on audience questions. Nerves need not vanish. Gaze, posture, smiling, mobility, accent, and visible confidence aren't competence or sincerity tests.
+- For ordinary gaffes, pause, reset, and continue; for material scientific errors, offense, or misattribution, correct honestly. Never diagnose the speaker or promise clinical/guaranteed confidence effects.
 
-Once a passage is secure, remove presenter-only reminders if they compete with the audience's view, while keeping private notes, precise wording and genuine audience labels or uncertainty. A read-then-discuss document, small-group board or detailed self-paced account may serve a different encounter better than a sparse live deck.
+## Check Setup and Fallbacks
 
-## Support the speaker and the explanation
+- Verify sightlines, sound, projection/screen share, presenter view, cables/power, controls, files, and session logistics/prep time. Keep an editable master, pick vector vs. raster appropriately (noting embedded raster limits), and test exported fonts, playback, and transitions on target hardware/platforms.
+- Prepare independent backups for distinct failures: notes, offline/static copies, host vs. personal device (no-slide talks lose visual comparisons). For risky software demos, weigh live execution, prerecorded screencast with commentary, and prepared commands; disclose recorded/simulated status and never fake live results. Prior runs or checklists don't prove current setup works.
+- Use lecterns for access/notes or work at the computer for demos; remove barriers only when useful. Blank displays, objects, or live drawing work only if required evidence stays available and visible/magnified.
 
-Give listeners time to inspect unfamiliar axes, locate conditions and follow a change in state. Use a spoken cue, label, pointer or annotation for the actual feature. A pointer should not be the only way to recover a necessary comparison. Pauses and purposeful changes in voice, pace or energy can help the particular speaker; louder, more theatrical or continuously audience-facing delivery is not automatically better.
+## Make Participation Usable
 
-Choose support for the actual barrier. A practiced opening, notes, a pause, optional recording or directing attention toward the audience's question can be useful. Nerves need not disappear. Gaze, posture, smiling, mobility, an accent and visible confidence are not competence or sincerity tests. For an ordinary gaffe, pause, acknowledge or reset when useful and return to the explanation. A material scientific error, offense or misattribution needs an honest correction. Do not diagnose the speaker or promise a clinical or guaranteed confidence effect.
+- For group or remote/hybrid sessions, set purpose, context, agenda, question route, and timing; ensure remote/in-room parity to hear, view, and contribute. Silence, cameras off, or device use don't prove agreement, inattention, or comprehension.
+- Check understanding by inviting predictions, explanations, or data reasoning with wait time and accessible channels (not just fastest volunteers). Use low-stakes responses to spot misconceptions, ask for reasons, and correct errors—majority vote != scientific truth.
+- Clarify requests/next steps without equating transmission/discussion with consent. Chair within authority, check before extending time, allow follow-up instead of forced disclosure. Coordinate panel framing/voices without manufacturing dialogue or agreement.
 
-## Check the actual setup and fallback
+## Answer Scientific Q&A
 
-When feasible, check sightlines, sound, projection/shared screen, presenter view, cables/power, controls and the relevant files. Learn how this session works and request preparation time if needed. Retain an editable master; choose vector/raster for the content and destination, remembering embedded raster limits. Test exported fonts, playback and important transitions on the equipment or platform that will be used.
+- Let questions finish; clarify/restate only as needed without distorting meaning; pause and answer the substance. Separate evidence, speculation, unknowns, and disclosure limits; related results help only after naming the unanswered part.
+- Accept valid corrections and state their impact on the claim. Correct false premises, but leave genuine validity objections open until resolved. Never invent controls, preliminary data, replications, confidentiality limits, or availability. Follow honest unknowns with a proposed test or feasible follow-up, not a promise of completed work.
+- Use navigable reserve slides adapted to room depth. For prolonged disruption, use chair/moderation, defer, or pause; respect doesn't require enduring harassment, agreeing with falsehoods, or dodging valid criticism. Recurring questions signal missing explanation, not a comprehension score.
 
-Prepare independent backups for plausible failures. Notes, an offline/static copy, host equipment or a personal setup cover different failures; a no-slide explanation may not preserve a visual comparison. For a failure-prone software demonstration, compare genuine live execution, a prerecorded screencast with live/recorded commentary and prepared commands. Disclose recorded or simulated material and actual execution status. Never fake live scientific results. A checklist or a previous successful run is not evidence that the current setup works.
+## Share Permitted Accounts
 
-A lectern can support access, ceremony or notes; a demonstration may require working at the computer. Remove a barrier only when feasible and useful. A blank display, object or live drawing can focus an explanation when the required evidence remains available and the object is actually visible or magnified for the audience.
-
-## Make participation usable
-
-For a group or remote/hybrid discussion, establish the purpose, useful context, agenda, speaking/question route and feasible time. Give remote and in-room participants a way to hear, inspect the material and contribute. Quietness, a camera being off, device use and visible attention do not establish agreement, inattention or understanding.
-
-When checking understanding would improve the explanation, invite predictions, explanations or reasoning about data. Allow thought time and accessible response alternatives rather than rely only on the quickest volunteers. Use low-stakes responses to locate a misconception and revise the explanation. Ask for reasons and correct material errors; a majority vote does not establish scientific truth. This is communication feedback, not a claim of a measured learning effect or a complete course-assessment method.
-
-Clarify consequential requests and proposed next actions without equating transmission, receipt or discussion with consent. Chair within actual authority, check before extending time and allow follow-up rather than force disclosure or continuous participation. Panels may benefit from coordinated framing and different voices when prepared for the task; do not manufacture dialogue or agreement.
-
-## Answer the scientific question
-
-Let the question finish. Clarify or restate only as needed, preserving its meaning; pause and answer the substance. Separate what the evidence supports, your speculation, an unknown and an actual disclosure limit. A related result can help after the unanswered part is made explicit; it cannot substitute for an answer to a different question.
-
-Accept valid correction and explain its effect on the claim. Correct a false premise where needed, but leave a genuine validity objection open until addressed. Do not invent a control, preliminary result, replication, confidentiality reason or availability. An honest unknown can be followed by a clearly proposed test or a feasible follow-up, not a promise of work already done.
-
-Use genuine navigable reserve evidence, adapting technical depth to the question and room. For prolonged disruption, use proportionate chair/moderation help, a later discussion or an appropriate pause. Respect does not require harassment endurance, agreement with a false claim or evading legitimate criticism. Recurring questions can reveal a needed explanation; their number is not a comprehension score.
-
-## Share only a useful, permitted account
-
-Choose among an annotated deck, voice-plus-slide recording, conference video, short context introduction, companion document or no public copy. A bare deck may lose spoken context; some decks already stand alone. Inspect the actual recording and access path before saying it works or is published. Exclude private presenter notes, unreleased material and other people's information unless authorized.
-
-Credit actual major, minor and coordination contributions where relevant, checking omissions across career levels. Concise credit placement cannot erase contributors or settle authorship. A citation, public availability, search filter or noncommercial label does not establish permission to reuse an asset. Read [Public explanations and media](public-and-media.md) for release constraints, reporter encounters and controversy; a proposed correction or contact is not a completed action.
+- Pick the right artifact: annotated deck, voice+slide recording, conference video, context intro, companion doc, or no public copy (bare decks lose spoken context). Inspect recordings/access before claiming publication; strip private notes, unreleased data, and unauthorized third-party material.
+- Credit major, minor, and coordination contributions across career levels (concise credits don't settle authorship). Citations, public availability, search filters, or noncommercial labels != reuse rights. See [Public explanations and media](public-and-media.md) for release constraints, reporter encounters, and controversy; planned actions aren't completed actions.

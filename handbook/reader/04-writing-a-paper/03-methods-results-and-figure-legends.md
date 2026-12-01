@@ -6,9 +6,9 @@
 
 # Methods, results and figure legends
 
-Draft Methods from the experimental records and analysis code, Results from the figures, and legends alongside each display. As you write, check that all three describe the same samples, measurements and comparisons. A change to the analysis may require a correction in each place. [[1]](#ref-reporting-pain2023); [[2]](#ref-reporting-capra2022).
+Methods, Results, and figure legends are three views of the same evidence. You’ll save yourself a lot of late-night reconciliation if you draft Methods straight from your lab records and analysis scripts, Results from the figures, and each legend right beside its display. Whenever an analysis changes, assume all three need an update so the samples, measurements, and comparisons stay in sync [[1]](#ref-reporting-pain2023); [[2]](#ref-reporting-capra2022).
 
-The examples continue the fictional [Brake study](01-planning-the-paper.md#brake-case), inspired by Tang and colleagues (2024) [[12]](#ref-reporting-tang2024).
+The examples below continue the [Brake study](01-planning-the-paper.md#brake-case), inspired by Tang and colleagues (2024) [[12]](#ref-reporting-tang2024).
 
 <a id="reporting-readers"></a>
 
@@ -18,7 +18,7 @@ The examples continue the fictional [Brake study](01-planning-the-paper.md#brake
 
 ### Where details belong
 
-Place details according to the question they answer. [[3]](#ref-reporting-zhang2014); [[4]](#ref-reporting-scitable).
+A common drafting mistake is dumping protocol steps into Results or burying key numbers in a legend. The cleanest rule is to put each detail where it answers the reader’s immediate question [[3]](#ref-reporting-zhang2014); [[4]](#ref-reporting-scitable).
 
 <a id="reporting-component-guide"></a>**Where the information belongs**
 
@@ -54,17 +54,17 @@ Place details according to the question they answer. [[3]](#ref-reporting-zhang2
 </tbody>
 </table>
 
-The same treatment may need three different descriptions: how it was applied in Methods, what it changed in Results, and which marks represent it in the figure legend. Give readers the context they need at each point, while describing the full protocol once. [[2]](#ref-reporting-capra2022); [[5]](#ref-reporting-bioturing2018).
+That means the same experimental treatment often shows up three different ways: how you applied it in Methods, what it changed in Results, and which color or symbol represents it in the legend. You want readers to have enough context at each stop without repeating the full protocol three times [[2]](#ref-reporting-capra2022); [[5]](#ref-reporting-bioturing2018).
 
 <a id="reporting-reader-detail"></a>
 
 ### Choose how much detail to include
 
-State which population was sampled and what was compared, even for a specialist audience. Define scores developed for the study. Before describing an unfamiliar analysis, explain the question it answers so readers know why you used it. [[3]](#ref-reporting-zhang2014); [[6]](#ref-reporting-huber2025).
+Even specialist readers shouldn’t have to guess which population you sampled or what two groups you’re comparing. Any custom score or metric you invented needs a clear definition, and before you walk through an unfamiliar analysis, tell readers what question it answers so they know why you bothered running it [[3]](#ref-reporting-zhang2014); [[6]](#ref-reporting-huber2025).
 
-Use prose for procedures and reasons, tables for repeated fields, and a schematic when several inputs follow different paths into an analysis. Keep exact settings in Methods. [[4]](#ref-reporting-scitable).
+Let the format match the information: prose works best for procedures and reasoning, tables handle repeated fields like primer sets or reagent lists cleanly, and a schematic helps when multiple inputs branch into an analysis. Exact settings and parameters belong in Methods [[4]](#ref-reporting-scitable).
 
-Supporting material can hold detailed procedures and extended analyses. Keep the evidence essential to the main conclusion accessible in the paper, with precise references to supporting displays and controls. [[3]](#ref-reporting-zhang2014).
+Detailed protocols and extended sensitivity checks can live in supporting material, as long as everything essential to the main conclusion stays accessible in the main text with clear pointers to the supporting displays and controls [[3]](#ref-reporting-zhang2014).
 
 <a id="reporting-methods"></a>
 
@@ -74,25 +74,25 @@ Supporting material can hold detailed procedures and extended analyses. Keep the
 
 ### Organizing Methods
 
-Begin with the design and materials, then describe measurement, processing and analysis. Within a procedure, preserve the order of operations; across procedures, group shared methods so readers encounter each protocol once. [[7]](#ref-reporting-lafferty2016); [[8]](#ref-reporting-wilke2013). Open each subsection with its purpose or material, explaining unusual choices that affect interpretation before describing the steps. [[4]](#ref-reporting-scitable).
+Readers scan Methods to check how an experiment was actually built, so follow the natural flow of the work: design and materials first, then measurement, processing, and analysis. Inside a protocol, stick to chronological order; across protocols, group shared steps so readers only read a common workflow once [[7]](#ref-reporting-lafferty2016); [[8]](#ref-reporting-wilke2013). Opening each subsection with its goal or material—and flagging any unusual choice that affects interpretation before launching into the steps—keeps people from getting lost in the weeds [[4]](#ref-reporting-scitable).
 
-Write completed work in the past tense, choosing the subject that makes the procedure easiest to follow. Active sentences often clarify responsibility; passive wording works when the sample or procedure is the natural subject. [[6]](#ref-reporting-huber2025); [[4]](#ref-reporting-scitable). Have contributing authors check the account against their records and final code, including the steps where data passed between collaborators. [[1]](#ref-reporting-pain2023); [[2]](#ref-reporting-capra2022).
+Use past tense for work you completed, and pick whichever sentence subject makes the step clearest. Active voice (“we filtered reads…”) works well when responsibility matters, while passive voice (“cultures were harvested…”) reads naturally when the sample or procedure is the real focus [[6]](#ref-reporting-huber2025). Before you freeze Methods, have each contributing author check their section against their actual lab notes and final scripts, paying special attention to handoff points where data moved between collaborators [[1]](#ref-reporting-pain2023).
 
 <a id="reporting-methods-detail"></a>
 
 ### Include the details that determine the outcome
 
-Identify the materials or datasets and their sources, inclusion criteria, conditions and controls. Give laboratory settings needed to repeat the procedure, and identify datasets by accession or durable reference and relevant release. A table can collect reagent or dataset identities; the prose should explain how they were used. [[2]](#ref-reporting-capra2022); [[7]](#ref-reporting-lafferty2016).
+A reproducible Methods section pins down every material, dataset, source, inclusion rule, condition, and control that could shift the result. Readers need the bench settings required to repeat the assay, plus accession numbers (or durable links) and release versions for public datasets. Tables are great for cataloging reagents or accessions, while the prose explains how they were actually used [[2]](#ref-reporting-capra2022); [[7]](#ref-reporting-lafferty2016).
 
-Consult study-specific reporting requirements for additional details. Obtain details of the required ethics approvals and compliance information from the responsible investigators, identifying the samples or procedures they cover. [[2]](#ref-reporting-capra2022); [[7]](#ref-reporting-lafferty2016).
+It also pays to check whether your field or target journal has specific reporting checklists, and to get exact ethics approvals and compliance statements directly from the investigators responsible—making sure you state which samples or procedures each approval covers.
 
-Describe how samples were allocated, when measurements were taken and how randomization or blinding operated when used. If a safeguard was absent, report that accurately and assess its effect on the conclusion. [[9]](#ref-reporting-makin2019).
+Readers also need to know how samples were allocated, when measurements were collected, and how randomization or blinding worked if you used them. If you didn’t blind or randomize, just say so plainly and note how that could affect the conclusion [[9]](#ref-reporting-makin2019).
 
-For an established protocol, cite the version used and describe what you changed. The phrase “with minor modifications” does not tell someone repeating the work which steps to follow. [[7]](#ref-reporting-lafferty2016); [[2]](#ref-reporting-capra2022). For computational procedures, report filtering, reference annotations, normalization and thresholds because they can affect the result. Routine file-handling operations usually need no description. [[2]](#ref-reporting-capra2022); [[4]](#ref-reporting-scitable).
+Whenever you adapt a published protocol, cite the exact version and state what you changed. Writing “with minor modifications” tells nobody what you actually did [[7]](#ref-reporting-lafferty2016). The same logic holds for computational work: report filtering rules, reference annotations, normalization steps, and thresholds because those choices move numbers, whereas routine file-handling steps usually don’t need to be listed [[2]](#ref-reporting-capra2022); [[4]](#ref-reporting-scitable).
 
 <a id="reporting-methods-example"></a>**Example: describing a matched comparison**
 
-The Brake study compares infectious phage output across three bacterial genotypes. The values and design details below are invented for teaching. This excerpt covers titre calculation and analysis; the host, constructs, infection conditions and collection protocol would be specified elsewhere in Methods.
+The Brake study compares infectious phage output across three bacterial genotypes (the values and design details below are illustrative). This excerpt covers titre calculation and analysis; host strains, constructs, infection conditions, and collection protocols would sit elsewhere in Methods.
 
 <a id="reporting-published-methods"></a>
 
@@ -104,29 +104,29 @@ For each culture, we estimated infectious titre in plaque-forming units per mill
 
 The primary comparison was intact Brake versus empty vector, matched by experimental day. We divided the intact-Brake titre by the empty-vector titre within each day and took the log10 of that ratio. We estimated the mean log10 ratio and its two-sided 95% confidence interval using a Student t distribution with five degrees of freedom. We exponentiated the estimate and interval limits to obtain a geometric mean titre ratio. Fold reduction was its reciprocal, with the interval limits inverted accordingly. The inactive reverse-transcriptase measurements were displayed as a mechanistic control.
 
-**What to notice.** Each day contributes one matched contrast. Duplicate plates improve the measurement of a culture; they do not double the sample size. The analysis is specified for the between-genotype effect, rather than inferred from separate error bars on each group.
+**What to notice.** Each day contributes one matched contrast. Duplicate plates tighten the estimate for a single culture rather than doubling the sample size. And the analysis directly targets the between-genotype contrast instead of asking readers to eyeball separate error bars on each group.
 
 <a id="reporting-analysis"></a>
 
 ### Describe the analysis from input to inference
 
-Describe how the input becomes the reported result. Identify the input data and version, then explain processing in order, naming the software and settings that affect the output. For genomic analyses, give the reference assembly. State what the final comparison or model estimates. Readers should be able to follow that account in Methods without having to reconstruct it from the code. [[2]](#ref-reporting-capra2022); [[6]](#ref-reporting-huber2025).
+Readers should be able to trace how raw inputs became your reported numbers right in Methods without having to reverse-engineer your GitHub repo. That means identifying the input data and version, walking through processing in order, naming the software versions and settings that actually affect outputs, giving the reference assembly for genomic work, and stating what the final model or comparison estimates [[2]](#ref-reporting-capra2022); [[6]](#ref-reporting-huber2025).
 
-Explain selection and exclusion before presenting findings from the selected data. State how samples, genes, cells or regions entered the analysis and how many remained where counts affect interpretation. Distinguish prespecified decisions from choices made after inspecting the results. A subset selected because it shows the desired effect cannot also supply an independent test of that effect. Report exploratory analyses as exploratory and describe any separate data used for confirmation. [[9]](#ref-reporting-makin2019).
+Being transparent about selection and exclusions before you present results from filtered data prevents misinterpretation. Readers need to see how samples, genes, cells, or regions entered the pipeline—and how many survived whenever those counts affect the takeaway. It’s equally important to keep prespecified choices distinct from decisions made after peeking at the data. Picking a subset because it shows a strong effect and then running a significance test on that same subset is circular, so label exploratory analyses honestly and describe any independent data used to confirm them [[9]](#ref-reporting-makin2019).
 
-Name the statistical comparison, not merely the software command. Describe the outcome, explanatory variables and relevant pairing or grouping; state how uncertainty was estimated and how multiple testing was handled when many comparisons were made. If different panels use different analyses, make those assignments clear. [[7]](#ref-reporting-lafferty2016); [[2]](#ref-reporting-capra2022); [[9]](#ref-reporting-makin2019).
+Dropping a bare function name like “analyzed with `lm()`” isn’t enough—readers need the actual statistical comparison. That includes the outcome, explanatory variables, pairing or grouping structure, how uncertainty was estimated, and how you handled multiple testing when running many comparisons. If different panels use different tests, make sure readers can tell which test goes with which panel [[7]](#ref-reporting-lafferty2016); [[9]](#ref-reporting-makin2019).
 
-Identify the data and code in durable repository records, subject to applicable access restrictions. Prepare those records early and specify the version or retrieval date for changing datasets. [[2]](#ref-reporting-capra2022); [[6]](#ref-reporting-huber2025).
+Finally, deposit your data and code in durable repositories early (respecting any access restrictions), and record exact software versions or retrieval dates for databases that update over time [[6]](#ref-reporting-huber2025).
 
 <a id="reporting-replicates"></a>
 
 ### Make the sampling and replication clear
 
-Explain which samples were independently collected or treated and which measurements came from each. Hundreds of cells from one culture describe that culture more thoroughly, but do not establish consistency across independent cultures. Individual cells can be independent treatment units when the design assigns them that way and supports their independence. [[10]](#ref-reporting-lord2020).
+One of the fastest ways to lose a reviewer’s trust is blurring technical replicates with independent samples. Spell out which units were independently treated or collected and which measurements came from each. Measuring hundreds of cells from a single flask tells you a lot about that flask, not whether the effect holds across independent cultures. Single cells only count as independent treatment units when the experimental design actually assigns treatments to them independently [[10]](#ref-reporting-lord2020).
 
-Give sample sizes with their meaning: independent cultures, repeated readings or analysis runs. Where the study has more than one level, report the counts and their relationship, including exclusions. In the Brake example, there are six cultures per genotype, each measured on duplicate plates, and the primary effect is estimated from six contrasts matched by day. [[10]](#ref-reporting-lord2020); [[9]](#ref-reporting-makin2019).
+Every sample size needs its unit attached—independent cultures, animals, repeated plate readings, or analysis runs. In nested designs, report the counts at each level and how they relate, including any exclusions. In the Brake example, there are six independent cultures per genotype, each measured on duplicate plates, and the primary fold reduction comes from six day-matched contrasts [[10]](#ref-reporting-lord2020); [[9]](#ref-reporting-makin2019).
 
-Preserve that structure in both the analysis and its description. State whether the comparison uses sample summaries or a model that accounts for measurements nested within samples. Identify pairing when corresponding control and treatment observations belong to the same experimental run. A display can show individual observations and sample summaries together, provided the legend distinguishes them and identifies the unit used for statistical inference. [[10]](#ref-reporting-lord2020).
+Make sure your statistical model and your prose reflect that exact hierarchy. Say whether you analyzed culture-level summaries or fit a hierarchical model for nested observations, and flag pairing whenever treatment and control were run together in the same batch or day. Showing both individual observations and sample summaries on the same plot is great practice, as long as the legend distinguishes them and names the unit entering the statistical test [[10]](#ref-reporting-lord2020).
 
 <a id="reporting-results"></a>
 
@@ -136,33 +136,33 @@ Preserve that structure in both the analysis and its description. State whether 
 
 ### Order findings by what they establish
 
-Introduce each result before relying on it. In the Brake study, identifying the protein-coding DNA product prepares the experiment that tests the protein’s role. Presenting that test first would leave readers unsure why the protein was chosen. [[3]](#ref-reporting-zhang2014); [[6]](#ref-reporting-huber2025).
+Results should read like a logical chain, not a lab notebook. Introduce each finding before you build on it: in the Brake study, identifying the protein-coding DNA product first sets up the experiment that tests whether the protein drives defence. Leading with the protein test would leave readers wondering where that protein came from [[3]](#ref-reporting-zhang2014); [[6]](#ref-reporting-huber2025).
 
-Use finding-based Results headings when one statement covers the evidence. “The Brake protein mediates phage restriction” is more informative than “Protein experiments.” A descriptive heading suits a resource, procedure or unresolved comparison. Read the heading with the figure title to check that the written claim and display answer the same question. [[2]](#ref-reporting-capra2022).
+Whenever a single conclusion covers a subsection, use a finding-based subheading—“The Brake protein mediates phage restriction” tells readers far more than “Protein experiments.” Save descriptive headings for resources, workflows, or genuinely unresolved comparisons, and check each subheading beside its figure title to make sure text and display answer the same question [[2]](#ref-reporting-capra2022).
 
-One figure may support several paragraphs, and a claim may draw on several figures. Refer to the panels that support each finding and give the values needed to explain it. [[2]](#ref-reporting-capra2022); [[3]](#ref-reporting-zhang2014).
+Figures and paragraphs don’t need a rigid one-to-one mapping: one figure can anchor two or three paragraphs, and a single claim can pull from multiple figures. Just point to the exact panels backing each claim and supply the numbers readers need to follow your reasoning [[2]](#ref-reporting-capra2022).
 
 <a id="reporting-results-paragraph"></a>
 
 ### Build a paragraph around a finding
 
-Build the paragraph around a finding, bringing together observations that support it. Briefly introduce the question and approach for an unfamiliar experiment; begin with the finding when the comparison is already clear. Name the treatment, comparison and outcome, then give the evidence, panel reference and any necessary qualification. Keep the full procedure in Methods. [[8]](#ref-reporting-wilke2013); [[2]](#ref-reporting-capra2022).
+Each Results paragraph should center on one finding and pull together the observations that support it. If the experiment is unfamiliar, open with a brief sentence on the question and approach; if the comparison is already clear, lead straight with the finding. Name the treatment, the comparison, and the outcome, then give the supporting numbers, panel callout, and any caveat that affects how to read it—leaving the step-by-step protocol in Methods [[8]](#ref-reporting-wilke2013); [[2]](#ref-reporting-capra2022).
 
-When introducing the next experiment, explain what you still needed to find out after the previous result. You do not need to repeat the paper’s broad motivation. [[4]](#ref-reporting-scitable); [[6]](#ref-reporting-huber2025). Explain what each result supports where readers need that connection to follow the next experiment. Reserve extended literature comparisons and broader implications for Discussion. If Results and Discussion are combined, still distinguish the observations from your proposed explanations. [[3]](#ref-reporting-zhang2014); [[4]](#ref-reporting-scitable).
+When moving to the next experiment, motivate it with the immediate gap left by the previous result instead of re-explaining the whole paper [[4]](#ref-reporting-scitable). Give a short local interpretation whenever readers need that bridge to understand why you ran the next test, while saving broader literature comparisons and big-picture implications for the Discussion. Even in journals that combine Results and Discussion, keep what you observed clearly separated from what you propose it means [[3]](#ref-reporting-zhang2014).
 
-A closing interpretation is useful when it connects several observations or motivates the next experiment. If the paragraph has already made and supported its point, move on without restating it. [[6]](#ref-reporting-huber2025).
+A closing sentence works well when it ties several observations together or tees up the next experiment. If the paragraph has already landed its point, though, just move on without summarizing what you just said [[6]](#ref-reporting-huber2025).
 
 <a id="reporting-results-quantification"></a>
 
 ### Report magnitude, comparison and uncertainty
 
-State what changed, relative to what and by how much, with units and the scale of comparison. Give the important difference or proportion explicitly. The display or underlying data can carry the remaining values. [[6]](#ref-reporting-huber2025); [[3]](#ref-reporting-zhang2014).
+Readers shouldn’t have to squint at a bar chart to learn how big an effect was. Tell them what changed, compared to what, and by how much, including the units and scale—putting the headline difference or ratio right in the text while letting the figure or source data carry the rest [[6]](#ref-reporting-huber2025); [[3]](#ref-reporting-zhang2014).
 
-Report the estimate together with appropriate uncertainty and, where used, the statistical test result. A small p-value cannot convey the magnitude of an effect, and “significant” alone does not tell readers its direction or biological importance. Distinguish variability among observations from uncertainty in an estimated effect. Make clear whether an interval describes a group mean, a between-group contrast or another quantity. [[7]](#ref-reporting-lafferty2016); [[9]](#ref-reporting-makin2019); [[10]](#ref-reporting-lord2020).
+Every key estimate belongs alongside its uncertainty and, where relevant, the test statistic. A tiny *p*-value says nothing about effect size, and calling a change “significant” leaves out both direction and biological importance. Readers also need to know whether an interval reflects spread across observations or uncertainty in an estimate, and whether it belongs to a single group mean or a between-group contrast [[7]](#ref-reporting-lafferty2016); [[9]](#ref-reporting-makin2019).
 
-A claim that two effects differ needs a direct comparison between them. A significant response in one condition and a non-significant response in another can occur even when their estimated effects are similar, because the estimates have different precision. Separate significance tests do not answer the comparative question. [[9]](#ref-reporting-makin2019).
+If you want to claim that two effects differ from each other, test that difference directly. Seeing a significant response in one condition and a non-significant response in another happens all the time even when the two effects are nearly identical, simply because one estimate is noisier than the other. Separate tests against baseline don’t answer the comparative question [[9]](#ref-reporting-makin2019).
 
-Name what was measured before giving its biological interpretation. In the Brake example below, the measurement is endpoint infectious titre; the interpretation concerns phage restriction. [[6]](#ref-reporting-huber2025).
+It also helps to name the actual quantity you measured before translating it into biology. In the Brake excerpt below, the measurement is endpoint infectious titre, and phage restriction is the biological interpretation [[6]](#ref-reporting-huber2025).
 
 <a id="reporting-results-example"></a>**Example: reporting a quantitative finding**
 
@@ -172,49 +172,49 @@ Endpoint infectious titres were compared within each experimental day, as descri
 
 Brake reduced infectious phage A output. Across six experimental days, the geometric mean of the day-matched titre ratios indicated a 79-fold reduction with intact Brake relative to the empty-vector control (95% confidence interval, 55–116-fold; Figure 1B). Cultures carrying the inactive reverse transcriptase retained high phage titres. These results support a requirement for reverse-transcriptase activity in phage restriction.
 
-**What to notice.** The interval belongs to the fold reduction. The final sentence gives a local interpretation of the control; it does not identify which downstream product causes defence. That question motivates Figures 2 and 3.
+**What to notice.** The confidence interval belongs directly to the fold reduction. The final sentence offers a tight local interpretation of the control without jumping ahead to which downstream product does the work—that’s what sets up Figures 2 and 3.
 
-A lower endpoint titre is not automatically a smaller burst size per infected cell. Keep the result named after the quantity measured.
+Notice also that a lower endpoint titre doesn’t automatically mean a smaller burst size per infected cell, so the text stays anchored to the quantity actually measured.
 
-If the required format permits only reporting in Results, move the final interpretive sentence to Discussion. Keep the endpoint, matched comparison and uncertainty in the Results account. The placement changes; the measured quantity and strength of evidence do not.
+If your target journal forbids any interpretation in Results, you can move that closing sentence to the Discussion while keeping the endpoint, matched contrast, and confidence interval intact here.
 
 <a id="reporting-results-limits"></a>
 
 ### Negative and inconclusive findings
 
-Report results that disagree with the prediction. State whether they provide evidence against it or are too imprecise to assess it. Also report controls that leave an alternative explanation unresolved. [[9]](#ref-reporting-makin2019); [[3]](#ref-reporting-zhang2014).
+Don’t sweep inconvenient results under the rug. When data cut against your prediction, report them and say clearly whether they argue against the hypothesis or are simply too noisy to tell. The same goes for controls that fail to rule out an alternative explanation [[9]](#ref-reporting-makin2019); [[3]](#ref-reporting-zhang2014).
 
-Give the estimated effect and uncertainty even when a test is non-significant. If you want to claim that any difference is too small to matter scientifically, specify how small it would need to be and whether the design and analysis can rule out larger differences. An inconclusive control leaves open the explanation it was intended to test. [[9]](#ref-reporting-makin2019).
+Even when a test comes back non-significant, report the effect estimate and its confidence interval. If you want to argue that any real difference is too small to matter biologically, define what “too small” means and show that your design can actually rule out larger effects. An inconclusive control leaves its alternative explanation on the table [[9]](#ref-reporting-makin2019).
 
-When an unexpected result prompts exploration, explain how that analysis arose and label it accordingly. Report what it establishes and which questions remain unresolved, preserving the distinction from the original test. [[9]](#ref-reporting-makin2019).
+And when a surprise result sends you down an exploratory path, tell readers how that analysis came up and label it as exploratory. Spell out what it shows and what still needs confirmation so it never masquerades as a preplanned test [[9]](#ref-reporting-makin2019).
 
 <a id="reporting-legends"></a>
 
 ## Figure captions and legends
 
-The figure caption, often called a figure legend, is the text beneath or alongside the display. Here, “legend” refers to that text rather than the key inside a plot. Include the conditions, label definitions and statistical details needed to understand the figure without searching the main text. [[5]](#ref-reporting-bioturing2018); [[2]](#ref-reporting-capra2022).
+In life-science papers, the text beneath or beside a figure is usually called a figure legend (rather than the color key inside the plot). A good legend gives readers the conditions, label definitions, and statistical details they need to read the figure without flipping back through the main text [[5]](#ref-reporting-bioturing2018); [[2]](#ref-reporting-capra2022).
 
 <a id="reporting-legends-structure"></a>
 
 ### Identify what each panel shows
 
-Write the legend while looking at the figure. Begin with a concise title identifying its subject or principal finding, then describe the panels in their labeled order. Explain what readers are looking at before interpreting it: a schematic needs its relationships explained; an image needs the specimen, displayed signal and relevant scale; a quantitative plot needs the measured quantity and comparison. Add a brief finding when the journal permits and the title has not already conveyed it. [[5]](#ref-reporting-bioturing2018); [[11]](#ref-reporting-strack2020).
+Writing the legend while staring directly at the figure catches mismatches immediately. A clean legend opens with a concise title stating the figure’s subject or main finding, then walks through the panels in lettered order. Readers need to know what they’re looking at before you interpret it: schematics need their arrows and relationships explained, microscopy images need the specimen, channel, and scale bar, and quantitative plots need the measured variable and comparison. You can add a brief takeaway sentence if the journal allows it and the title hasn’t already said it [[5]](#ref-reporting-bioturing2018); [[11]](#ref-reporting-strack2020).
 
-Label figures directly where practical, using the legend to define remaining symbols, abbreviations and encodings. Describe shared conditions once and identify panel-specific exceptions. Use the same names for conditions in the legend and display. [[5]](#ref-reporting-bioturing2018); [[2]](#ref-reporting-capra2022).
+Labeling plots directly whenever space allows cuts down on eye-bouncing, leaving the legend to define any remaining symbols, abbreviations, and encodings. You’ll save space by stating shared conditions once up front, calling out panel-specific exceptions, and making sure every group name matches the figure labels word for word [[5]](#ref-reporting-bioturing2018); [[2]](#ref-reporting-capra2022).
 
 <a id="reporting-legend-statistics"></a>
 
 ### Make the statistical display interpretable
 
-Identify sample sizes, what each plotted point represents, the summary statistic and the meaning of error bars or intervals. Distinguish individual observations from independent-sample summaries. [[2]](#ref-reporting-capra2022); [[10]](#ref-reporting-lord2020).
+Every quantitative panel needs its statistical basics right in the legend: sample sizes, what each plotted point represents, which summary statistic is shown, and what the error bars or intervals mean—always keeping individual observations distinct from summaries of independent samples [[2]](#ref-reporting-capra2022); [[10]](#ref-reporting-lord2020).
 
-State which comparison each test or annotation refers to. Include the test and relevant sidedness, pairing and multiple-comparison information where applicable, following the journal’s reporting format. For box plots, define the boxes, central line, whiskers and any separately plotted points. For normalized data, explain the reference used for normalization if it is needed to interpret the values. [[2]](#ref-reporting-capra2022).
+Readers should also be able to tell which comparison each test or asterisk refers to, along with the test name, sidedness, pairing, and multiple-testing correction where applicable. For box plots, define the box bounds, center line, whiskers, and any plotted outliers; for normalized values, state the reference baseline whenever it’s needed to read the scale [[2]](#ref-reporting-capra2022).
 
-Keep the full analysis in Methods, but define the displayed samples and error bars in the legend. Shorten a long legend by describing shared procedures once. If the panels require unrelated explanations, consider whether they belong in separate figures. [[5]](#ref-reporting-bioturing2018); [[2]](#ref-reporting-capra2022).
+The full statistical recipe belongs in Methods, but readers shouldn’t have to hunt there just to decode sample counts or error bars. Describing shared conditions once keeps a legend crisp—and if panels demand completely unrelated explanations, that’s a sign they probably belong in separate figures [[5]](#ref-reporting-bioturing2018).
 
 <a id="reporting-legend-example"></a>**Example: a panel and its legend**
 
-This is the quantitative panel from Figure 1 in the [Brake figure plan](01-planning-the-paper.md#planning-case-figures). It uses the same illustrative data as the Methods and Results passages above.
+This is the quantitative panel from Figure 1 in the [Brake figure plan](01-planning-the-paper.md#planning-case-figures), using the same illustrative data as the Methods and Results passages above.
 
 Original teaching figure; all plotted values are illustrative.
 
@@ -224,23 +224,23 @@ Original teaching figure; all plotted values are illustrative.
 
 **Figure 1B. Brake reduces infectious phage A yield.** Endpoint titres from cultures carrying empty vector, intact Brake or Brake with a catalytically inactive reverse transcriptase (inactive RT). Each point represents one independently started culture; lines connect the three cultures assayed on the same day. Six days were measured, with technical duplicate plaque counts combined for each culture. The vertical axis is logarithmic. The geometric mean titre was 79-fold lower for intact Brake than for empty vector (95% confidence interval, 55–116-fold), calculated from the six day-matched log10 titre ratios.
 
-A legend for the complete Figure 1 would also describe the construct schematic and growth curves in panels A and C.
+A full legend for Figure 1 would also describe the construct schematic in panel A and the growth curves in panel C.
 
 <a id="reporting-legend-style"></a>
 
 ### Adapt the explanation to the publication stage
 
-An initial legend can explain the figure’s takeaway to reviewers; some journals retain that style, while others require shorter descriptions for publication. [[11]](#ref-reporting-strack2020). Use a finding-based title when it accurately summarizes the figure and the journal permits it, or a descriptive title otherwise. When shortening the legend, move necessary procedural or interpretive detail to the appropriate Methods or Results passage while retaining what readers need to decode the display. [[5]](#ref-reporting-bioturing2018); [[11]](#ref-reporting-strack2020).
+During initial submission, a slightly fuller legend that spells out the figure’s takeaway often helps busy reviewers follow along. Some journals keep that style in print, while others ask you to trim legends down for publication [[11]](#ref-reporting-strack2020). Use a finding-based title when it fits the evidence and journal style, or a descriptive title otherwise. If you have to shorten a legend later, move any necessary procedural or interpretive context into Methods or Results while keeping everything needed to decode the plot right beside it [[5]](#ref-reporting-bioturing2018); [[11]](#ref-reporting-strack2020).
 
-Keep figures and legends together in a review copy when the submission format allows it. To test a legend, first give it to a colleague without the figure and ask them to sketch the panels they expect. Compare that sketch with the figure: a missing comparison, unexplained image or ambiguous panel identity tells you what to clarify. Then inspect the figure and legend together to check the labels and statistical details. [[11]](#ref-reporting-strack2020).
+Whenever the submission portal allows it, place each figure and its legend together in the review PDF. One surprisingly effective test is to hand a colleague *only* the legend—without the figure—and ask them to sketch the panels they expect to see. Anything missing or fuzzy in their sketch tells you what to clarify, and a quick side-by-side pass afterward catches mismatched labels or statistical details [[11]](#ref-reporting-strack2020).
 
 <a id="reporting-check"></a>
 
 ## Check reporting across text and figures
 
-Check each result against its figure, legend, Methods and underlying analysis, following the same samples and comparison through to the reported numbers and interpretation. [[2]](#ref-reporting-capra2022); [[3]](#ref-reporting-zhang2014). Contributing authors should verify technical details; a second reader can identify missing explanations or unclear figure labels that the authors overlook. [[1]](#ref-reporting-pain2023); [[2]](#ref-reporting-capra2022).
+Before you consider reporting finished, trace every headline result across its figure, legend, Methods, and analysis output to be sure the exact same samples, comparisons, and numbers show up everywhere [[2]](#ref-reporting-capra2022); [[3]](#ref-reporting-zhang2014). Contributing authors are best at verifying technical details, while a fresh reader will quickly spot missing context or cryptic figure labels that the team has gone blind to [[1]](#ref-reporting-pain2023).
 
-Make the final pass on the assembled manuscript and supporting files, checking figure letters, units, terminology and statistical labels. Test data and code links, and carry each correction through all affected files. [[1]](#ref-reporting-pain2023); [[6]](#ref-reporting-huber2025).
+Do one final pass on the assembled manuscript and supporting files to catch drifted panel letters, mismatched units, or broken terminology. Click every data and code link yourself, and whenever you fix a number in one place, propagate that fix across every file it touches [[1]](#ref-reporting-pain2023); [[6]](#ref-reporting-huber2025).
 
 <a id="reporting-checklist"></a>**Reporting checklist**
 

@@ -30,6 +30,14 @@ Make problem choice explicit. A good answer should distinguish the value of the 
 - For trainee projects, adapt scope to preparation, support and learning goals. A supervisor-supplied starter question or a useful course can help someone build foundations before framing a project independently; they should still learn why the question matters. Reading/discussion can suit a prepared learner, while practical skill training may save later effort. No one training sequence fits everyone.
 - Set exploration time from actual freedom and resources; a laboratory's three-month search is one practice, not a universal delay. Include funding, living responsibilities and usable guidance in feasibility rather than treating dedication as a substitute for support.
 
+## Checking whether AI/ML actually fits the question
+
+Before adopting an AI or machine-learning approach for a biological problem, test whether the question and data justify it rather than defaulting to a black box:
+
+- **Question and data first:** inspect real data volume, labels, and quality, and define domain-meaningful metrics before picking an algorithm. Prediction or emulation tasks fit supervised/unsupervised ML; mechanistic explanation or intervention questions generally call for causal diagrams, Bayesian statistics, or mechanistic models rather than correlational black boxes.
+- **Simple baselines and synthetic sanity checks:** benchmark against a naive baseline and simple non-deep-learning models before escalating to deep neural networks, and verify parameter recovery on controlled synthetic data to separate code/model bugs from insufficient real data. Reuse established libraries or transfer learning when experimental data are limited.
+- **Guard against the illusion of understanding:** embed known physical or biological constraints where valid, test out-of-distribution generalization, and quantify both statistical (aleatoric) and systematic (epistemic) uncertainty. When trust or downstream actionability matters, prefer a slightly less accurate but interpretable model over marginal benchmark gains.
+
 ## Anti-Patterns
 
 - Choosing the hardest problem because it sounds most important.

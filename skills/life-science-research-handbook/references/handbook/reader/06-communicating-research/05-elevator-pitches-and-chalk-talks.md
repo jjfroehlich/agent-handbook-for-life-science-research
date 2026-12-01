@@ -6,25 +6,25 @@
 
 # Elevator pitches and chalk talks
 
-A short explanation can introduce research, answer a visitor’s question or invite a conversation. In a chalk talk, you explain a proposed research program while the audience questions its plans and experiments.
+Sometimes you only have sixty seconds in a conference coffee line to explain what you do and invite a real conversation. Other times—like a faculty chalk talk—you have an hour at a whiteboard to lay out a future research program while a room full of scientists tests every assumption. Both formats reward clarity, restraint, and listening as much as talking.
 
 <a id="pitch-conversation"></a>
 
 ## Elevator pitches
 
-Think about what you would like to discuss with this person. If you want advice on a difficult experiment, introduce the problem and explain where you are stuck. If you hope to collaborate, explain how your work connects with theirs. [[2]](#ref-pitch-morganwright2021).
+A good elevator pitch isn’t a memorized sales script; it’s the opening move of a real conversation. Before you start talking, know what you actually want out of the exchange. If you’re hoping for advice on a stubborn experiment, frame the problem and name where you’re stuck. If you’d like to collaborate, connect what you’re seeing to what they work on [[2]](#ref-pitch-morganwright2021).
 
-Start with the scientific question or finding, or give the background this listener needs to understand it. Introduce your role first if it helps establish the connection. Give enough evidence to make the point credible, including a method or limitation that changes its meaning, then leave room for a reply. A requested informative answer can end at its supported takeaway; a specific invitation fits when advice, collaboration or another next interaction is the goal.
+Most pitches land best when they open directly with the scientific question or finding—adding just enough context for this particular listener to follow, and mentioning your role first only if it clarifies why you’re asking. Give one concrete piece of evidence (plus any caveat or method detail that changes how it should be read) so the claim feels grounded, then stop and leave room for a reply. When someone simply asked what you work on, ending on a clean takeaway is plenty; when you’re looking for advice or a follow-up meeting, close with a specific question or invitation.
 
-Follow the listener’s questions: they may want more technical detail or need some background first. When rehearsing, ask your partner to explain what they understood and what they thought you were asking for. Revise where their account differs from yours. [[2]](#ref-pitch-morganwright2021).
+Once they respond, let their questions set the depth—they may immediately ask for the technical details, or they may need a bit more background first. When you practice a pitch with a colleague, ask them to repeat back what they understood and what they thought you were asking for. Any gap between their summary and your intent shows you exactly what to tighten [[2]](#ref-pitch-morganwright2021).
 
-The fictional Brake study is inspired by Tang and colleagues (2024) [[5]](#ref-pitch-tang2024).
+The sample pitch below draws on the Brake study, inspired by Tang and colleagues (2024) [[5]](#ref-pitch-tang2024).
 
 <a id="pitch-brake-example"></a>**Example: a pitch that opens a specialist conversation**
 
 “You work on bacterial defence, so can I run a strange result past you? Brake has no conventional effector gene. Instead, an RNA template supplies DNA that encodes an antiviral protein. When we block translation, the DNA remains but phage restriction disappears; supplying the protein separately restores it. Have you seen infection-linked DNA intermediates play a similar role in other systems?”
 
-Rehearse the pitch with these questions:
+When you rehearse, these three checks catch the most common hiccups:
 
 <table>
 <colgroup>
@@ -57,13 +57,21 @@ Rehearse the pitch with these questions:
 
 ## Chalk talks
 
-A chalk talk usually presents a proposed research program through an interactive discussion of its questions and experiments. Ask the host about the audience, duration, use of boards or slides, access needs and expected detail. Limited advance project labels can help orientation when allowed; reserve readable space for live reasoning rather than filling the board before discussion. Choose project count and horizon for the actual program instead of imposing three aims. Prepare to explain both the first experiments and what you would do with different outcomes. [[1]](#ref-pitch-martin2017); [[3]](#ref-pitch-strassmann2016); [[4]](#ref-pitch-vosshall2015).
+<a id="fig-chalk-talk-board"></a>
 
-Begin with the overall question in terms a scientist outside your field can understand. Sketch the projects before questions take the discussion into detail, then start with the most important one. Explain who would begin the work and when, including which projects can run in parallel. [[4]](#ref-pitch-vosshall2015); [[3]](#ref-pitch-strassmann2016).
+![Three-panel whiteboard layout for a faculty chalk talk: Left panel Foundation (5 min: big question, gap, prior proof), Center panel Core 5-year Aims (25 min: Aims 1 to 3 with assays and fallbacks), and Right panel Vision (10 min: first grants, team roles, core facilities, 10-year horizon), with a reminder to leave 30 percent blank space for interruptions.](../../assets/images/diagram-chalk-talk-board.png)
 
-For each project, explain the question and the experiment that could answer it. Discuss what different results would lead you to do next and what resources you need to begin. Show how the program develops your own questions, identifying which work you will lead and which depends on continuing collaborations. [[1]](#ref-pitch-martin2017).
+<a id="fig-chalk-talk-board-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"></a>
 
-Keep an outline of the program in view as questions arrive. Write the project questions and their connections where everyone can refer to them; explain the details aloud. If a question exposes a flaw, address it and revise the plan when warranted. A validity-critical objection remains unresolved until addressed. For a genuine detour, offer to return later and continue with the next project; if exclusion or mistreatment prevents discussion, host support or a pause may be appropriate. [[3]](#ref-pitch-strassmann2016); [[4]](#ref-pitch-vosshall2015).
+Figure 1: Organizing the whiteboard into three zones—Foundation on the left, Core 5-year Aims in the center, and Vision on the right—keeps the research program legible while leaving blank space for committee questions. Original schematic diagram.
+
+A chalk talk is less a lecture than a live, interactive stress test of your proposed research program. Because formats vary widely by department, ask the host ahead of time who’ll be in the room, how long the session runs, whether you’ll have whiteboards, chalkboards, or a few slides, and what level of detail they expect. Putting a few light project headers on the board beforehand can help orient people when it’s allowed, as long as you leave plenty of clean, readable space for live thinking rather than filling the board before anyone speaks. Don’t force your program into an artificial three-aim template—let the actual science determine how many projects you pitch and over what horizon, and come ready to talk through both the opening experiments and what you’ll do if the first result goes the other way [[1]](#ref-pitch-martin2017); [[3]](#ref-pitch-strassmann2016); [[4]](#ref-pitch-vosshall2015).
+
+Your opening few minutes set the frame for the whole hour, so introduce the overarching question in plain language a scientist outside your subfield can immediately grasp. It usually pays to sketch the shape of the full program briefly before questions pull you into the weeds, then dive into your most important project first. People in the room will also want a realistic picture of how the lab actually launches—who starts which project, when, and which lines of work can move in parallel [[4]](#ref-pitch-vosshall2015); [[3]](#ref-pitch-strassmann2016).
+
+For each project, walk through the specific question, the decisive experiment, how different outcomes would steer your next move, and what resources or setups you’ll need on day one. Equally important, make it obvious how this program grows out of your own independent questions—be clear about what your lab will lead and where you’ll rely on ongoing collaborations [[1]](#ref-pitch-martin2017).
+
+Once the questions start flying, a clean outline on the board becomes your anchor. Keeping the project questions and how they connect visible lets everyone stay oriented while you talk through the experimental details aloud. If a question genuinely exposes a hole in your design, engage with it honestly and adjust the plan on the spot if it’s warranted—an objection that undermines validity won’t go away if you brush past it. When a question drifts onto a real tangent, offer to come back to it at the end so you can move to the next project. And if the room turns genuinely hostile or exclusionary in a way that shuts down scientific discussion, it’s completely reasonable to pause or look to the host for support [[3]](#ref-pitch-strassmann2016); [[4]](#ref-pitch-vosshall2015).
 
 <a id="pitch-board-map"></a>**Example: a spatial program map for the board**
 
@@ -104,7 +112,7 @@ This hypothetical program asks whether a previous inflammatory exposure changes 
 
 **Board margin:** residual cue? transferable factor? changed cell composition? Write these confounds where the room can return to them. Keep access to primary cultures, the cue-clearance assay and single-cell measurements beside the project that needs each resource.
 
-Keep the top question and the two parallel projects visible while sketching detailed comparisons below them. Discuss staffing and access alongside the experiment that depends on each resource. The conditional third project should be physically downstream, so the board does not imply that a mechanism will be pursued regardless of the first results. A clear overview matters because questions may interrupt before every experiment has been discussed. [[4]](#ref-pitch-vosshall2015); [[3]](#ref-pitch-strassmann2016).
+Notice how the board layout does real conceptual work here. The top question and the two parallel projects stay visible while you sketch detailed controls underneath, and staffing or key reagents sit right next to the experiments that depend on them. Putting the conditional third project physically downstream signals that you won’t chase a mechanism blindly unless the first two projects earn it. That big-picture map matters because lively rooms often interrupt before you ever finish walking through every experiment [[4]](#ref-pitch-vosshall2015).
 
 <a id="pitch-chalk-response"></a>**Example: respond by sharpening the program**
 
@@ -116,9 +124,9 @@ Keep the top question and the two parallel projects visible while sketching deta
 
 ### Rehearse with interruptions
 
-Run a mock session with close scientific colleagues and people less familiar with the topic. Ask them to interrupt and challenge your reasoning, including whether the work is feasible and distinct from your former supervisor’s program. Check that they can read the board from their seats. Afterward, identify where they lost track of the program. Revise experiments that could not distinguish the proposed explanations, and be ready to explain how you would obtain the equipment or expertise they need. [[1]](#ref-pitch-martin2017); [[4]](#ref-pitch-vosshall2015).
+You can’t rehearse a chalk talk alone in your office and expect it to feel like the real thing. Set up a mock session with a mix of close colleagues and people outside your niche, and tell them to interrupt, poke holes in your feasibility, and press you on how your program differs from your former advisor’s. Have someone sit at the back to check whether your handwriting is actually legible. Afterward, ask where they lost the thread, rework any experiment that couldn’t cleanly separate competing hypotheses, and make sure you have a crisp answer for how you’ll get the equipment or expertise each project needs [[1]](#ref-pitch-martin2017); [[4]](#ref-pitch-vosshall2015).
 
-Prepare more experimental detail than you expect to present. In a quiet session, use it to develop a comparison or discuss alternatives. In a lively session, return to the overview between exchanges so that questions about one project do not consume the whole talk.
+It also helps to bring deeper experimental detail in your head than you expect to put on the board. If the room is unusually quiet, that reserve lets you unpack a control or weigh alternative designs; if the room is lively, stepping back to the high-level board map between exchanges keeps one deep tangent from swallowing the entire hour.
 
 <a id="pitch-references"></a>
 

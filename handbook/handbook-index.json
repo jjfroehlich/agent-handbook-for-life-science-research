@@ -1,17 +1,42 @@
 {
   "schema_version": 1,
   "title": "Life Science Research Handbook",
-  "content_edition": "c16d2f5e249e3c7869202a7502d68ad3e567f00d1773455364b252debcc51fab",
+  "content_edition": "006a4fb365760b0fad4b06625046fc6f382be9881b20a9e5deb683458b9ba2f8",
   "introduction": {
     "title": "Life Science Research Handbook",
     "path": "reader/index.md",
     "html_path": "index.html",
-    "source_html_sha256": "08e60b8c18d8b1facf34a70b9cd97cc712bd51cd209425e971600c6d2624531c",
-    "text_sha256": "db9921b5460411091729093d3401d713cc86a51e42b71ba279bb14a6a4c091fa",
-    "sections": [],
+    "source_html_sha256": "4a024989ed202c2b3a24e884b980af53e22283559da9cdf4713ec591a1d49f29",
+    "text_sha256": "3ace4a60c641936e094f6965bffa782b2479b86ce509597ce8680fb4f6290177",
+    "sections": [
+      {
+        "anchor": "where-to-start",
+        "title": "Where to start",
+        "level": 2
+      },
+      {
+        "anchor": "how-this-book-is-organized",
+        "title": "How this book is organized",
+        "level": 2
+      },
+      {
+        "anchor": "about-the-worked-examples",
+        "title": "About the worked examples",
+        "level": 2
+      },
+      {
+        "anchor": "for-human-readers-and-ai-assistants",
+        "title": "For human readers and AI assistants",
+        "level": 2
+      }
+    ],
     "anchors": [
+      "about-the-worked-examples",
+      "for-human-readers-and-ai-assistants",
+      "how-this-book-is-organized",
       "quarto-document-content",
-      "title-block-header"
+      "title-block-header",
+      "where-to-start"
     ]
   },
   "chapters": {
@@ -19,8 +44,8 @@
       "title": "Choosing a scientific problem",
       "path": "reader/01-research-strategy/01-choosing-a-scientific-problem.md",
       "html_path": "01-research-strategy/01-choosing-a-scientific-problem.html",
-      "source_html_sha256": "86a47cc0d058fde6ab5d7e8d54099cf7b64361e5f833a9820b3d7022e3375b8f",
-      "text_sha256": "dba5938358af5f00c03ff36183d70232297fad860c35b08b16dcba144a025a19",
+      "source_html_sha256": "97cbf3bf9561dfa8638c6a6d2aa320064fffb406ba38daf560b0fef22f265a45",
+      "text_sha256": "74e8cf63fc4ceac9d3bb36872faba1faf503d1c1580d1257c87a11a4d660333d",
       "sections": [
         {
           "anchor": "problem-chapter",
@@ -54,6 +79,8 @@
         }
       ],
       "anchors": [
+        "fig-problem-choice",
+        "fig-problem-choice-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "problem-alternatives",
         "problem-chapter",
         "problem-choice",
@@ -77,8 +104,8 @@
       "title": "Developing ideas",
       "path": "reader/01-research-strategy/02-developing-ideas.md",
       "html_path": "01-research-strategy/02-developing-ideas.html",
-      "source_html_sha256": "b46a024109e8dfa7db5073e9729cf1c700dcd917f98a20d202586ac97bd93e10",
-      "text_sha256": "aced2b18ec775c095a28c327a301d6c0973a831fcf11d98c72dd0bf9ea434dd3",
+      "source_html_sha256": "737d15413dbde2f5ef41791e30f27425ba70d7943113bd73f688e147e34b055a",
+      "text_sha256": "0bb9ad423a597f11fe1e001180734ad4b39b4d617c47bdd78df7ff7be14b1aad",
       "sections": [
         {
           "anchor": "ideas-chapter",
@@ -148,8 +175,8 @@
       "title": "Connecting questions, models and experiments",
       "path": "reader/01-research-strategy/03-connecting-questions-models-and-experiments.md",
       "html_path": "01-research-strategy/03-connecting-questions-models-and-experiments.html",
-      "source_html_sha256": "91bbc926442b5bb45288d3c5a54aa7deee906c810b2f23ec0977ce8fb13a0090",
-      "text_sha256": "c1e57e5871e098ac6bf60dbb9c13ff7446996f7f72806bb109cd23520518c49d",
+      "source_html_sha256": "2e931f1f736280db40aa444ba742b6f3463c667b1d2bcf3c8945190e26380fd5",
+      "text_sha256": "7fbfb34e28b5e2126e72fad2da2e883cf61c775d4a31c15bd40941ce3f6e928b",
       "sections": [
         {
           "anchor": "models-chapter",
@@ -193,6 +220,8 @@
         }
       ],
       "anchors": [
+        "fig-strong-inference",
+        "fig-strong-inference-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "models-assumptions",
         "models-chapter",
         "models-design",
@@ -230,8 +259,8 @@
       "title": "Planning and reviewing a research project",
       "path": "reader/01-research-strategy/04-planning-and-reviewing-a-research-project.md",
       "html_path": "01-research-strategy/04-planning-and-reviewing-a-research-project.html",
-      "source_html_sha256": "8b55c253ddaeef0981446714767989b162d7f61516c70c2d1a1c70b86f1904e1",
-      "text_sha256": "e63330b4d5c3783117a68fa9802c779bd7ce39c0c02beaebbcc2977a513a68c6",
+      "source_html_sha256": "0833dbe452a66fde01182cb1cd8b5059bac5923336aaac184767d8e697c99dec",
+      "text_sha256": "fa11baf86253edb9443348cb262a6682bf5619c5a3fc0cc76d670de5825eaa3d",
       "sections": [
         {
           "anchor": "project-plan-chapter",
@@ -320,8 +349,8 @@
       "title": "Keeping up with the literature",
       "path": "reader/02-reading-the-literature/01-keeping-up-with-the-literature.md",
       "html_path": "02-reading-the-literature/01-keeping-up-with-the-literature.html",
-      "source_html_sha256": "ccc87bfdf8b35c1cc556a88e67db68436e42271ab97229b1544f7154cd3e636b",
-      "text_sha256": "b198b73ff82702385f394f1ad9907542ae939a72a6b3e02d54e96bc5df56dbbf",
+      "source_html_sha256": "96f30004f5c852b3c58c2ee01c2699bb726b17a9ddda17d702a85d41f3a79c3c",
+      "text_sha256": "b0aff1c05f0806b6b44975d799fc86efd2367f56eca218361e95da0f0ba4aa86",
       "sections": [
         {
           "anchor": "literature-chapter",
@@ -382,8 +411,8 @@
       "title": "Understanding a research paper",
       "path": "reader/02-reading-the-literature/02-understanding-a-research-paper.md",
       "html_path": "02-reading-the-literature/02-understanding-a-research-paper.html",
-      "source_html_sha256": "a1da87e26ef554232e85f4661ea393bc3514d31900a02b076f75e7b3109ef6a7",
-      "text_sha256": "331dcda8c426fcac91216d5c7ba7f266ce28b85f17efb8075afca7aaa861c27b",
+      "source_html_sha256": "e35d99902c541b37fcd0cd76ef590dac9ed144f954b9fdd0712202d9f09462a2",
+      "text_sha256": "be71e75bb1a6192853e84afafc78caab650fde3243885f21af70221ca112c86f",
       "sections": [
         {
           "anchor": "paper-reading-chapter",
@@ -422,6 +451,8 @@
         }
       ],
       "anchors": [
+        "fig-reading-passes",
+        "fig-reading-passes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "paper-reading-account",
         "paper-reading-argument",
         "paper-reading-chapter",
@@ -446,8 +477,8 @@
       "title": "Comparing and synthesizing papers",
       "path": "reader/02-reading-the-literature/03-comparing-and-synthesizing-papers.md",
       "html_path": "02-reading-the-literature/03-comparing-and-synthesizing-papers.html",
-      "source_html_sha256": "552d1023eb5dc191112fda3646dbb49ba7fc42415a2e7ddea36d6b8036152f32",
-      "text_sha256": "af1d13a7ec0840c579c6f41c25b0e5a3da40a0f0cfafdddc45475872ff743ed0",
+      "source_html_sha256": "344af476c97fb1b0de36e7e944fb87ffb3df5266f364b72bfd8b113fa1c8598f",
+      "text_sha256": "3d3a94810e24a47b4c641ab9fe53dccc25e45a2a25acad9fa0fdc630b4467ff6",
       "sections": [
         {
           "anchor": "synthesis-chapter",
@@ -481,6 +512,8 @@
         }
       ],
       "anchors": [
+        "fig-synthesis-matrix",
+        "fig-synthesis-matrix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "quarto-document-content",
         "ref-synthesis-carey2020reading",
         "ref-synthesis-makin2019",
@@ -504,8 +537,8 @@
       "title": "Choosing a figure or table",
       "path": "reader/03-data-visualization/01-choosing-a-figure-or-table.md",
       "html_path": "03-data-visualization/01-choosing-a-figure-or-table.html",
-      "source_html_sha256": "8abbfc6ac6cec0132c66ee2ca8dd0733816e351c4501dcc6a78ee7b0cd8be8f5",
-      "text_sha256": "f92380960de6a799433b33cc7f27270ff5b4e0b599dbeab1094591faabc13857",
+      "source_html_sha256": "02d3179389800f67f67113800b21419bca7d682802965424154c9073c56ae72f",
+      "text_sha256": "80c864318c3898cd29e0f93f4276dfd423caea797fffca4d9d9929a56b147a16",
       "sections": [
         {
           "anchor": "display-chapter",
@@ -622,8 +655,8 @@
       "title": "Showing observations and uncertainty",
       "path": "reader/03-data-visualization/02-showing-observations-and-uncertainty.md",
       "html_path": "03-data-visualization/02-showing-observations-and-uncertainty.html",
-      "source_html_sha256": "c699b95a35ea57b44f2f1b328ee08f57564666c5b0ff91c622fec500d7a79641",
-      "text_sha256": "317915936b4670417074986f0c07981491d89be6c0712af3fa4bf05fa9e59c4f",
+      "source_html_sha256": "30a8300e22e6e45ae8e29f49c32881bb4f4c06c7adaee5ca39d46e8dab91ea46",
+      "text_sha256": "d5b224e9e1863d0d4fba9127322942038dbd667671039667de8c0b401ca13554",
       "sections": [
         {
           "anchor": "uncertainty-chapter",
@@ -702,6 +735,8 @@
         }
       ],
       "anchors": [
+        "fig-uncertainty-estimation",
+        "fig-uncertainty-estimation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "quarto-document-content",
         "ref-uncertainty-ho2019",
         "ref-uncertainty-lord2020",
@@ -752,8 +787,8 @@
       "title": "Color, symbols and accessibility",
       "path": "reader/03-data-visualization/03-color-symbols-and-accessibility.md",
       "html_path": "03-data-visualization/03-color-symbols-and-accessibility.html",
-      "source_html_sha256": "f386ce6d4ee12c82e45eab29640a1fddc201027899410afe8d902bcc3d474688",
-      "text_sha256": "571885ecaafac59a9c105d392b0ac4a298b7224eded196c8cced1d0a0fef4d7c",
+      "source_html_sha256": "efa8c99208864a1dae9eadede1ce0b20fd00a59a462ff9bc2df76a9ad2ef644b",
+      "text_sha256": "09ecd32ade9f4bd2f977a8c78d15622d083c7e4aaaea09e5305b764aacbc3df4",
       "sections": [
         {
           "anchor": "color-chapter",
@@ -849,8 +884,8 @@
       "title": "Biological images",
       "path": "reader/03-data-visualization/04-biological-images.md",
       "html_path": "03-data-visualization/04-biological-images.html",
-      "source_html_sha256": "6b0e46f35e0410c98ad993541e74be81114fe74409d3d6d1361b304270e5216c",
-      "text_sha256": "b166b7ce76dd9f8bfb0c2b829abe207f61d0d78b62d0020f43960ccd1df67c22",
+      "source_html_sha256": "9cedeb5caeef83a44f3e7a8dee940491ffa25b9c99c8814c3944518d911e0e77",
+      "text_sha256": "50a92db87571d55fbb170393433f3999940e960a89be00d605d52d0af4aad973",
       "sections": [
         {
           "anchor": "bioimage-chapter",
@@ -948,8 +983,8 @@
       "title": "Specialized displays and explanatory diagrams",
       "path": "reader/03-data-visualization/05-specialized-displays-and-explanatory-diagrams.md",
       "html_path": "03-data-visualization/05-specialized-displays-and-explanatory-diagrams.html",
-      "source_html_sha256": "dbc197a54912816d342f57bdd03b071ad75aa73b2c1ce1d50d810c7daea20f14",
-      "text_sha256": "abb7a75cebcab947715564bb346ff0666ce1208563f3301d0b14ddfd8aa38945",
+      "source_html_sha256": "b3fdf65525b7c9e0ec0cf9182fe49cc881e8ef10a5b2636392324d8d8da20c3d",
+      "text_sha256": "dbc36821e24e57fa0a8dbb682fb6ac03655bcfc29353773021c5199823e9fa10",
       "sections": [
         {
           "anchor": "specialist-chapter",
@@ -1067,8 +1102,8 @@
       "title": "Preparing figures for publication",
       "path": "reader/03-data-visualization/06-preparing-figures-for-publication.md",
       "html_path": "03-data-visualization/06-preparing-figures-for-publication.html",
-      "source_html_sha256": "199c67ec75611a7f7f9ffe83c72d80a14d90ce806a6bf5d9b05e0d175cdfb861",
-      "text_sha256": "4c4561377c6599976a0933dd70a103183de68476852f473bd6d06a5c5b4aa8d0",
+      "source_html_sha256": "d708746800b9f03ba20b9bad3562b7227183c5fef9036dca69a8cf3273eda6d3",
+      "text_sha256": "680f3d0fa33bfcfc7e2d0c3232349f563ff4c0770f4be9a823860d7810ff5be4",
       "sections": [
         {
           "anchor": "layout-chapter",
@@ -1176,8 +1211,8 @@
       "title": "Planning the paper",
       "path": "reader/04-writing-a-paper/01-planning-the-paper.md",
       "html_path": "04-writing-a-paper/01-planning-the-paper.html",
-      "source_html_sha256": "88caee23ae79224f28384f669886e7df506ba03151f6065be5e963ce3982ac74",
-      "text_sha256": "f07ec3398ade45797dea92f9585cf1a578494cb1ac49f9d60d8a391adac8b04e",
+      "source_html_sha256": "a151dc9ee2a1f336729bd70bca020b54c9fb3a82839e588b7c8640bed821fb46",
+      "text_sha256": "dee7a93d1a6d4a7b6e7d92e100e8cd4581790fa0e889e8207a1683af280377f3",
       "sections": [
         {
           "anchor": "planning-paper",
@@ -1282,6 +1317,8 @@
       ],
       "anchors": [
         "brake-case",
+        "fig-paper-structure",
+        "fig-paper-structure-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "planning-authorship",
         "planning-budget-example",
         "planning-case-contribution",
@@ -1341,8 +1378,8 @@
       "title": "Titles, abstracts and introductions",
       "path": "reader/04-writing-a-paper/02-titles-abstracts-and-introductions.md",
       "html_path": "04-writing-a-paper/02-titles-abstracts-and-introductions.html",
-      "source_html_sha256": "cece207674cac2a150fd61ac274daf73593e935e0ffe11255bcf2c793f0fce70",
-      "text_sha256": "9b6895304c01a9244e06eced2115132d4c8c74ef4b4a4b3b36419c5b7990e730",
+      "source_html_sha256": "42ad9cd9752a4351340647a7a9c5e050da631bbdb8337f9cd31a25e00546f35d",
+      "text_sha256": "df634f402ae9a4cb23093113a52f447c3aa60d6b4c1c63a5aa7ac0dc7770de43",
       "sections": [
         {
           "anchor": "opening-chapter",
@@ -1477,8 +1514,8 @@
       "title": "Methods, results and figure legends",
       "path": "reader/04-writing-a-paper/03-methods-results-and-figure-legends.md",
       "html_path": "04-writing-a-paper/03-methods-results-and-figure-legends.html",
-      "source_html_sha256": "b5c8b0e6ac37c41021012a1bae4072b671d74cb9361a5ffe31f514eef2b27959",
-      "text_sha256": "120e914076bd82adef76312cfcf0748033f616bcb5f490af5e52b6a826eef37d",
+      "source_html_sha256": "68bd7782ba370eb121a1e6851662f4421ced445ba64bb8c350e97dc65bd2e890",
+      "text_sha256": "ec246d03d5c462c1b8efc0f7aec4dbe9e49a237c37aaf52b0d5e90d13cc3fe56",
       "sections": [
         {
           "anchor": "reporting-chapter",
@@ -1635,8 +1672,8 @@
       "title": "Discussion and conclusions",
       "path": "reader/04-writing-a-paper/04-discussion-and-conclusions.md",
       "html_path": "04-writing-a-paper/04-discussion-and-conclusions.html",
-      "source_html_sha256": "fa144586e897ca996df3e7867b285cf8e3b7735898050d5f75ab49b46ee5ab12",
-      "text_sha256": "ea7c422a613b56de6d513c659f7e9fba7c98e45596164b05b501133ce897b653",
+      "source_html_sha256": "2abb9e945c1dd45cd7a2d3381ed46572d5d3d2069a9596f8fec9145a006abaab",
+      "text_sha256": "b2505f9eb90fcc85cc60eca4e11c68d46a2a3b2fae8cc2c3ecfaf7ff6e9a8855",
       "sections": [
         {
           "anchor": "discussion-chapter",
@@ -1772,8 +1809,8 @@
       "title": "Drafting, reviewing and revising a paper",
       "path": "reader/04-writing-a-paper/05-drafting-reviewing-and-revising-a-paper.md",
       "html_path": "04-writing-a-paper/05-drafting-reviewing-and-revising-a-paper.html",
-      "source_html_sha256": "79d428849b7c1091041e0ff0d41fd3600f39cf3a7b120cd242dca8bfd2902036",
-      "text_sha256": "b435a60a8e7d92a3256b34f531978b8002ffa81c88b9cb2e0d3c8e24e24dd658",
+      "source_html_sha256": "c79440aef6376f26c87444c27d10359020ecc8c1ecfb096dd51c5f4a11f93bdd",
+      "text_sha256": "850cc3bc29f25fae805474f4106b236b326cb02fde31437ca3463b6f7b3e222c",
       "sections": [
         {
           "anchor": "revision-chapter",
@@ -1926,6 +1963,8 @@
         "assessment-displays",
         "assessment-plan",
         "assessment-verification",
+        "fig-claim-traceability",
+        "fig-claim-traceability-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "quarto-document-content",
         "ref-revision-carandini2022",
         "ref-revision-gosling2022",
@@ -1999,8 +2038,8 @@
       "title": "From thesis plan to finished text",
       "path": "reader/05-writing-a-thesis/01-from-thesis-plan-to-finished-text.md",
       "html_path": "05-writing-a-thesis/01-from-thesis-plan-to-finished-text.html",
-      "source_html_sha256": "67f858cdb3b99f254f26d1f6498c3a4656940ba1efca58f5f287c5d4d1573a93",
-      "text_sha256": "fb2a4e1cd83fff7bfd7bfb9bae5ff021e1b734da99b8a49aee2e9ea3efc0a75b",
+      "source_html_sha256": "0d9e2b21be08ae27035e7414db69acc4d672802a51d3d40691d4bafc6cd5cf2d",
+      "text_sha256": "838a9db284f3f598743566121397a9fa7a66fe2de783df9ab06a5f53bc1e58ca",
       "sections": [
         {
           "anchor": "thesis-chapter",
@@ -2049,6 +2088,8 @@
         }
       ],
       "anchors": [
+        "fig-thesis-assembly",
+        "fig-thesis-assembly-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "quarto-document-content",
         "ref-thesis-cambridgethesislimits",
         "ref-thesis-georgemccombes2024thesisconclusion",
@@ -2094,12 +2135,76 @@
       ],
       "applicability": "Thesis formats and permitted content depend on local requirements and supervisory expectations."
     },
+    "C46": {
+      "title": "Defending a thesis and qualifying exams",
+      "path": "reader/05-writing-a-thesis/02-defending-a-thesis-and-qualifying-exams.md",
+      "html_path": "05-writing-a-thesis/02-defending-a-thesis-and-qualifying-exams.html",
+      "source_html_sha256": "5001c9201afa66b075fd2b173d06acb7e2d1460b98ffabd9356466b3a8963e0d",
+      "text_sha256": "0324ecdaeec4ebc5ca1b222eaa11d2785fe01ca701b0a054f87bb4ed76f12db2",
+      "sections": [
+        {
+          "anchor": "defense-chapter",
+          "title": "Defending a thesis and qualifying exams",
+          "level": 1
+        },
+        {
+          "anchor": "defense-alignment",
+          "title": "Align early with your advisor, committee, and local rules",
+          "level": 2
+        },
+        {
+          "anchor": "defense-reread",
+          "title": "Re-read and annotate your thesis as a working tool",
+          "level": 2
+        },
+        {
+          "anchor": "defense-qualifying",
+          "title": "Qualifying and candidacy exams",
+          "level": 2
+        },
+        {
+          "anchor": "defense-live-qa",
+          "title": "Rehearse for live questioning and handle the room",
+          "level": 2
+        },
+        {
+          "anchor": "defense-after",
+          "title": "After the exam: corrections and handover",
+          "level": 2
+        },
+        {
+          "anchor": "defense-references",
+          "title": "References",
+          "level": 2
+        }
+      ],
+      "anchors": [
+        "defense-after",
+        "defense-alignment",
+        "defense-chapter",
+        "defense-live-qa",
+        "defense-qualifying",
+        "defense-references",
+        "defense-reread",
+        "quarto-document-content",
+        "ref-defense-gu2007",
+        "ref-defense-marino2014",
+        "ref-defense-penalima2026",
+        "ref-defense-preece2018",
+        "ref-defense-rydervivasurvivors",
+        "title-block-header"
+      ],
+      "reader_questions": [
+        "How should I prepare for a thesis defense, viva or qualifying exam?"
+      ],
+      "applicability": "Examination formats and regulations vary widely by country, university and doctoral program; verify local rules first."
+    },
     "C20": {
       "title": "Explaining research to an audience",
       "path": "reader/06-communicating-research/01-explaining-research-to-an-audience.md",
       "html_path": "06-communicating-research/01-explaining-research-to-an-audience.html",
-      "source_html_sha256": "e9bd8d36cb319ead367bb3be87be319cae2d3812d98019b29fcb1f31a42bc19a",
-      "text_sha256": "d333b179e4441e0cacee89570c73eb34c28fea526c420bedbcd3bcc1cf2dc998",
+      "source_html_sha256": "1c8c24aa28da0a0d9f3264600cb4266b2cd3a37894fd897bf23a840918a5b997",
+      "text_sha256": "3ccbcafbdd01bdd72e487cb46eda8f709339325b58d93413b5727d0af8265752",
       "sections": [
         {
           "anchor": "audience-chapter",
@@ -2166,8 +2271,8 @@
       "title": "Designing a presentation",
       "path": "reader/06-communicating-research/02-designing-a-presentation.md",
       "html_path": "06-communicating-research/02-designing-a-presentation.html",
-      "source_html_sha256": "b8a84ebb1557a7675f9cc01cbbd9b5814aeb1c8f94f147a7f65e89d6d27cdf9a",
-      "text_sha256": "9e961f42a639ada2657fdbec02b0306b1a07a3b3ec15dd17231aff9d00261369",
+      "source_html_sha256": "78cf26fa27f3836f7be00c467aa7470da25dcc7a9e04d2fe85fa448f65d6d151",
+      "text_sha256": "4152ec0c589ad345e9e324ada1dbb6f87eda60ddf512ac49ae5ba5f14b698ae3",
       "sections": [
         {
           "anchor": "slide-chapter",
@@ -2232,8 +2337,8 @@
       "title": "Delivering a talk and answering questions",
       "path": "reader/06-communicating-research/03-delivering-a-talk-and-answering-questions.md",
       "html_path": "06-communicating-research/03-delivering-a-talk-and-answering-questions.html",
-      "source_html_sha256": "a50a51e876b8345ebe2eb6cdb190123e414c059bc032aa47f9735f19a5d2c7ac",
-      "text_sha256": "3fc5e788c56863ca3c466c114ac0c271514c7a263cfb4129e1cf9f999f717950",
+      "source_html_sha256": "cc18a58de39e89b971f44f4312fe48dc5d847292b8332a2414d1d6de6781f8ba",
+      "text_sha256": "7bd678e6d3645b626ad8ded5ee0e6a098e9f7b0a01a009ee87de16e85d5988aa",
       "sections": [
         {
           "anchor": "delivery-chapter",
@@ -2291,8 +2396,8 @@
       "title": "Posters",
       "path": "reader/06-communicating-research/04-posters.md",
       "html_path": "06-communicating-research/04-posters.html",
-      "source_html_sha256": "dc4b1ebcf2ad918c0e5811845adfbb6ae83b0e19e1aac07c3fb1a92370f58311",
-      "text_sha256": "0d5aafc85bf3921e6093f8da24af2db8e8204a5eee320bb8c5b20995d96d9ecb",
+      "source_html_sha256": "62de39baa2cc3005fd824efcd211b05aa6b3007cd22788f989309df2167d7977",
+      "text_sha256": "a790eec67cdd9687e9fcb7fa6e302cd8c5b15d7070869620b53f94565827a0de",
       "sections": [
         {
           "anchor": "poster-chapter",
@@ -2351,8 +2456,8 @@
       "title": "Elevator pitches and chalk talks",
       "path": "reader/06-communicating-research/05-elevator-pitches-and-chalk-talks.md",
       "html_path": "06-communicating-research/05-elevator-pitches-and-chalk-talks.html",
-      "source_html_sha256": "a3a496fb64dc199d3395e2c0c8d80573814d1378e94c6ff09bd60b58a1e5dcf1",
-      "text_sha256": "a2e5ff9355a37b8c8c5cf09c95c8232aec6e55ec1eb9e273b60f7d1f1e7fd671",
+      "source_html_sha256": "18aa2c03a0d8c67b86b999018df8ff593467c89fcd283b0e27a7d7321f0dab9b",
+      "text_sha256": "5abd3ea26bea8ea78fd603efa30f3799c6f2d7dd7361c6cb7fe25b7a19aafef7",
       "sections": [
         {
           "anchor": "pitch-chapter",
@@ -2381,6 +2486,8 @@
         }
       ],
       "anchors": [
+        "fig-chalk-talk-board",
+        "fig-chalk-talk-board-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "pitch-board-map",
         "pitch-brake-example",
         "pitch-chalk-rehearse",
@@ -2406,12 +2513,69 @@
         ]
       }
     },
+    "C48": {
+      "title": "Scientific meetings, networking, and building collaborations",
+      "path": "reader/06-communicating-research/06-meetings-networking-and-collaborations.md",
+      "html_path": "06-communicating-research/06-meetings-networking-and-collaborations.html",
+      "source_html_sha256": "c2d0bd913a3c093aa5a5cffde7ac9d94a2e37ff5773f6fcc71f316887c0c432e",
+      "text_sha256": "f328353aca83e51fae0eede74749d8e05b9e745b34559a82f2c78c1a77efe91a",
+      "sections": [
+        {
+          "anchor": "meetings-chapter",
+          "title": "Scientific meetings, networking, and building collaborations",
+          "level": 1
+        },
+        {
+          "anchor": "meetings-planning",
+          "title": "Getting value from scientific meetings",
+          "level": 2
+        },
+        {
+          "anchor": "meetings-networking",
+          "title": "Low-stress scientific networking",
+          "level": 2
+        },
+        {
+          "anchor": "meetings-collaborations",
+          "title": "Turning shared questions into working collaborations",
+          "level": 2
+        },
+        {
+          "anchor": "meetings-manuscripts",
+          "title": "Coordinating multi-authored manuscripts",
+          "level": 2
+        },
+        {
+          "anchor": "meetings-references",
+          "title": "References",
+          "level": 2
+        }
+      ],
+      "anchors": [
+        "meetings-chapter",
+        "meetings-collaborations",
+        "meetings-manuscripts",
+        "meetings-networking",
+        "meetings-planning",
+        "meetings-references",
+        "quarto-document-content",
+        "ref-meetings-dunne2026",
+        "ref-meetings-frassl2018",
+        "ref-meetings-leininger2021",
+        "ref-meetings-robinson2024",
+        "ref-meetings-vicensbourne2007",
+        "title-block-header"
+      ],
+      "reader_questions": [
+        "How can I get value from scientific conferences, network without burnout, and build productive collaborations?"
+      ]
+    },
     "C29": {
       "title": "Choosing an opportunity and planning the application",
       "path": "reader/07-grants-and-fellowships/01-choosing-an-opportunity-and-planning-the-application.md",
       "html_path": "07-grants-and-fellowships/01-choosing-an-opportunity-and-planning-the-application.html",
-      "source_html_sha256": "644a22d5a648f7f415dea1bde56a99c7ae89dc9bdf7cdec4d748ae659534f8db",
-      "text_sha256": "e30531d363fb57023c4e968cd4ad2f0d0234b1c88616dda9035721d7417caff6",
+      "source_html_sha256": "6a6653eaf8a25585f5028c0b32fcc06ff16b6b798f98e4466ecf944ac2a70fe7",
+      "text_sha256": "ef9c612b6df721b64b3e3311b96a55064f5ef886d3f71a51c688c0f6beb0ce3e",
       "sections": [
         {
           "anchor": "grant-plan-chapter",
@@ -2450,6 +2614,8 @@
         }
       ],
       "anchors": [
+        "fig-grant-timeline",
+        "fig-grant-timeline-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "grant-plan-chapter",
         "grant-plan-contributors",
         "grant-plan-costs",
@@ -2473,8 +2639,8 @@
       "title": "Writing the proposal",
       "path": "reader/07-grants-and-fellowships/02-writing-the-proposal.md",
       "html_path": "07-grants-and-fellowships/02-writing-the-proposal.html",
-      "source_html_sha256": "9e846bdcd5049851e19c84d0e5398a504610aa0d06d37978c78033e30900634a",
-      "text_sha256": "e1c18c3cbd3b7f7bd72b49d5c3c8ff1247c1fe2cc743c866e9754cb275db8401",
+      "source_html_sha256": "641d00f064b3cb7f00094a4a266269913feed55bd91f023eb46b312c9c07881d",
+      "text_sha256": "8c0256b7a8c08030f05720fe14f3b81e25a7d71680bbe3368376b700eebd3e6d",
       "sections": [
         {
           "anchor": "proposal-chapter",
@@ -2508,6 +2674,8 @@
         }
       ],
       "anchors": [
+        "fig-specific-aims",
+        "fig-specific-aims-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "proposal-aims",
         "proposal-chapter",
         "proposal-excerpt",
@@ -2532,8 +2700,8 @@
       "title": "Funding interviews and preparing for an award",
       "path": "reader/07-grants-and-fellowships/03-funding-interviews-and-preparing-for-an-award.md",
       "html_path": "07-grants-and-fellowships/03-funding-interviews-and-preparing-for-an-award.html",
-      "source_html_sha256": "655569f5cf1b3b4c09bdabf6c32e7fa66896b23185a6acc81444c1b8752f174e",
-      "text_sha256": "e51e8640407aa845fa4c43ae7cc1e6c507bbd79022364ef162fe129eba8d8067",
+      "source_html_sha256": "45ff2ae9d5f41c333d65abb2211066e9115b5d7fbb617bd5bfba1a28fc35bd77",
+      "text_sha256": "518efca576cb9022edd174f672bdf19878979cec87afcc3b6e6dc9d8e798b135",
       "sections": [
         {
           "anchor": "grant-start-chapter",
@@ -2591,8 +2759,8 @@
       "title": "Choosing a journal and submitting a paper",
       "path": "reader/08-publishing/01-choosing-a-journal-and-submitting-a-paper.md",
       "html_path": "08-publishing/01-choosing-a-journal-and-submitting-a-paper.html",
-      "source_html_sha256": "a82680db112b52ac21b8b01db9a5a696cc9f9a679d39caa72ff3cb2696644c34",
-      "text_sha256": "9c3a7b78924f65e83fdced0e8c59b7b43a74c776f3e7849109e98c07e9ef1b14",
+      "source_html_sha256": "a83bb5de6fd99d8add010ba7732ab4d7c927563c93addc15b637edc94ff42932",
+      "text_sha256": "12f7432cdd616b01e291c5e265be283c2a1f2d26c3bd169320beb4e7932d0c98",
       "sections": [
         {
           "anchor": "submission-chapter",
@@ -2676,6 +2844,8 @@
         }
       ],
       "anchors": [
+        "fig-editorial-lifecycle",
+        "fig-editorial-lifecycle-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "quarto-document-content",
         "ref-submission-cellsubmission",
         "ref-submission-chat2021",
@@ -2723,8 +2893,8 @@
       "title": "Reviewing a manuscript",
       "path": "reader/08-publishing/02-reviewing-a-manuscript.md",
       "html_path": "08-publishing/02-reviewing-a-manuscript.html",
-      "source_html_sha256": "2ee6b5e4e863dd16172b97fb951581f82c13c1f14f8ead571009ea964c6ef7ad",
-      "text_sha256": "ed1b9a368d016abe79f5b25f2baa22081be74427f56a9807d3f12e039d4d7b05",
+      "source_html_sha256": "43970cb49daa7dfd5947a001b302edb5710d6a7f08efea4ac6b96e042cb23072",
+      "text_sha256": "4ab9b4a4c83b4df0082280c27f3ef69aae44859c533492fc5e21cd511052f88a",
       "sections": [
         {
           "anchor": "review-chapter",
@@ -2826,8 +2996,8 @@
       "title": "Responding to peer review",
       "path": "reader/08-publishing/03-responding-to-peer-review.md",
       "html_path": "08-publishing/03-responding-to-peer-review.html",
-      "source_html_sha256": "b170df40469360493000255b1066c652b55bea2ec68aef301519d1fa1a758793",
-      "text_sha256": "aab8ce03c95de74267ee9c825a22eea5e0e7eef93e917b1d2f225b6f434275f0",
+      "source_html_sha256": "49998450e44702b7f27c1b28023baa3e0dbcf7862b0f26659bb27b94fa8c57a2",
+      "text_sha256": "7de4129be7bef0c5a5f2019849bbc4b56bdf7d3b2aadb1cf96f2d2cf9439690d",
       "sections": [
         {
           "anchor": "pilot",
@@ -2936,6 +3106,8 @@
         "disagreement",
         "editor-questions",
         "evidence-location",
+        "fig-peer-review-triage",
+        "fig-peer-review-triage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "letter",
         "letter-structure",
         "new-work",
@@ -2969,8 +3141,8 @@
       "title": "Rejection, transfer and published reviews",
       "path": "reader/08-publishing/04-rejection-transfer-and-published-reviews.md",
       "html_path": "08-publishing/04-rejection-transfer-and-published-reviews.html",
-      "source_html_sha256": "8bfeea148bf9c5863345e53d173821d45702ce29250283397b0a0213ab2364db",
-      "text_sha256": "b6ae1fa077d731de4277733d7d0ecbbd9dafeb06a8e2ace59f21ce20ba098a7d",
+      "source_html_sha256": "35c16d2672b5943f6b61f7016b5b84ea29f8f6cca2a4bfce426b351449a7adda",
+      "text_sha256": "877078df7a658dddf087d96c5b60ae292001741d8844a51a69e33d06f8b200ee",
       "sections": [
         {
           "anchor": "resubmission-chapter",
@@ -3062,12 +3234,111 @@
       ],
       "applicability": "Editorial procedures vary by journal and policy version."
     },
+    "C45": {
+      "title": "Preprints, open peer review, and post-publication discourse",
+      "path": "reader/08-publishing/05-preprints-and-open-peer-review.md",
+      "html_path": "08-publishing/05-preprints-and-open-peer-review.html",
+      "source_html_sha256": "0238bb99153967ced0844b642f6835b4517711956a6e335871a93d43bbba906f",
+      "text_sha256": "71b4c15dbc3f4c56484b8b99be8a1684df8bcd6d4e4e90629ff2929a339401a2",
+      "sections": [
+        {
+          "anchor": "preprint-chapter",
+          "title": "Preprints, open peer review, and post-publication discourse",
+          "level": 1
+        },
+        {
+          "anchor": "preprint-decision",
+          "title": "Deciding when and whether to post a preprint",
+          "level": 2
+        },
+        {
+          "anchor": "why-researchers-post-preprints",
+          "title": "Why researchers post preprints",
+          "level": 3
+        },
+        {
+          "anchor": "priority-and-scooping-concerns",
+          "title": "Priority and scooping concerns",
+          "level": 3
+        },
+        {
+          "anchor": "check-four-policies-before-uploading",
+          "title": "Check four policies before uploading",
+          "level": 3
+        },
+        {
+          "anchor": "when-not-to-preprint",
+          "title": "When not to preprint",
+          "level": 3
+        },
+        {
+          "anchor": "preprint-licensing",
+          "title": "Choosing a preprint license",
+          "level": 2
+        },
+        {
+          "anchor": "preprint-open-review",
+          "title": "Journal-independent and open peer review",
+          "level": 2
+        },
+        {
+          "anchor": "portable-peer-review-and-refereed-preprints",
+          "title": "Portable peer review and Refereed Preprints",
+          "level": 3
+        },
+        {
+          "anchor": "community-review-and-training-early-career-reviewers",
+          "title": "Community review and training early-career reviewers",
+          "level": 3
+        },
+        {
+          "anchor": "preprint-feedback",
+          "title": "Giving and receiving public preprint feedback",
+          "level": 2
+        },
+        {
+          "anchor": "preprint-references",
+          "title": "References",
+          "level": 2
+        }
+      ],
+      "anchors": [
+        "check-four-policies-before-uploading",
+        "community-review-and-training-early-career-reviewers",
+        "fig-preprint-pathways",
+        "fig-preprint-pathways-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
+        "portable-peer-review-and-refereed-preprints",
+        "preprint-chapter",
+        "preprint-checklist",
+        "preprint-decision",
+        "preprint-feedback",
+        "preprint-licensing",
+        "preprint-open-review",
+        "preprint-references",
+        "priority-and-scooping-concerns",
+        "quarto-document-content",
+        "ref-preprint-asapbiofast",
+        "ref-preprint-asapbiolicensing",
+        "ref-preprint-asapbioresource",
+        "ref-preprint-bourne2017",
+        "ref-preprint-prereview",
+        "ref-preprint-reviewcommons",
+        "ref-preprint-sarabipour2019",
+        "title-block-header",
+        "when-not-to-preprint",
+        "why-researchers-post-preprints"
+      ],
+      "reader_questions": [
+        "When should I post a preprint, which license should I choose, and how do open or portable reviews work?"
+      ],
+      "applicability": "Check current journal preprint policies and clinical, privacy or intellectual-property constraints before posting."
+    },
     "C32": {
       "title": "Exploring career options",
       "path": "reader/09-career-development/01-exploring-career-options.md",
       "html_path": "09-career-development/01-exploring-career-options.html",
-      "source_html_sha256": "337adbfdbd3b4d0237cbcefd9645c853a05f2cefe446dee6f69041a0fa3d8d2f",
-      "text_sha256": "0d78a9f771cef6e471ba0c2fe24c9e64736510014bf858926c0a6f41a7cebabe",
+      "source_html_sha256": "32a91286df12b78c223bb94dc08317283c9223cfe328394ed48f468874d88131",
+      "text_sha256": "da3cccfc6f9a79afa772923a1eb1eaf9120f18f08c28e55f84d051c5ffebbd80",
       "sections": [
         {
           "anchor": "career-options-chapter",
@@ -3121,8 +3392,8 @@
       "title": "Choosing an advisor and research environment",
       "path": "reader/09-career-development/02-choosing-an-advisor-and-research-environment.md",
       "html_path": "09-career-development/02-choosing-an-advisor-and-research-environment.html",
-      "source_html_sha256": "5ba0acda3fd63f9b4324fa651f0887719f668a71546714016a4c88f19d119767",
-      "text_sha256": "98aa3aacf401fdda443eb09ce8de676558ad9390a1b8316e4fff2314c416982a",
+      "source_html_sha256": "b7e759a1624a3580cf4db4da8aa265ff24066e695e1fd09f0d182a0a42be4c96",
+      "text_sha256": "d68c3db42622e43b6e0ca810a932265675ca9ec45c6f6847526a382933fd87c5",
       "sections": [
         {
           "anchor": "advisor-chapter",
@@ -3164,6 +3435,8 @@
         "advisor-evidence-example",
         "advisor-references",
         "advisor-stage",
+        "fig-advisor-comparison",
+        "fig-advisor-comparison-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "quarto-document-content",
         "ref-advisor-ayres2022",
         "ref-advisor-barres2013advisor",
@@ -3182,8 +3455,8 @@
       "title": "CVs, resumes, letters and references",
       "path": "reader/09-career-development/03-cvs-resumes-letters-and-references.md",
       "html_path": "09-career-development/03-cvs-resumes-letters-and-references.html",
-      "source_html_sha256": "aad55f95479ac6cc37db83a7bb40da839e13f1c0b51a6c49b8765f9a20e53095",
-      "text_sha256": "cff14576fefa295fecdde37d02334b5d92fae08d3a0d92c72b5d2fecf807b1ba",
+      "source_html_sha256": "c6bab124e8dec133d48ee12bfb53f7cc009a768ef3f4a871b9d9baf3e2038a78",
+      "text_sha256": "aeb3bda6e73025278036acfb3ef47e26678400f7072cdb347b2b53e03bf9f25b",
       "sections": [
         {
           "anchor": "applications-chapter",
@@ -3225,6 +3498,8 @@
         "applications-letter-example",
         "applications-references",
         "applications-references-list",
+        "fig-cv-vs-resume",
+        "fig-cv-vs-resume-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "quarto-document-content",
         "ref-applications-ackerman2018cv",
         "ref-applications-gsocv",
@@ -3244,8 +3519,8 @@
       "title": "Finding and applying for positions",
       "path": "reader/09-career-development/04-finding-and-applying-for-positions.md",
       "html_path": "09-career-development/04-finding-and-applying-for-positions.html",
-      "source_html_sha256": "37b91f8736b2b0aad3fb88f2782745dde1d53717a5849a0027c51a1a12108cb5",
-      "text_sha256": "3ea8cd57309f5182b05566e5f11467667a88eafd7d4a7240508f2d31781202b5",
+      "source_html_sha256": "727f67fadacd5a59c81028443f68ee7cde70c01ccf5b4125a5d90bd4b229d980",
+      "text_sha256": "a2fba341e9e5122090dbdf1998532a2a9767db6734eca1cc9cfdd4a247b7c032",
       "sections": [
         {
           "anchor": "positions-chapter",
@@ -3312,8 +3587,8 @@
       "title": "Finding a group leader position",
       "path": "reader/09-career-development/05-finding-a-group-leader-position.md",
       "html_path": "09-career-development/05-finding-a-group-leader-position.html",
-      "source_html_sha256": "a4e4b759de26b447f99e97dbf6980a3845796437ca4ff8b497ca9f1c7ec6dbc8",
-      "text_sha256": "feb30803bb5b4bf097d5bdcbfc347d001a9aaeb7ed1d54d87968c00996e58dea",
+      "source_html_sha256": "3b16d148bc471975e760f72f5e167939dfba68a574b9badd9aa211a2c29ddacf",
+      "text_sha256": "4723c202ff782c724765f29da3e0b75f99e3f80bb667e1c602b7589daa4b208f",
       "sections": [
         {
           "anchor": "faculty-chapter",
@@ -3381,8 +3656,8 @@
       "title": "Career transitions",
       "path": "reader/09-career-development/06-career-transitions.md",
       "html_path": "09-career-development/06-career-transitions.html",
-      "source_html_sha256": "d1cd952127e8bbb330917ece6b7011990ae26534d53d6343176c16b3db1e4d94",
-      "text_sha256": "1d32deece11771c86116ee3887d36dc3218a726ff33fe92d096e944926834731",
+      "source_html_sha256": "265fdf7c3e0e411ecaf17607ab6fcb8f3d977bebe2069862814569d03c6b24c1",
+      "text_sha256": "890997e56b47336ef9a2efeb9fa9d01f8cb3fe87a138a545f0f4a8c90ae6bf67",
       "sections": [
         {
           "anchor": "transitions-chapter",
@@ -3450,8 +3725,8 @@
       "title": "Mentoring",
       "path": "reader/10-mentoring-and-management/01-mentoring.md",
       "html_path": "10-mentoring-and-management/01-mentoring.html",
-      "source_html_sha256": "4740588033f02738746f2817ae462876318550ec2466173a1362e41b85d9b06d",
-      "text_sha256": "10b27d00fc136b264e961dc31e20a04c5b10afb3a2676c48f96cbba12d1503e1",
+      "source_html_sha256": "f45cca1278607ae1ff553ca59d35387b8ba30313dbd4da163bfe02050cfdb32d",
+      "text_sha256": "439725b8fc0bebf857d73a36b41dba05dc063f8629e25e1eff90b9a5ba44a3bc",
       "sections": [
         {
           "anchor": "mentoring-chapter",
@@ -3518,8 +3793,8 @@
       "title": "Lab manuals and shared expectations",
       "path": "reader/10-mentoring-and-management/02-lab-manuals-and-shared-expectations.md",
       "html_path": "10-mentoring-and-management/02-lab-manuals-and-shared-expectations.html",
-      "source_html_sha256": "5eb500f5877a5cf65339af7c5c0445ea125bf8eeeee552a98e2bb1221086a64e",
-      "text_sha256": "876c2d02354a7c4d4c774b8f8884fa19921ece13e0ad37e646847d640113dba9",
+      "source_html_sha256": "9882d9a2f338b4eb577b903fdf6eb22cfc0a5bea458112ef415b852fbcddda92",
+      "text_sha256": "0b162be7dc06499d77c3e67d4acec24b411792c8463b3aef94514ae210d5840b",
       "sections": [
         {
           "anchor": "manuals-chapter",
@@ -3590,8 +3865,8 @@
       "title": "Leading and reviewing a research group",
       "path": "reader/10-mentoring-and-management/03-leading-and-reviewing-a-research-group.md",
       "html_path": "10-mentoring-and-management/03-leading-and-reviewing-a-research-group.html",
-      "source_html_sha256": "548c8971066aafacdaed00ea0711b9541202900ee22d4e3eadc731819ba27d8b",
-      "text_sha256": "ece2f26a601e8e9fe68098aaba99c21868ad02299de274fd86c49be6293d550c",
+      "source_html_sha256": "590698dea7dc4a92acf6e9a2004485a0f609b7231f947a66a45c25ed69b87526",
+      "text_sha256": "28540bdb39b4f5a97891a2ea974d6d52ec865d22576f2e06cb69864a58d96e41",
       "sections": [
         {
           "anchor": "leadership-chapter",
@@ -3660,6 +3935,8 @@
         }
       ],
       "anchors": [
+        "fig-delegation-loop",
+        "fig-delegation-loop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
         "group-review-decide",
         "group-review-discuss",
         "group-review-example",
@@ -3706,8 +3983,8 @@
       "title": "Collaboration, authorship and credit",
       "path": "reader/10-mentoring-and-management/04-collaboration-authorship-and-credit.md",
       "html_path": "10-mentoring-and-management/04-collaboration-authorship-and-credit.html",
-      "source_html_sha256": "f88ee3b8c813646acad3689f97a5868a88e56fbcb2fba2a3c2581dee5842e6f8",
-      "text_sha256": "70f8830689608bb89f5c00be3c530ad9b7d26e4091083e0992ea86e6cf78c14b",
+      "source_html_sha256": "2640632761405dc545e7d1f500bb4365f1af48d5677165a8d3877ca56b74327c",
+      "text_sha256": "11130817b670ef33ba313b0cf86f0b8640683be8a80417867ebf0fb029fd731b",
       "sections": [
         {
           "anchor": "collaboration-chapter",
@@ -3779,8 +4056,8 @@
       "title": "Sustainable and inclusive research workplaces",
       "path": "reader/10-mentoring-and-management/05-sustainable-and-inclusive-research-workplaces.md",
       "html_path": "10-mentoring-and-management/05-sustainable-and-inclusive-research-workplaces.html",
-      "source_html_sha256": "2cf7601abb9232320f720e12f50390ffdcbd75815d9ec1b39a0fb4e20ac23f94",
-      "text_sha256": "fad2cf7b1ace01c7219afd8a3f44edc8e10d02846b93321a04f1dec5342bf84f",
+      "source_html_sha256": "eb0e867231ad0b29f38f43a4002a57df5c5ed9c43706e2d8ee0cd8a4d44c3a42",
+      "text_sha256": "0a57b1bdf2ddbf53e7282adbddb5d1e33d0cae7f77a64d2f4217d8f34a13b8a4",
       "sections": [
         {
           "anchor": "workplace-chapter",
@@ -3844,8 +4121,8 @@
       "title": "Feedback and conflict",
       "path": "reader/10-mentoring-and-management/06-feedback-and-conflict.md",
       "html_path": "10-mentoring-and-management/06-feedback-and-conflict.html",
-      "source_html_sha256": "1f0c9b5e65b7a09e09c9edfe1d4d9b6462eeb0ca55f25e420fc97438bbb08091",
-      "text_sha256": "574811c71076eba501cce235f6bb6f173c7c6cd2fb418fafb322811d10559202",
+      "source_html_sha256": "05bcff5aad24ec70a910aae4c496bdc294071e0d91cca573af24caabe86e3b41",
+      "text_sha256": "4eacb3ceff658735cbb7a2466630c86c3cb17e1c4be61348b248af64b010f178",
       "sections": [
         {
           "anchor": "conflict-chapter",
@@ -3906,6 +4183,155 @@
         "How should I give feedback or respond to conflict?"
       ],
       "applicability": "Power, confidentiality and retaliation risk may require an independent support route instead of a direct conversation."
+    },
+    "C44": {
+      "title": "Responsible use of AI in life-science research",
+      "path": "reader/10-mentoring-and-management/07-responsible-use-of-ai.md",
+      "html_path": "10-mentoring-and-management/07-responsible-use-of-ai.html",
+      "source_html_sha256": "64ee7a943647863279e9ac87807d8a0bb9cbfe17542aaceecc1cf9f54ae0fc31",
+      "text_sha256": "bca7ff35a1557f5ee0cce0934f1f7646a5f7751f92c66970163e56f68277382b",
+      "sections": [
+        {
+          "anchor": "ai-chapter",
+          "title": "Responsible use of AI in life-science research",
+          "level": 1
+        },
+        {
+          "anchor": "ai-help-vs-mislead",
+          "title": "Where AI helps and where it misleads",
+          "level": 2
+        },
+        {
+          "anchor": "ai-hard-boundaries",
+          "title": "Hard boundaries",
+          "level": 2
+        },
+        {
+          "anchor": "no-ai-authorshipand-no-citing-ai-as-an-author",
+          "title": "No AI authorship—and no citing AI as an author",
+          "level": 3
+        },
+        {
+          "anchor": "primary-data-statistics-and-biological-image-integrity",
+          "title": "Primary data, statistics, and biological image integrity",
+          "level": 3
+        },
+        {
+          "anchor": "confidentiality-of-sensitive-and-unpublished-data",
+          "title": "Confidentiality of sensitive and unpublished data",
+          "level": 3
+        },
+        {
+          "anchor": "strict-confidentiality-and-human-judgment-in-peer-and-grant-review",
+          "title": "Strict confidentiality and human judgment in peer and grant review",
+          "level": 3
+        },
+        {
+          "anchor": "ai-disclosure",
+          "title": "Disclosing AI use in published work",
+          "level": 2
+        },
+        {
+          "anchor": "ai-lab-norms",
+          "title": "Setting shared norms in your lab",
+          "level": 2
+        },
+        {
+          "anchor": "ai-references",
+          "title": "References",
+          "level": 2
+        }
+      ],
+      "anchors": [
+        "ai-chapter",
+        "ai-checklist",
+        "ai-disclosure",
+        "ai-hard-boundaries",
+        "ai-help-vs-mislead",
+        "ai-lab-norms",
+        "ai-references",
+        "confidentiality-of-sensitive-and-unpublished-data",
+        "fig-ai-risk-tiers",
+        "fig-ai-risk-tiers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca",
+        "no-ai-authorshipand-no-citing-ai-as-an-author",
+        "primary-data-statistics-and-biological-image-integrity",
+        "quarto-document-content",
+        "ref-ai-auslander2026",
+        "ref-ai-crilly2025",
+        "ref-ai-dfg2026ai",
+        "ref-ai-ec2026genai",
+        "ref-ai-helmy2025",
+        "ref-ai-icmjeai",
+        "ref-ai-natureportfolioai",
+        "ref-ai-plosai",
+        "ref-ai-smith2024llm",
+        "strict-confidentiality-and-human-judgment-in-peer-and-grant-review",
+        "title-block-header"
+      ],
+      "reader_questions": [
+        "How can I use LLMs and agentic AI responsibly without breaching confidentiality or integrity?",
+        "How should I disclose AI use in a manuscript or set lab AI norms?"
+      ],
+      "applicability": "AI capabilities and organizational policies evolve rapidly; verify current funder, journal and institutional rules."
+    },
+    "C47": {
+      "title": "Research integrity, ethics, and handling errors",
+      "path": "reader/10-mentoring-and-management/08-research-integrity-and-handling-errors.md",
+      "html_path": "10-mentoring-and-management/08-research-integrity-and-handling-errors.html",
+      "source_html_sha256": "6079a4b5fdf15434068c5f51630b20fa2fe2e4c7e2370c3aad4d4360beeb8d32",
+      "text_sha256": "6391b04a3fca3c6b6191605c5144ee6fab528e714c13609931d772df51e679af",
+      "sections": [
+        {
+          "anchor": "integrity-chapter",
+          "title": "Research integrity, ethics, and handling errors",
+          "level": 1
+        },
+        {
+          "anchor": "integrity-everyday",
+          "title": "Everyday integrity, detrimental practices, and misconduct",
+          "level": 2
+        },
+        {
+          "anchor": "integrity-images",
+          "title": "Biological image and figure integrity",
+          "level": 2
+        },
+        {
+          "anchor": "integrity-errors",
+          "title": "Handling errors in your own work",
+          "level": 2
+        },
+        {
+          "anchor": "integrity-concerns",
+          "title": "Raising integrity concerns safely",
+          "level": 2
+        },
+        {
+          "anchor": "integrity-references",
+          "title": "References",
+          "level": 2
+        }
+      ],
+      "anchors": [
+        "integrity-chapter",
+        "integrity-checklist",
+        "integrity-concerns",
+        "integrity-errors",
+        "integrity-everyday",
+        "integrity-images",
+        "integrity-references",
+        "quarto-document-content",
+        "ref-integrity-allea2023",
+        "ref-integrity-bik2016",
+        "ref-integrity-cope2025",
+        "ref-integrity-nasem2017",
+        "title-block-header"
+      ],
+      "reader_questions": [
+        "How do I maintain everyday research integrity, check figures for duplication, and handle errors or concerns?"
+      ],
+      "applicability": "Institutional investigation procedures and reporting duties depend on local policy and jurisdiction."
     }
-  }
+  },
+  "subtitle": "Version 0.1.3 · November 2026"
 }

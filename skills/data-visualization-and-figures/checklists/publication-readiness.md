@@ -8,6 +8,8 @@ Use this before submission, preprint posting, presentation, or export-oriented a
 - The visual form matches the data type and preserves observations, uncertainty, outliers and sample structure when they change interpretation; disclosed summaries or sampling can be appropriate.
 - Statistical annotations are explained and do not replace effect size, interval, or replicate information.
 - Representative images are backed by sample, replicate, or analysis-workflow context when the claim depends on generality.
+- All photographic, microscopy, gel, blot, and flow-cytometry panels (including supplementary figures) have passed an independent two-person visual check for panel duplication, shifted/rotated overlaps, cloning, background patching, or undisclosed lane splicing.
+- Any reused loading control derives strictly from the exact same experiment and is explicitly documented in the legend or methods.
 - Specialized displays disclose ordering, clustering, transformations, thresholds, or scaling when those choices affect interpretation.
 
 ## Accessibility and interpretation

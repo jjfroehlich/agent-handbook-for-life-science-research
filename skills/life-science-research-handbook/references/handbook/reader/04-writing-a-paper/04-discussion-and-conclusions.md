@@ -6,9 +6,9 @@
 
 # Discussion and conclusions
 
-The Results tell readers what happened; the Discussion asks what those findings establish. Begin with the study’s answer, then explain how it relates to previous work, where it remains uncertain and what follows from it.
+If Results tell readers what happened in your experiments, the Discussion is where you step back and tell them what it actually means. You’ll want to open with the paper’s answer, show how it fits against earlier work, be upfront about where uncertainty remains, and close on what changes because of it.
 
-The examples continue the fictional [Brake study](01-planning-the-paper.md#brake-case): an RNA-derived gene produces a protein that arrests bacterial growth and restricts phage propagation.
+The examples below continue the [Brake study](01-planning-the-paper.md#brake-case), where an RNA-derived gene encodes a protein that arrests bacterial growth and restricts phage propagation.
 
 <a id="discussion-answer"></a>
 
@@ -18,15 +18,15 @@ The examples continue the fictional [Brake study](01-planning-the-paper.md#brake
 
 ### Start with an answer the evidence supports
 
-Answer the Introduction’s question in the opening paragraph, using the few findings needed to support that answer. State the conditions in which it holds. Save detailed comparisons and controls for the passages that discuss them. [[1]](#ref-discussion-mensh2017); [[2]](#ref-discussion-wilke2013); [[3]](#ref-discussion-carandini2022).
+Don’t make readers wade through a second summary of your background before getting to the point. Answer the Introduction’s question right in the opening paragraph, bringing in only the few key findings needed to back it up and naming the conditions where it holds. Detailed control-by-control breakdowns can wait for the paragraphs that unpack them [[1]](#ref-discussion-mensh2017); [[2]](#ref-discussion-wilke2013).
 
-If the study answers only part of the question, say what was resolved and what evidence is missing for the rest. A study may show that a protein mediates an effect without identifying its molecular target; the unknown target limits the mechanistic explanation, while the functional conclusion can stand. [[5]](#ref-discussion-gewin2018); [[4]](#ref-discussion-huber2025).
+When your data only solve part of the puzzle, just say clearly what’s settled and what’s still missing. Showing that a protein mediates phage defence without pinning down its molecular target is a completely solid functional finding—the unknown target simply marks where the mechanistic story stops for now [[5]](#ref-discussion-gewin2018); [[4]](#ref-discussion-huber2025).
 
 <a id="discussion-order"></a>
 
 ### Give the argument a clear order
 
-The following sequence is a starting point; limitations may belong within an interpretation or comparison rather than in a separate block. [[1]](#ref-discussion-mensh2017); [[6]](#ref-discussion-capra2022).
+The five-step flow below is a dependable starting point, though you don’t have to quarantine every caveat in a single “Limitations” block—often a limitation lands much better right beside the interpretation or comparison it qualifies [[1]](#ref-discussion-mensh2017); [[6]](#ref-discussion-capra2022).
 
 <a id="discussion-structure"></a>**A working structure for the Discussion**
 
@@ -40,9 +40,9 @@ The following sequence is a starting point; limitations may belong within an int
 
 5. **Closing contribution:** Leave the reader with a concise statement of what the study adds.
 
-Follow the Results order when it supports the same argument. Group experiments that jointly answer one question, and give an unexpected finding early attention when it changes the interpretation. Use subheadings for a long Discussion; a short one may read better without them. [[9]](#ref-discussion-mccombes2022); [[10]](#ref-discussion-labareediscussion).
+Mirroring the order of your Results works well when it tracks the same logic. Group experiments that jointly answer one question, and bring an unexpected finding near the front if it reshapes how the rest of the paper should be read. Subheadings help readers navigate a long Discussion, whereas a tight three- or four-paragraph Discussion usually flows better without them [[9]](#ref-discussion-mccombes2022); [[10]](#ref-discussion-labareediscussion).
 
-A combined Results and Discussion can interpret each finding as it appears, then draw the findings together at the end. With separate sections, report new measurements in Results and their procedures in Methods; the Discussion can then concentrate on what they mean. [[7]](#ref-discussion-scitable). Some formats permit a preliminary observation within Discussion, but it still needs enough methodological and reporting detail to be evaluated. Place any result essential to the central conclusion in Results. [[6]](#ref-discussion-capra2022); [[10]](#ref-discussion-labareediscussion).
+When a journal uses a combined Results and Discussion format, you can interpret each finding as it arrives and pull the whole picture together at the end. When they’re separate, keep new measurements in Results and their protocols in Methods so the Discussion stays focused on meaning [[7]](#ref-discussion-scitable). A few journals allow a brief preliminary observation inside the Discussion, but it still needs enough methodological detail for readers to judge it—and anything your main conclusion depends on belongs in Results [[6]](#ref-discussion-capra2022).
 
 <a id="discussion-literature"></a>
 
@@ -52,21 +52,21 @@ A combined Results and Discussion can interpret each finding as it appears, then
 
 ### Comparing findings
 
-Start with the studies that motivated the question, adding work needed to interpret the findings and relevant papers published during the project. The Introduction may only have needed their central conclusions; here, a particular comparison may require closer attention to the evidence. [[10]](#ref-discussion-labareediscussion); [[5]](#ref-discussion-gewin2018). Read the relevant Results and Methods, noting the system, intervention, measured outcome and conditions before deciding whether the findings agree or conflict. [[4]](#ref-discussion-huber2025).
+Begin with the papers that motivated your question, then fold in studies needed to interpret your results plus any relevant work that came out while you were at the bench. While the Introduction only needed their headline conclusions, here a close comparison often requires going back to their actual Results and Methods—checking their organism, intervention, readout, and conditions before declaring agreement or conflict [[10]](#ref-discussion-labareediscussion); [[4]](#ref-discussion-huber2025).
 
-Explain how your finding confirms, extends or conflicts with earlier work. Distinguish confirmation under similar conditions from extension to a new setting. [[5]](#ref-discussion-gewin2018); [[3]](#ref-discussion-carandini2022).
+Be specific about how your work relates to what came before: confirming a result under similar conditions is one thing, while extending it to a new biological setting is another [[5]](#ref-discussion-gewin2018); [[3]](#ref-discussion-carandini2022).
 
-Compare studies through their effect estimates and uncertainty, alongside experimental context and analysis choices. Different significance labels do not establish different effects; see [comparing effects](03-methods-results-and-figure-legends.md#reporting-results-quantification). Likewise, similar directions do not establish close agreement when estimates are too imprecise to distinguish substantially different effects. [[8]](#ref-discussion-makin2019).
+Compare studies through their effect sizes, uncertainty, experimental context, and analysis choices rather than counting asterisks. One study finding *p* < 0.05 and another finding *p* = 0.12 doesn’t mean the two effects disagree (see [comparing effects](03-methods-results-and-figure-legends.md#reporting-results-quantification)). By the same token, two studies pointing in the same direction don’t prove close agreement if their confidence intervals are wide enough to span very different effect sizes [[8]](#ref-discussion-makin2019).
 
-Differences in conditions may suggest why studies disagree, but they do not by themselves establish the explanation. Identify the evidence that would distinguish it from alternatives, and leave the conflict unresolved if that evidence is unavailable. Apply the same care to contrary and supportive findings: cite the specific result, and discuss methodological limitations where they affect the comparison. [[5]](#ref-discussion-gewin2018); [[4]](#ref-discussion-huber2025).
+Differences in assay conditions are a reasonable clue when two labs get different answers, not proof of why they disagreed. Name the experiment that would tell the explanations apart, and leave the tension open if nobody has run it yet. Hold supportive papers to the same standard as contrary ones: cite the exact result you’re leaning on, and note methodological quirks whenever they affect the comparison [[5]](#ref-discussion-gewin2018); [[4]](#ref-discussion-huber2025).
 
 <a id="discussion-paragraphs"></a>
 
 ### Build paragraphs around an interpretation
 
-Build each paragraph around one point. A paragraph explaining a mechanism needs the evidence for it; a paragraph about disagreement needs the findings being compared. Give readers any unfamiliar background before asking them to follow the interpretation. Add a closing consequence or next question when there is something further to explain. [[7]](#ref-discussion-scitable); [[4]](#ref-discussion-huber2025).
+Each Discussion paragraph should carry one clear idea. If you’re arguing for a mechanism, anchor it in the evidence; if you’re unpacking a disagreement with prior work, lay out the two findings side by side. Give readers any unfamiliar context before asking them to follow your reasoning, and only add a closing consequence or next question when it genuinely pushes the argument forward [[7]](#ref-discussion-scitable).
 
-As you move between your results and published work, make clear which experiment established each finding. Name the biological subject and use consistent terminology so that a phrase such as “this finding” does not leave readers choosing between several studies. [[3]](#ref-discussion-carandini2022); [[4]](#ref-discussion-huber2025). The paragraph should explain what the evidence establishes together; a sequence of paper summaries that does not affect the interpretation is usually unnecessary. [[5]](#ref-discussion-gewin2018); [[6]](#ref-discussion-capra2022).
+Whenever you weave back and forth between your own data and published papers, make sure readers never have to guess whose experiment you’re talking about. Naming the biological subject and keeping terms consistent prevents a vague phrase like “this finding” from blurring two different studies together [[3]](#ref-discussion-carandini2022); [[4]](#ref-discussion-huber2025). Readers want to know what the combined evidence shows, not a parade of disconnected paper summaries [[6]](#ref-discussion-capra2022).
 
 <a id="discussion-limits"></a>
 
@@ -76,23 +76,23 @@ As you move between your results and published work, make clear which experiment
 
 ### Explain why one interpretation is better supported
 
-Consider plausible alternatives that would change the conclusion, and compare their predictions with the observations. Explain which control distinguishes the alternatives and where more than one explanation remains possible. An intervention may establish that a protein contributes to a response while leaving open how it acts. [[5]](#ref-discussion-gewin2018); [[4]](#ref-discussion-huber2025); [[8]](#ref-discussion-makin2019).
+Reviewers will immediately test your story against rival explanations, so beat them to it. Walk through plausible alternatives that would actually change your conclusion and compare what each predicts against your data. Point out which control rules out an alternative and be candid where more than one explanation still fits—showing a protein is required for a phenotype, for instance, doesn’t by itself tell you how it acts [[5]](#ref-discussion-gewin2018); [[8]](#ref-discussion-makin2019).
 
-Unexpected findings require the same scrutiny. Examine the conditions and possible measurement problems before developing a biological explanation, and identify explanations developed afterward as hypotheses generated by the result. [[8]](#ref-discussion-makin2019).
+Give unexpected results the same scrutiny: you’ll want to check assay conditions and potential artifacts before building a biological model around a surprise, and clearly label post-hoc explanations as hypotheses generated by the data rather than preplanned tests [[8]](#ref-discussion-makin2019).
 
 <a id="discussion-boundaries"></a>
 
 ### Explaining limitations
 
-Explain what each limitation prevents you from concluding. Testing one cell model leaves generality uncertain; an assay that cannot distinguish two mechanisms leaves the mechanism unresolved. Qualify the affected claim and state what the checks did resolve. [[1]](#ref-discussion-mensh2017); [[9]](#ref-discussion-mccombes2022); [[2]](#ref-discussion-wilke2013); [[5]](#ref-discussion-gewin2018).
+A good limitations paragraph doesn’t just confess flaws—it tells readers exactly what each limit prevents you from concluding. Working in a single cell line leaves generality open; using an assay that can’t separate two pathways leaves the mechanism unresolved. The goal is to qualify the specific claim that’s affected while reminding readers what your controls *did* establish [[1]](#ref-discussion-mensh2017); [[9]](#ref-discussion-mccombes2022); [[2]](#ref-discussion-wilke2013).
 
-Instead of simply noting a small sample, explain whether the estimate is too imprecise to distinguish effects that matter. For a method tested under limited conditions, state which uses remain untested. [[6]](#ref-discussion-capra2022); [[4]](#ref-discussion-huber2025).
+Skip generic boilerplate like “our sample size was small.” Instead, explain whether the resulting uncertainty is wide enough to obscure biologically important effects. For a new method tested under a narrow set of conditions, spell out which real-world use cases haven’t been benchmarked yet [[6]](#ref-discussion-capra2022); [[4]](#ref-discussion-huber2025).
 
 <a id="discussion-inconclusive"></a>
 
 ### Inconclusive results
 
-Use the estimates and uncertainty described in the [reporting chapter](03-methods-results-and-figure-legends.md#reporting-results) to explain what an inconclusive result leaves open. If the uncertainty includes effects large enough to change the interpretation, that uncertainty belongs in the conclusion. Establishing a practically negligible effect requires a suitable design and analysis, such as a justified equivalence analysis; a non-significant test alone cannot establish it. [[8]](#ref-discussion-makin2019).
+Lean on the effect estimates and intervals from the [reporting chapter](03-methods-results-and-figure-legends.md#reporting-results) to explain what an inconclusive experiment leaves open. When a confidence interval still covers effects large enough to shift your conclusion, carry that uncertainty straight into the takeaway. Showing that an effect is practically negligible takes a design built for that question, such as a justified equivalence test—a non-significant *p*-value alone doesn’t get you there [[8]](#ref-discussion-makin2019).
 
 <a id="discussion-example"></a>**Example: connecting mechanism, limits and implications**
 
@@ -108,11 +108,11 @@ The fate of infected cells is a separate question. They stopped growing during o
 
 These findings show that a functional defence gene can emerge in an RNA-derived DNA product. Searching those products for coding sequences could reveal effectors missed by conventional genome annotation.
 
-The molecular target and cell recovery need different follow-up experiments, so they receive separate paragraphs.
+Because the molecular target and cell recovery call for completely different follow-up experiments, each gets its own focused paragraph.
 
 <a id="discussion-literature-example"></a>**Example: comparing a follow-up with its precedent**
 
-In a follow-up version of the Brake paper, RNA-templated antiviral gene synthesis is already known, and the study tests the effector’s function in another system. Tang and colleagues (2024) [[11]](#ref-discussion-tang2024) serves as real prior work. This is also the premise of the [second cover letter](../08-publishing/01-choosing-a-journal-and-submitting-a-paper.md#submission-followup-letter).
+In a follow-up version of the Brake paper, RNA-templated antiviral gene synthesis is already known, and the study tests the effector’s function in another system. Tang and colleagues (2024) [[11]](#ref-discussion-tang2024) serves as real prior work—the same premise used in the [second cover letter](../08-publishing/01-choosing-a-journal-and-submitting-a-paper.md#submission-followup-letter).
 
 <table>
 <colgroup>
@@ -158,31 +158,31 @@ RNA-templated gene synthesis was previously established as a route to bacterial 
 
 ### Explain what follows from the finding
 
-Explain how the finding changes an explanation, prediction or measurement capability. The implication should follow from the result: identifying a previously unrecognized source of protein-coding genes, for example, gives researchers a reason to examine material that conventional annotation overlooks. [[3]](#ref-discussion-carandini2022); [[7]](#ref-discussion-scitable). For a method, distinguish a newly available capability from better performance on an existing task. A performance claim needs a specified comparator and benchmark, together with the conditions tested. [[4]](#ref-discussion-huber2025); [[6]](#ref-discussion-capra2022).
+Good implications grow straight out of your results rather than leaping three steps ahead of the data. Show how your finding shifts an existing model, sharpens a prediction, or opens up a new measurement—for instance, discovering a hidden source of protein-coding genes gives people a concrete reason to look where standard genome annotation comes up empty [[3]](#ref-discussion-carandini2022); [[7]](#ref-discussion-scitable). If you’re presenting a method, be clear whether you’ve enabled something new or improved on an existing benchmark, and only make performance claims backed by a named comparator and stated test conditions [[4]](#ref-discussion-huber2025); [[6]](#ref-discussion-capra2022).
 
-Use a model or schematic to connect findings when it clarifies the explanation. Distinguish established relationships from proposed links in the labels and legend. Explain the evidence for each important connection and a testable prediction for a hypothetical one. [[6]](#ref-discussion-capra2022); [[4]](#ref-discussion-huber2025).
+A working-model schematic can tie complex findings together nicely, provided the artwork and legend clearly separate links you’ve established from ones you’re proposing. Back each established arrow with its evidence and pair any hypothetical link with a testable prediction [[6]](#ref-discussion-capra2022).
 
 <a id="discussion-next-question"></a>
 
 ### Identify the next question to resolve
 
-Identify the most important remaining question and explain how its possible answers would change the interpretation. [[1]](#ref-discussion-mensh2017); [[9]](#ref-discussion-mccombes2022). If that answer is essential to the present conclusion, obtain the evidence now or narrow the claim. [[2]](#ref-discussion-wilke2013); [[4]](#ref-discussion-huber2025).
+Rather than ending with a vague “more research is needed,” spotlight the single most important open question and explain how its answer would shift the field’s understanding [[1]](#ref-discussion-mensh2017); [[9]](#ref-discussion-mccombes2022). Just run a quick gut check first: if your *current* conclusion collapses without that answer, it isn’t future work—you either need to run the experiment now or dial back the claim [[2]](#ref-discussion-wilke2013).
 
-If you propose an explanation that the study has not tested, show how it follows from the results or previous work and what evidence could challenge it. For a proposed practical application, identify the test still needed before recommending that use. [[5]](#ref-discussion-gewin2018); [[4]](#ref-discussion-huber2025).
+Whenever you float an untested explanation, show how it connects to your results or prior literature and note what observation would knock it down. And if you suggest a translational or practical application, be upfront about the validation step still required before anyone should actually use it [[5]](#ref-discussion-gewin2018); [[4]](#ref-discussion-huber2025).
 
 <a id="discussion-conclusion"></a>
 
 ### Finish with what the study changes
 
-Close with the contribution and its most important implication, retaining any qualification essential to its meaning. The ending should draw out what the findings change, without recounting the experiments again. [[7]](#ref-discussion-scitable); [[3]](#ref-discussion-carandini2022). Use a separate Conclusion when the format requires it or a substantial Discussion benefits from a final synthesis. A short Discussion may already have the ending it needs. [[2]](#ref-discussion-wilke2013).
+Your closing paragraph should leave readers with the core contribution and its sharpest implication, keeping any qualification that’s essential to getting the meaning right. Focus on what changes now that this paper exists instead of rehashing your experiments a third time [[7]](#ref-discussion-scitable); [[3]](#ref-discussion-carandini2022). Add a separate Conclusions heading if the journal asks for one or if a long Discussion needs a clean final landing; a short Discussion usually already ends where it should [[2]](#ref-discussion-wilke2013).
 
 <a id="discussion-check"></a>
 
 ## Check the interpretation
 
-Read the Introduction’s question and the Discussion’s opening and ending together. If the answer changed during writing, revise the framing while preserving the distinction between the original prediction and interpretations developed afterward. [[3]](#ref-discussion-carandini2022); [[8]](#ref-discussion-makin2019). Then follow the argument paragraph by paragraph: check claims against results or publications, retain important alternatives, and use the paragraph openings to locate repetition or abrupt changes of subject. [[4]](#ref-discussion-huber2025); [[5]](#ref-discussion-gewin2018).
+Once the Discussion is drafted, read three things back-to-back: the Introduction’s question, the Discussion’s opening paragraph, and its closing paragraph. If the real answer shifted while you were writing, update the framing to match—without rewriting history to make a post-hoc discovery look like your original hypothesis [[3]](#ref-discussion-carandini2022); [[8]](#ref-discussion-makin2019). Then scan paragraph by paragraph, checking each claim against your results or cited papers, making sure key alternatives weren’t dropped, and using paragraph openings to spot repetition or jarring topic jumps [[4]](#ref-discussion-huber2025); [[5]](#ref-discussion-gewin2018).
 
-Before asking for sentence edits, ask a colleague to identify the main answer, unresolved issue and contribution. Where their account differs from yours, find the missing or misleading step in the reasoning. [[1]](#ref-discussion-mensh2017).
+Before you ask anyone to copyedit sentences, ask a colleague to read the Discussion and tell you in their own words what your main answer, biggest open question, and core contribution are. Anywhere their takeaway diverges from yours points straight to a missing or tangled step in the argument [[1]](#ref-discussion-mensh2017).
 
 <a id="discussion-checklist"></a>**Before finishing the Discussion**
 

@@ -6,7 +6,7 @@
 
 # Planning the paper
 
-Which finding should the paper lead with, and which experiments support it? A working title and a short statement of the contribution can help you decide. Check them against the results before developing the figure plan and manuscript outline.
+Most drafting headaches start long before you open a blank document. When you aren’t sure which finding should lead the paper—or which experiments actually support it—every section turns into a tug-of-war. A working title and a short statement of the contribution give you something concrete to test against your results before you sink time into figures and an outline.
 
 <a id="planning-contribution"></a>
 
@@ -16,15 +16,15 @@ Which finding should the paper lead with, and which experiments support it? A wo
 
 ### Identify the reader and question
 
-The paper needs a question to answer or a problem for the new method to solve. Write that question with the intended readers in mind: what do they already know, and what background will they need to understand it? [[1]](#ref-planning-mensh2017); [[3]](#ref-planning-pain2023); [[2]](#ref-planning-zhang2014). The relevant literature should establish what is known, what remains unresolved and why resolving it matters. [[12]](#ref-planning-huber2025); [[5]](#ref-planning-carandini2022); [[6]](#ref-planning-scitable).
+Every paper needs a clear question to answer, or a specific problem for a new method to solve. Framing that question starts with picturing your intended readers: what do they already take for granted, and what background will they need so the puzzle makes sense? [[1]](#ref-planning-mensh2017); [[3]](#ref-planning-pain2023). The background literature you pull in should establish what’s already known, where the gap sits, and why closing that gap actually matters [[12]](#ref-planning-huber2025); [[6]](#ref-planning-scitable).
 
 <a id="planning-scope"></a>
 
 ### State what the study establishes
 
-Write a working title and a one- or two-sentence contribution statement that names the main finding and what it adds to existing knowledge. Specify the system or conditions when they limit the conclusion. [[1]](#ref-planning-mensh2017); [[4]](#ref-planning-gewin2018). Distinguish the observation from its interpretation: a measured response may support a functional role without identifying the mechanism. Choose the wording accordingly. [[11]](#ref-planning-makin2019).
+Try drafting a working title and a one- or two-sentence contribution statement that spells out your main finding and what it adds to the field. If the conclusion only holds in a particular organism, cell type, or assay condition, name those boundaries right away so the scope doesn’t drift later [[1]](#ref-planning-mensh2017); [[4]](#ref-planning-gewin2018). It also pays to separate what you observed from what you think it means: a measured phenotype can establish a functional role without pinning down the underlying mechanism, and your wording should reflect that difference [[11]](#ref-planning-makin2019).
 
-A computational method and the biological insight it enables may belong in one paper. If two groups of results answer independent questions, consider separate papers. [[1]](#ref-planning-mensh2017); [[2]](#ref-planning-zhang2014).
+Sometimes a new computational method and the biological discovery it unlocks belong together in one paper. When two sets of results answer genuinely independent questions, though, splitting them into separate papers usually makes both arguments cleaner [[2]](#ref-planning-zhang2014).
 
 <a id="planning-evidence"></a>
 
@@ -34,11 +34,11 @@ A computational method and the biological insight it enables may belong in one p
 
 ### Connect claims to results
 
-List the proposed claims in a table, with the supporting result and planned figure or panel beside each one. Add the assumptions on which the claim depends and any limits to its interpretation. Include results that challenge it and questions that remain unresolved. [[3]](#ref-planning-pain2023); [[7]](#ref-planning-capra2022); [[8]](#ref-planning-lafferty2016). For a quantitative claim, include the effect estimate and its uncertainty. Note whether the analysis tested a planned prediction or suggested an explanation during exploration. [[11]](#ref-planning-makin2019).
+Before you start arranging slides or panels, it helps to put every proposed claim into a simple table alongside the result and planned figure that will carry it. Next to each row, jot down the assumptions the claim leans on, any limits to how far you can push the interpretation, results that complicate the story, and questions that stay open [[7]](#ref-planning-capra2022); [[8]](#ref-planning-lafferty2016). Whenever a claim is quantitative, record the effect estimate and its uncertainty rather than just a direction. You should also note whether an analysis tested a prediction you planned ahead of time or emerged as a hypothesis while exploring the data [[11]](#ref-planning-makin2019).
 
 <a id="planning-case-contribution"></a>**Example: defining the contribution**
 
-<a id="brake-case"></a>Brake is a <a id="planning-imaging-inventory"></a>fictional bacterial defence system inspired by the antiviral gene-synthesis discovery of [[15]](#ref-planning-tang2024). Genome annotation reveals a reverse transcriptase and an RNA template, but no conventional defence-effector gene. The researchers ask what this system produces and how it restricts phage infection.
+<a id="brake-case"></a>Brake is a <a id="planning-imaging-inventory"></a>fictional bacterial defence system inspired by the antiviral gene-synthesis discovery of Tang and colleagues (2024) [[15]](#ref-planning-tang2024). Genome annotation turns up a reverse transcriptase and an RNA template, but no recognizable defence-effector gene. The team wants to know what this system actually makes and how it shuts down phage infection.
 
 **Working title:** An RNA-templated gene arrests bacterial growth and restricts phage propagation
 
@@ -102,19 +102,19 @@ List the proposed claims in a table, with the supporting result and planned figu
 </tbody>
 </table>
 
-The third row identifies the decisive control. If blocking translation also stopped DNA production, loss of defence would not distinguish a protein effect from a DNA effect.
+Notice how the third row spotlights the decisive control. If blocking translation also knocked out DNA production, losing defence wouldn’t tell you whether the protein or the DNA was doing the work.
 
 <a id="planning-gaps"></a>
 
 ### Resolve gaps and conflicting findings
 
-An incomplete argument may need a clearer explanation, a different analysis or additional evidence. Use the claim inventory to locate the missing step before planning more experiments. In Brake, checking that DNA production survives the translation-disrupting change is necessary to attribute defence to the protein. Identifying the protein’s molecular target would address a further question. [[1]](#ref-planning-mensh2017); [[4]](#ref-planning-gewin2018).
+When an argument feels shaky, the fix isn’t always another month at the bench—sometimes you just need a clearer explanation or a different analysis. Your claim inventory helps you see which kind of gap you’re facing before you plan new experiments. In the Brake example, confirming that DNA production survives the translation-disrupting mutation is essential if you want to credit the protein with defence. Tracking down the protein’s molecular target, on the other hand, is a great next question rather than a hole in this paper [[1]](#ref-planning-mensh2017); [[4]](#ref-planning-gewin2018).
 
-When findings disagree, examine the conditions, measurements and analytical choices. If the disagreement persists, revise the interpretation and discuss it in the main text, even when the detailed displays are in supporting material. [[2]](#ref-planning-zhang2014); [[3]](#ref-planning-pain2023).
+If two results pull in opposite directions, dig into the conditions, measurements, and analytical choices first. When the disagreement holds up after checking, the honest move is to adjust your interpretation and address the tension right in the main text, even if the detailed breakdowns live in the supplement [[2]](#ref-planning-zhang2014); [[3]](#ref-planning-pain2023).
 
 <a id="planning-gap-decisions"></a>**How to resolve incomplete arguments**
 
-[[1]](#ref-planning-mensh2017); [[4]](#ref-planning-gewin2018); [[2]](#ref-planning-zhang2014); [[11]](#ref-planning-makin2019).
+[[1]](#ref-planning-mensh2017); [[4]](#ref-planning-gewin2018); [[11]](#ref-planning-makin2019).
 
 <table>
 <thead>
@@ -156,21 +156,21 @@ When findings disagree, examine the conditions, measurements and analytical choi
 
 ### Give each figure a purpose
 
-Group results from the claim inventory around the question each figure will answer. Write its title early: a finding-based title helps you judge whether the panels support one conclusion, while a descriptive title suits a design or unresolved comparison. [[7]](#ref-planning-capra2022); [[8]](#ref-planning-lafferty2016); [[3]](#ref-planning-pain2023).
+Once your claim inventory is solid, group the results around the single question each figure is supposed to answer. Writing a working title for each figure early is a quick sanity check: a finding-based title forces you to ask whether the panels genuinely converge on one takeaway, while a descriptive title fits better when you’re showing a workflow or an unresolved comparison [[7]](#ref-planning-capra2022); [[8]](#ref-planning-lafferty2016).
 
-For an unfamiliar procedure or a comparison across several stages, include a schematic showing the starting material, important steps and measurement. Align corresponding stages when comparing conditions. Use recognizable schematic symbols and keep them distinct from the images or plots reporting observations. [[13]](#ref-planning-wong2011).
+If the study relies on an unfamiliar assay or compares conditions across multiple stages, a clean schematic saves readers a lot of mental gymnastics. Show the starting material, key steps, and final readout, lining up parallel conditions so the differences jump out. Stick to recognizable schematic symbols and keep them visually distinct from plots or microscopy images that show actual data [[13]](#ref-planning-wong2011).
 
-Plan the comparisons within each figure. Put the treatment and reference condition together; use a separate control panel when you need to establish that the intervention worked. Pair an illustrative observation with a population summary when readers need to judge how typical it is. Keep group names consistent across figures. Rough plots and panel notes are sufficient for this stage; refine the layout once the scientific content is settled. [[5]](#ref-planning-carandini2022); [[7]](#ref-planning-capra2022).
+Think through the comparisons inside each figure before worrying about polish. Put your treatment and reference condition together, and add a separate control panel when you need to prove the perturbation actually worked. Whenever you show a representative image or trace, pair it with a population summary so readers can judge how typical it is. Keeping group names identical across figures prevents avoidable confusion, and rough sketches or draft plots are plenty at this stage—you can finesse the layout once the science is locked in [[5]](#ref-planning-carandini2022); [[7]](#ref-planning-capra2022).
 
 <a id="planning-figure-order"></a>
 
 ### Choose the figure sequence
 
-Order figures by the questions they answer. First establish the problem or observation; then present the tests needed to explain or resolve it. Arrange panels within each figure so the relevant comparisons can be read together. [[1]](#ref-planning-mensh2017); [[6]](#ref-planning-scitable).
+The order in which you ran experiments in the lab is rarely the best order for explaining them. Readers follow a paper much more easily when you establish the core observation or puzzle first, and only then walk through the tests that dissect it. Inside each figure, place panels so the comparisons that belong together sit side by side [[1]](#ref-planning-mensh2017); [[6]](#ref-planning-scitable).
 
 <a id="planning-case-figures"></a>**Example: planning the figures**
 
-<a id="planning-imaging-figures"></a>The experiment log starts with a growth defect during protein expression, followed by phage-yield assays, sequence analysis, DNA measurements and tests of the translation-disrupted construct. The figure plan changes that order: first establish defence, then explain how it works.
+<a id="planning-imaging-figures"></a>The experiment log starts with a growth defect during protein expression, followed by phage-yield assays, sequence analysis, DNA measurements and tests of the translation-disrupted construct. The figure plan flips that chronology: establish defence first, then explain how it works.
 
 **Figure 1 — Brake restricts phage propagation**
 
@@ -212,15 +212,15 @@ How do the tested phages differ in restriction and infected-cell growth?
 
 - **B:** Track growth of infected cells, retaining the observation window in the display.
 
-Starting with protein expression would leave readers wondering why that protein was tested. Placing it after product identification makes it a test of the proposed effector.
+Opening with protein expression would leave readers wondering why anyone tested that protein in the first place. Moving it after product identification turns it into a direct test of the candidate effector.
 
 <a id="planning-supporting"></a>
 
 ### Decide what belongs in supporting material
 
-Keep the evidence essential to the main contribution in the paper, including controls on which its interpretation depends. Supporting material can hold extended analyses and additional checks. A result from another system belongs in the main paper when the claim depends on its generality. [[4]](#ref-planning-gewin2018); [[7]](#ref-planning-capra2022).
+Any piece of evidence your main argument leans on—including the controls that validate your interpretation—belongs in the main figures, not buried in the supplement. Supporting material is the right home for extended analyses, parameter sweeps, and extra sanity checks. If your central claim depends on generality across systems, though, keep that second-system result in the main paper [[4]](#ref-planning-gewin2018); [[7]](#ref-planning-capra2022).
 
-Read the figure titles in sequence and ask a colleague to explain the argument from the figures and provisional legends. If a figure needs several unrelated explanations, split it; if two displays establish the same point, consider combining them. [[7]](#ref-planning-capra2022); [[5]](#ref-planning-carandini2022).
+A great stress test at this stage is to read your figure titles in order and hand the rough figures and provisional legends to a colleague. Can they talk you through the argument? If one figure forces you into two unrelated mini-stories, split it; if two figures keep making the same point, merge them [[5]](#ref-planning-carandini2022).
 
 <a id="planning-outline"></a>
 
@@ -230,7 +230,15 @@ Read the figure titles in sequence and ask a colleague to explain the argument f
 
 ### Section purposes
 
-Build the manuscript outline around the figure plan, using the section purposes below. [[6]](#ref-planning-scitable); [[1]](#ref-planning-mensh2017).
+<a id="fig-paper-structure"></a>
+
+![Two-column schematic. Left shows an hourglass manuscript structure: broad Introduction narrowing to Methods and Results, then widening into Discussion. Right lists the four moves of a crisp opening: 1. Context, 2. Gap, 3. Approach and Finding, and 4. Implication.](../../assets/images/diagram-paper-structure.png)
+
+<a id="fig-paper-structure-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"></a>
+
+Figure 1: An hourglass manuscript narrows from broad field context into exact Methods and Results before widening again in Discussion, while a crisp opening moves through Context, Gap, Approach & Finding, and Implication. Original schematic diagram.
+
+With the figures in order, you can build the manuscript outline around them using the standard section roles below [[6]](#ref-planning-scitable).
 
 <a id="planning-paper-structure"></a>**Section overview**
 
@@ -273,19 +281,19 @@ Build the manuscript outline around the figure plan, using the section purposes 
 </tbody>
 </table>
 
-Adjust the outline to the journal’s format: Methods may appear later, Results and Discussion may be combined, or a separate conclusion may be required. [[6]](#ref-planning-scitable); [[9]](#ref-planning-wilke2013).
+Of course, your target journal’s format may reshuffle this skeleton—Methods often move to the end, Results and Discussion sometimes merge, and some venues ask for a dedicated Conclusions section [[9]](#ref-planning-wilke2013).
 
-Start the outline with the working title and contribution statement, then place the figure findings under Results. Work outward from those findings: list the background needed to understand them, the procedures to describe in Methods and the interpretations to examine in Discussion. [[1]](#ref-planning-mensh2017); [[7]](#ref-planning-capra2022).
+A practical way to sketch the outline is to start with your working title and contribution statement, drop the figure findings into Results, and then work outward. From those findings, you can see exactly what background the Introduction needs to set up, which procedures Methods must cover, and which interpretations and caveats belong in the Discussion [[1]](#ref-planning-mensh2017); [[7]](#ref-planning-capra2022).
 
-<a id="planning-budget-example"></a>Check the journal’s length and display limits before developing the manuscript outline. Use a [rough word and figure budget](05-drafting-reviewing-and-revising-a-paper.md#revision-budget-example) to allocate space. [[14]](#ref-planning-jjfroehlich2026budget).
+Before you flesh out the outline, <a id="planning-budget-example"></a>check the journal’s length and display limits and sketch a [rough word and figure budget](05-drafting-reviewing-and-revising-a-paper.md#revision-budget-example) so you don’t write twice as much Introduction as you can afford [[14]](#ref-planning-jjfroehlich2026budget).
 
 <a id="planning-paragraphs"></a>
 
 ### Plan paragraph purposes
 
-Outline what each paragraph will establish and which results or sources it will draw on. A figure may require several paragraphs if readers need to follow distinct steps in the reasoning. [[1]](#ref-planning-mensh2017); [[8]](#ref-planning-lafferty2016). For Results, specify the finding and the comparison that supports it; leave sentence-level development to drafting. See [building a Results paragraph](03-methods-results-and-figure-legends.md#reporting-results-paragraph). [[5]](#ref-planning-carandini2022); [[6]](#ref-planning-scitable); [[12]](#ref-planning-huber2025).
+Next, jot down one line for each planned paragraph: what point it will establish and which results or papers it will draw on. Don’t force a one-to-one rule between figures and paragraphs—a dense figure often reads better across two or three paragraphs when readers need distinct steps in the logic [[1]](#ref-planning-mensh2017); [[8]](#ref-planning-lafferty2016). For Results paragraphs, just pin down the finding and the comparison behind it, leaving sentence craft for drafting (see [building a Results paragraph](03-methods-results-and-figure-legends.md#reporting-results-paragraph)) [[5]](#ref-planning-carandini2022).
 
-Read the paragraph statements in order. Does the reader have enough information to understand each new comparison? Combine repeated points and divide paragraphs that try to explain several things at once. Introduce each experiment through the question it addresses; you need not repeat the motivation for the whole study. [[12]](#ref-planning-huber2025).
+When you read those one-line paragraph summaries straight through, gaps and detours jump right out. Ask yourself whether a reader has everything they need before each new comparison. Merge spots where you’re repeating yourself, split any paragraph juggling multiple jobs, and motivate each new experiment with the immediate question it answers rather than re-pitching the whole paper every time [[12]](#ref-planning-huber2025).
 
 <a id="planning-case-outline"></a>**Example: developing the outline**
 
@@ -331,15 +339,15 @@ Read the paragraph statements in order. Does the reader have enough information 
 
 4. Close with the contribution: a functional defence gene can emerge from RNA-templated DNA assembly rather than exist as a conventional coding sequence in the genome.
 
-Figure 2 supports two paragraphs: one identifies the DNA product; the next connects protein production to infection. The following paragraph tests the protein’s function. Product detection alone would not establish that role.
+Here Figure 2 drives two paragraphs: the first identifies the DNA product, and the second ties protein production to infection. Only then does the next paragraph test the protein’s function, because merely detecting a protein wouldn’t prove it causes defence.
 
-You can plan Methods alongside Results, noting software versions, analysis choices and experimental details while they are available. Check that every reported analysis has a corresponding method. [[7]](#ref-planning-capra2022); [[2]](#ref-planning-zhang2014).
+It’s worth outlining Methods alongside Results while software versions, parameters, and bench details are still fresh. That way you can make sure every analysis mentioned in Results has a clear home in Methods [[7]](#ref-planning-capra2022); [[2]](#ref-planning-zhang2014).
 
 <a id="planning-drafting-order"></a>
 
 ### Choose where to start drafting
 
-If the comparisons are settled, starting with Results and Methods lets you describe work you already know well. If you are unsure what the paper contributes, try writing the title and Introduction first. If you have many results but no clear order, return to the figure plan. These are different ways into the draft; the finished paper’s reading order need not determine where you start. See [Drafting and revising](05-drafting-reviewing-and-revising-a-paper.md#revision-entry) for starting a passage and organizing writing sessions. [[9]](#ref-planning-wilke2013); [[5]](#ref-planning-carandini2022); [[3]](#ref-planning-pain2023).
+You don’t have to draft a paper in the order people will read it. If your comparisons are already nailed down, diving into Results and Methods lets you start on familiar ground. If you’re still fuzzy on what the paper really contributes, drafting the title and Introduction first often clarifies the story. And if you’re staring at a pile of results with no obvious sequence, go back to the figure plan before writing prose. See [Drafting and revising](05-drafting-reviewing-and-revising-a-paper.md#revision-entry) for practical ways to get a passage moving and structure writing sessions [[9]](#ref-planning-wilke2013); [[3]](#ref-planning-pain2023).
 
 <a id="planning-coauthors"></a>
 
@@ -349,29 +357,29 @@ If the comparisons are settled, starting with Results and Methods lets you descr
 
 ### Agree the plan and responsibilities
 
-Share the contribution statement, rough figures and manuscript outline before dividing the writing. Ask coauthors to challenge the claims and identify missing evidence or alternative interpretations. Agree on the main argument before authors develop separate sections. [[4]](#ref-planning-gewin2018); [[3]](#ref-planning-pain2023).
+Nothing stalls a multi-author paper faster than five people drafting in different directions. Share the contribution statement, rough figures, and manuscript outline before dividing up sections, and actively invite coauthors to poke holes in the claims, flag missing controls, or suggest alternative interpretations [[4]](#ref-planning-gewin2018); [[3]](#ref-planning-pain2023). Getting everyone behind the same core argument up front saves painful rewrites later.
 
-Assign a writer and a scientific checker for each part, set dates and choose who will integrate the manuscript. That person should reconcile terminology, transitions and repetition across contributions. Keep one current version with recoverable history, and record decisions that affect other sections. [[10]](#ref-planning-albert2003); [[3]](#ref-planning-pain2023).
+Once the plan is settled, name a writer and a scientific checker for each section, set realistic dates, and pick one person to integrate the full draft. That integrator owns the big-picture consistency—reconciling terminology, smoothing transitions, and trimming overlap across contributions. Keeping a single master file with recoverable history and logging decisions that ripple into other sections prevents version chaos [[10]](#ref-planning-albert2003); [[3]](#ref-planning-pain2023).
 
-Assign data and metadata preparation early, allowing time for repository queries and corrections alongside the writing. [[12]](#ref-planning-huber2025).
+Don’t leave data and metadata curation until the week of submission, either. Assigning someone to prepare repository uploads early gives you breathing room for curator questions and metadata fixes while the text is still being written [[12]](#ref-planning-huber2025).
 
 <a id="planning-authorship"></a>
 
 ### Agree authorship and credit
 
-Discuss who should be an author and the proposed order before drafting, then revisit the agreement when contributions change. Use the target journal’s criteria and relevant disciplinary or institutional guidance. Record the reasons for the order, including any shared-author designation, so that later discussion can refer to the work each person actually did. [[10]](#ref-planning-albert2003); [[16]](#ref-planning-icmje2026).
+Have the authorship conversation before drafting starts, and revisit it openly if people’s roles shift along the way. Ground those decisions in your target journal’s criteria and any relevant institutional or disciplinary norms. Writing down the rationale for the author order—including any shared-first or co-corresponding designations—means later check-ins stay anchored in the actual work each person did [[10]](#ref-planning-albert2003); [[16]](#ref-planning-icmje2026).
 
-If the final order is still uncertain, agree on criteria and a process for revisiting it rather than recording a premature decision. When a collaborator leaves, clarify who will finish and check the manuscript, how to reach contributors for approval, and what changes in access to data or materials. Preserve the record of work already done; departure alone does not settle credit.
+If the final order genuinely isn’t settled yet, agree on the criteria and a clear point to revisit it rather than forcing a premature call. When a collaborator moves on to a new lab or job, work out who will finish and verify their pieces, how to reach them for final approval, and whether anything changes with data or material access. Keep a clear record of what they already contributed—leaving the group doesn’t erase earned credit.
 
-For a journal following ICMJE, a substantial contribution to the research alone does not complete the authorship requirements. Contributors must also help draft or critically review the paper, approve the version for publication and accept responsibility for addressing concerns about the work. Give eligible contributors the manuscript and enough time to participate; do not exclude them by withholding that opportunity. [[16]](#ref-planning-icmje2026).
+Keep in mind that under ICMJE guidelines, doing substantial bench or analytical work isn’t enough on its own to satisfy authorship. Eligible contributors also need to help draft or critically revise the manuscript, approve the final version, and agree to be accountable for questions about the work. That means you must actually send them the draft with enough time to weigh in—never leave someone off by forgetting to loop them in [[16]](#ref-planning-icmje2026).
 
-Prepare the contribution statement with the authors. If the journal uses CRediT, its roles describe the work performed; they do not decide who qualifies as an author or the order of names. Check the statement with each contributor, agree who will handle correspondence with the journal, and identify other contributions to acknowledge. [[17]](#ref-planning-niso2022); [[16]](#ref-planning-icmje2026). For a worked credit decision and guidance when contributions are disputed, see [Contributions, authorship and order](../10-mentoring-and-management/04-collaboration-authorship-and-credit.md#collaboration-credit-decisions).
+Draft the contribution statement together with the team. If the journal uses the CRediT taxonomy, remember that those role tags describe what each person did rather than deciding who qualifies as an author or where their name goes. Confirm the final wording with every contributor, agree who will serve as corresponding author, and list non-author help in the Acknowledgments [[17]](#ref-planning-niso2022). For a worked credit decision and advice on handling disputes, see [Contributions, authorship and order](../10-mentoring-and-management/04-collaboration-authorship-and-credit.md#collaboration-credit-decisions).
 
 <a id="planning-feedback"></a>
 
 ### Organize feedback
 
-Plan an early review of the contribution and figures, then a later review of the written explanation. Ask a domain expert to challenge the inference and a colleague less familiar with the project to identify missing context. Agree these roles and review dates with the coauthors. The chapter [Drafting and revising](05-drafting-reviewing-and-revising-a-paper.md#revision-feedback) explains how to request and resolve their feedback. [[1]](#ref-planning-mensh2017); [[2]](#ref-planning-zhang2014); [[8]](#ref-planning-lafferty2016).
+Build two rounds of feedback into your schedule: an early pass on the contribution and rough figures, and a later pass on the written draft. Pairing a domain expert who will pressure-test your inference with a colleague outside the immediate project who will spot missing context gives you the best of both worlds. Agree on those readers and target dates with your coauthors early, then see [Drafting and revising](05-drafting-reviewing-and-revising-a-paper.md#revision-feedback) for how to ask for and work through their comments [[1]](#ref-planning-mensh2017); [[8]](#ref-planning-lafferty2016).
 
 <a id="planning-checklist"></a>**Before drafting**
 

@@ -6,91 +6,91 @@
 
 # Keeping up with the literature
 
-Choose a few ways to find papers on your current questions and wider interests. If screening new papers takes all your reading time, reduce the number of alerts or narrow their searches.
+Keeping up with new papers is easiest when you build a small, deliberate set of feeds around your current questions and wider interests. Once screening new alerts eats up the time you meant to spend actually reading, the setup is too wide—it’s time to cut subscriptions or tighten your searches.
 
 <a id="literature-scope"></a>
 
 ## Choosing what to follow
 
-Write down the question, method or research area you currently need to follow. “Single-cell biology” is a broad interest. A more focused question is how to distinguish a change in the abundance of a cell type from a change in gene expression within that type. You can search for methods that make this distinction while still reading more widely about single-cell biology.
+It helps to separate your broad curiosity from the specific problem sitting on your bench right now. “Single-cell biology” is a great broad interest, while figuring out how to tell a change in cell-type abundance apart from a change in gene expression within that cell type is a concrete question. You can run targeted searches for methods that solve that exact problem while still browsing single-cell work more broadly.
 
-How closely you read depends on what you need from the paper. In a new field, an article may help you learn the vocabulary and find earlier work. If you plan to adopt its method, examine the procedure, the assumptions it relies on and the evidence that it works under conditions like yours [[1]](#ref-literature-carey2020reading).
+How deeply you read a paper depends on what you need from it. When you’re stepping into a new area, a quick read helps you pick up the vocabulary and trace the foundational studies. If you’re thinking about adopting a method, though, you’ll need to dig into the procedure, its underlying assumptions, and whether it actually works under conditions like yours [[1]](#ref-literature-carey2020reading).
 
-Alerts help you notice new work. Before designing an experiment or making a claim in a manuscript, also search for earlier studies that address the question. Reviews can help you find them; read the original studies when you need to assess their methods or rely on their findings [[2]](#ref-literature-goslingnoordam2022thesis).
+New-paper alerts only show you what came out this week. Before you design an experiment or stake a claim in a manuscript, you still need to look backward for earlier studies on the same question. Review articles are a good map to that older work, as long as you go back to the original papers whenever you plan to rely on their methods or conclusions [[2]](#ref-literature-goslingnoordam2022thesis).
 
 <a id="literature-discovery"></a>
 
 ## Finding relevant papers
 
-A topic search can find papers across journals, but it depends on the terms you know to search for. Following a few journals or research groups may reveal work you would otherwise miss. Suggestions from colleagues and seminars can also take you beyond your usual searches [[3]](#ref-literature-ulitsky2018literature).
+A keyword search pulls in papers from across journals, which is great—except it only finds what matches the exact words you thought to type. Following a handful of journals or labs you respect catches work you wouldn’t have known how to search for, and hallway tips from colleagues or seminar speakers often point you outside your usual bubble altogether [[3]](#ref-literature-ulitsky2018literature).
 
-Start with a query that describes the biological question or method, then inspect what it returns. Try alternative terms used by authors, including names for the system, intervention or measurement. Check whether it finds a few papers you already know are relevant. If an important paper is absent, ask why: missing terminology, a narrow condition in the query or a database that does not cover the material. An experienced colleague or research librarian can help with terminology and search strategy [[2]](#ref-literature-goslingnoordam2022thesis).
+A practical way to build a search is to start with a query describing your biological question or method and see what comes back. From there, you can test the alternative terms authors actually use for the system, intervention, or readout. A simple sanity check is whether your query turns up a few relevant papers you already know. If an obvious landmark paper is missing, figure out why—it usually comes down to a synonym you missed, an overly narrow filter, or a database that doesn’t index that venue. When a search feels stuck, a senior colleague or a research librarian can often sharpen your terms in ten minutes [[2]](#ref-literature-goslingnoordam2022thesis).
 
-Use alerts or feeds for searches and publications you want to follow, or revisit their pages regularly. Check what each subscription adds: perhaps one finds new applications of your assay while another follows a neighboring field. When several alerts return the same paper, keep one record.
+Once a search or journal proves useful, turn it into an alert or feed (or just bookmark it for a weekly check). Every subscription should earn its keep: one might track new uses of your assay while another keeps an eye on an adjacent field. If three alerts hand you the same paper, file it once and move on.
 
-Choose delivery to suit how you read. A feed may make individual papers easy to save, while a well-sectioned email may be easier to scan. Immediate article alerts arrive sooner but can interrupt more often than an issue bundle. Keep a channel that works for you, and check its current features before changing tools [[3]](#ref-literature-ulitsky2018literature). Journal reputation can help you choose a discovery route, but it does not establish the quality of a particular study. Excluding small journals or unfamiliar languages can also hide relevant work.
+Pick a delivery format that matches how you actually read. RSS feeds make it easy to save individual papers on the fly, whereas a well-sectioned table-of-contents email is often faster to scan with morning coffee. Real-time alerts arrive sooner, but they also interrupt more than a weekly digest. Whatever channel works for you is the right one—just check what features a tool actually offers before migrating your whole setup [[3]](#ref-literature-ulitsky2018literature). Journal prestige can be a handy shortcut for discovery, though it never guarantees the quality of an individual study. Filtering out smaller journals or unfamiliar languages can quietly hide important work, too.
 
-When you find an important paper elsewhere, check why your searches missed it. A different term or an additional source may help. Even several well-chosen searches can miss relevant work; adding subscriptions is useful only if they help fill a gap you have identified.
+Whenever you stumble across a key paper through a colleague or reference list, it’s worth asking why your own alerts missed it. Adding a missing keyword or a single targeted source can plug the gap. No set of alerts catches everything, so only add a new subscription when it fixes a real blind spot.
 
 <a id="literature-triage"></a>
 
 ## Choosing what to read
 
-Use a paper’s title and abstract to decide whether it addresses a question that interests you. Look at a relevant figure or method passage if the connection is unclear. Assessing its conclusions will take closer reading.
+Most papers don’t need a full read to tell you whether they matter right now. The title and abstract usually show whether a study touches your question, and a quick look at one key figure or a paragraph of the Methods settles most borderline cases. Judging whether the conclusions actually hold up comes later, during closer reading.
 
-Decide what to do with the paper:
+Once you’ve scanned a paper, give it one of three clear outcomes:
 
-- **Read for a current question.** Name what you need to learn. A result that could change your experimental plan, a method you may use or a paper you must explain to others warrants a focused reading slot.
+- **Read for a current question.** Spell out what you need to learn from it. A result that could change your experimental plan, a method you might adopt, or a paper you have to present in lab meeting deserves a dedicated reading slot.
 
-- **Keep for a named later use.** Save the reason to return: background for an introduction, a method for a possible extension or a study to revisit when a particular result appears. Keep these records separate from the active reading queue.
+- **Keep for a named later use.** Write down *why* you’re saving it—background for an introduction, a method for a future follow-up, or a study to revisit if a particular result turns up. Store these separately from your active reading queue so they don’t crowd out urgent work.
 
-- **Leave it.** If you cannot name a reason to return to it, you need not save it. This is a decision about your reading priorities, not a judgment of the paper’s quality.
+- **Leave it.** If you can’t name a concrete reason to come back to a paper, don’t save it. Passing on a paper says something about your priorities this week, not about the paper’s quality.
 
-Reading a selected paper may reveal a method or concept you need to learn first. Allow time for that background reading, and keep your note labeled as a screening note until you have examined the evidence [[1]](#ref-literature-carey2020reading). [Understanding a research paper](02-understanding-a-research-paper.md#paper-reading-chapter) explains how to follow the connection between a paper’s experiments and its conclusions.
+Sometimes a paper you pick up immediately exposes a method or concept you need to understand first. It’s fine to pause for that background reading—just keep your record tagged as a screening note until you’ve actually worked through the evidence [[1]](#ref-literature-carey2020reading). [Understanding a research paper](02-understanding-a-research-paper.md#paper-reading-chapter) walks through how to trace the link between a study’s experiments and its conclusions.
 
 <a id="literature-retrieval"></a>
 
 ## Saving papers and notes
 
-Keep papers and their notes together in a searchable reference manager or document collection. Include the authors, title, year and a stable link or identifier so you can reopen the source [[2]](#ref-literature-goslingnoordam2022thesis).
+Your future self won’t remember why a PDF is sitting in a Downloads folder three months from now. Keeping papers and notes together in a searchable reference manager or document collection—with authors, title, year, and a stable link or DOI—lets you pull the source back up in seconds [[2]](#ref-literature-goslingnoordam2022thesis).
 
-For a screened paper, note why you saved it and what you have read. After closer reading, add the finding you expect to use and where its supporting evidence appears. Keep your interpretation and unanswered questions distinct from what the authors report. If you highlight a passage, add a note when you might otherwise forget why it mattered.
+The note itself can grow with your reading. For a paper you only screened, a line on why you saved it and how far you got is plenty. After a closer read, add the specific finding you expect to use and where its supporting evidence lives in the paper. Keep your own interpretations and open questions visually separate from what the authors actually reported, and whenever you highlight a passage, jot down why it caught your eye so it still makes sense later.
 
-Use labels you are likely to remember when the paper becomes relevant again: a project question, assay, organism or unresolved problem. Before relying on the record in a new plan or manuscript, reopen the source and check the relevant passage. Check which version you retained and whether a later version or correction changes the point. When several records bear on the same question, move from individual notes to [comparing and synthesizing papers](03-comparing-and-synthesizing-papers.md#synthesis-chapter).
+Tag papers with the handles you’ll actually search for when the work becomes relevant again: a project question, an assay, an organism, or an unsolved problem. Before you rely on an old note in an experimental plan or a manuscript, reopen the paper and verify the exact passage—and check whether a newer version, preprint update, or correction changed the point. Once several saved notes speak to the same question, you’re ready to move from single-paper notes to [comparing and synthesizing papers](03-comparing-and-synthesizing-papers.md#synthesis-chapter).
 
 <a id="literature-routine"></a>
 
 ## Making time to read
 
-Reserve recurring time for discovery and selected reading. Weekly screening is a useful starting point, with frequency adjusted to the pace of the field and the decision ahead. Ulitsky emphasizes regular screening and warns that too many subscriptions can make researchers abandon the routine altogether [[3]](#ref-literature-ulitsky2018literature).
+Literature reading rarely happens in leftover scraps of time, so it helps to put a recurring block on your calendar for both screening and deeper reading. Checking in once a week is a realistic baseline that you can dial up or down depending on how fast your field moves and what decision is coming up. As Ulitsky points out, a steady routine beats occasional binges—and piling on too many subscriptions is the fastest way to burn out and abandon the habit altogether [[3]](#ref-literature-ulitsky2018literature).
 
-If your reading queue keeps growing, check what is filling it. Revise searches that mostly return irrelevant papers and remove overlapping subscriptions. If the papers are relevant but you cannot read them all, choose which questions need attention now or set aside more reading time. During a busy experimental period, you may need to pause broad alerts while following work needed for an imminent decision. Return to wider interests when time allows.
+If your “to read” pile only ever grows, look at what’s feeding it. Queries that mostly dump irrelevant hits need tightening, and overlapping alerts can be trimmed. When the papers really are relevant but you can’t get through them all, either narrow down which questions matter *this* month or carve out more reading time. During a hectic stretch at the bench, it’s completely reasonable to pause your broad alerts and follow only what feeds an imminent decision, then turn the wider streams back on once the rush passes.
 
 <a id="literature-routine-example"></a>**Example: a routine for a method decision**
 
-In this fictional example, a researcher is deciding whether to pilot a new cell-segmentation method on crowded fluorescence images. During assay setup, they can give literature work 90 minutes each week. They initially reserve 20 minutes for screening and 70 for selected reading and notes; these times describe their available week, not a recommended reading rate.
+Suppose a researcher is deciding whether to pilot a new cell-segmentation method on crowded fluorescence images. While setting up the assay, they can spare 90 minutes a week for the literature, splitting it roughly into 20 minutes of screening and 70 minutes of focused reading and notes (a schedule built around their own week, not a universal target).
 
-**Discovery:** a focused method-topic search and a broader imaging-journal stream, with occasional suggestions from colleagues.
+**Discovery:** One focused method-topic search plus a broader imaging-journal stream, alongside occasional tips from colleagues.
 
-**Current reading:** paper A describes a method intended for crowded fluorescence images. Its abstract suggests a possible fit. The researcher assigns it the reading question “Does the evaluation include image conditions similar to ours, and how were errors assessed?”
+**Current reading:** Paper A introduces a method built for crowded fluorescence images, and the abstract looks promising. It goes into the active queue with one clear question: *Does the evaluation cover image conditions like ours, and how were errors counted?*
 
-**Orientation:** review B explains segmentation-evaluation metrics. The researcher keeps it for the pilot plan, beginning with the section needed to understand paper A rather than treating the whole review as an immediate assignment.
+**Orientation:** Review B walks through segmentation-evaluation metrics. Rather than reading it cover to cover, the researcher keeps it handy and reads only the section needed to decode Paper A.
 
-**Later interest:** paper C concerns a different tissue. It goes into a background collection to revisit if the project expands to that tissue, outside the active method-reading queue.
+**Later interest:** Paper C tackles a different tissue. It lands in a background folder to revisit if the project ever expands there, well out of the active method queue.
 
-**No further reading:** paper D addresses microscope calibration. It is related to imaging, but the researcher has no current calibration question and the paper does not address segmentation. They leave it outside the reading collection.
+**No further reading:** Paper D is about microscope calibration. Even though it’s imaging-related, there’s no active calibration question and it doesn’t touch segmentation, so it doesn’t get saved.
 
-The initial note attached to A reads:
+The initial note attached to Paper A reads:
 
-**Purpose:** decide whether this method merits a pilot on our images.
+**Purpose:** Decide whether this method is worth piloting on our images.
 
-**Reading status:** abstract and one figure inspected; methods and evaluation not yet assessed.
+**Reading status:** Abstract and one figure checked; methods and evaluation not yet assessed.
 
-**Next check:** read the evaluation Methods and the crowded-image example in Figure 3. Identify the reference annotation, image conditions and types of error counted. The abstract’s claimed relevance is still unverified.
+**Next check:** Read the evaluation Methods and the crowded-image example in Figure 3. Check the reference annotation, image conditions, and which error types were counted—the abstract’s claim hasn’t been verified yet.
 
-The incoming alerts double during a busy assay week. The researcher removes duplicate notices and pauses the broad journal stream. They keep the method-topic search and use the reading slot to continue A, postponing optional background reading. Before committing to the pilot, they also search for earlier evaluations of the method. If understanding A requires more background reading than fits this week, they postpone the decision.
+During a busy assay week, incoming alerts double. Rather than falling behind, the researcher clears duplicate hits, pauses the broad journal stream, keeps the focused method search running, and uses the 70-minute block to finish Paper A while pushing optional background reading to later. Before green-lighting the pilot, they also search for earlier evaluations of the method—and if working through Paper A turns out to need more background reading than the week allows, the pilot decision waits.
 
-Review the routine after using it for a few weeks. Can you find a saved paper when you need it? Which alerts led to useful reading, and which mostly added notices? Adjust the searches and reading time accordingly.
+After a few weeks, take five minutes to audit the routine. Can you actually find a saved paper when you need it? Which alerts led to genuinely useful reading, and which ones just generated noise? Tweak your searches and time blocks based on what actually worked.
 
 <a id="literature-references"></a>
 

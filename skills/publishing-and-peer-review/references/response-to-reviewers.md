@@ -1,115 +1,71 @@
 # Response To Reviewers
 
-Use this when the user needs to plan, draft, or audit a response-to-reviewers letter, revision package, or respectful disagreement with reviewer comments.
+Use when planning, drafting, or auditing a response-to-reviewers letter, revision package, or respectful disagreement so the editor can verify every change quickly and calmly.
 
-## The job of this topic
+## Workflow
 
-Make the editor's decision easier by showing exactly how each reviewer concern was handled. The response should be complete, calm, specific, and tied to manuscript changes.
-
-## Default workflow
-
-1. For a full revision, preserve every reviewer/editor point and subpoint in a working response document; for a requested single reply, retain just the context needed to answer it.
-2. Classify each point: accepted change, clarification, new analysis, new experiment, claim narrowing, disagreement, editor-only issue, or impossible/out-of-scope request.
-3. For accepted points, state what changed and where.
-4. For misunderstandings, inspect whether clearer manuscript wording would help readers. Make useful clarifications; otherwise explain the existing evidence and why no change is needed.
-5. For disagreements, acknowledge the concern, give evidence or constraints, and offer a bounded change when useful.
-6. For requested new work, decide whether the current claim needs it before considering cost. If it does, obtain the evidence or revise/remove the unsupported claim. If it does not, explain a justified non-change, or add a limitation or future direction when useful.
-7. When comments appear to conflict, first see whether a coherent revision can address both. Ask the editor when a material conflict or editorial instruction remains unresolved.
-8. For a complete letter, summarize important actual changes and unresolved constraints; do not invent an overview package for one local reply.
-9. Final-check that reviewers can follow the response without searching the manuscript.
+1. **Preserve every point:** for a full revision, log every editor/reviewer point and sub-point in a response map (use a table for major revisions); for a single reply, keep only needed context.
+2. **Classify each point:** accepted change, clarification, new analysis/experiment, claim narrowing, disagreement, editor-only issue, or impossible/out-of-scope request.
+3. **Document accepted changes:** state exactly what changed and where.
+4. **Inspect misunderstandings:** revise if clearer text helps readers; otherwise cite existing evidence and justify no edit.
+5. **Handle disagreements:** acknowledge the concern, give evidence/constraints, and offer a bounded adjustment if useful.
+6. **Evaluate requested new work:** ask first if the retained claim requires it (before cost). If yes, add evidence or narrow/remove the claim; if no, justify non-change and add a limitation/future direction if helpful.
+7. **Resolve conflicts:** test if one coherent edit satisfies both comments; consult the editor if a material conflict or instruction remains unresolved.
+8. **Write an opening summary** (full letters only) of actual major changes and unresolved constraints—never invent an overview for a single local reply.
+9. **Final-check** that reviewers can verify everything without hunting through the manuscript.
 
 ## Decision rules
 
-- If multiple reviewers raise the same issue, address it once in the summary and again at each relevant point.
-- If reviewers conflict, explain the consistent resolution in the relevant responses; seek editor guidance when the remaining tradeoff affects the revision strategy.
-- If a reviewer asks for a citation, analysis, or experiment that is inappropriate, explain why and offer a text change or limitation if it addresses the underlying concern.
-- If the user did not do requested work, do not pretend it was done. State why and revise the claim or limitation if the available evidence requires it. Cost alone does not establish that a request is unnecessary.
-- If a reviewer misunderstood existing text, consider manuscript clarity first; quote or summarize the relevant context in the response even when no edit is justified.
-- If the response sounds defensive, convert it to concern, action, location, and rationale.
-- If useful when emotions are high, make a private thinking draft, then write a calm, evidence-based submitted response; a venting draft or waiting period is optional.
+- **Overlapping points:** summarize once in the opening overview and answer completely under each reviewer (repeat reasoning, quotes, and locations—never cross-reference another reviewer's reply).
+- **Inappropriate requests:** never run invalid analyses to appease a reviewer; explain why and offer a clarification/limitation for the underlying concern.
+- **Unperformed work:** never pretend it was done. State why honestly and revise claims/limitations if required—cost alone never proves a request unnecessary.
+- **Misunderstandings:** check manuscript clarity first; quote existing context even when no edit/apology is needed, and put reader-needed explanations in the manuscript.
+- **Tone & drafting:** convert defensive prose into concern, action, location, and rationale. An optional private venting draft or pause helps before writing the calm submitted reply.
 
-## Adequate answers and version clarity
+## Version clarity & evidence
 
-Advice to comply with every request, even one considered flawed, is a tactic rather than scientific authority. Do not perform invalid analysis to appease a reviewer or hide necessary evidence in a response-only figure. Decide what the retained claim needs; a scientifically justified existing analysis can remain, and a reviewer misunderstanding does not automatically require an apology or manuscript edit. Check whether the reply supplies an explanation that the manuscript itself needs.
+- **No hidden evidence:** do not bury essential evidence in response-only figures; response-only results are acceptable only if published conclusions remain assessable without them.
+- **Clear typography & status:** visually separate original reviewer comments, author replies, and quoted edits. State whether each item was already present, changed now, completed, proposed, or unknown, and whether line numbers refer to the original or revised manuscript.
+- **Right-sized quoting:** quote manageable edits verbatim; summarize large additions with exact section locations instead of pasting pages. A long reply with few edits is justified only when the manuscript itself is already adequate.
 
-Keep each reviewer's section complete on its own. Repeat relevant reasoning, quotations and locations when points overlap rather than send one reviewer to another's answer. Distinguish original reviewer wording, the author's reply and quoted manuscript changes with clear typography. Identify whether a passage or analysis was already present, changed now, completed, proposed or still unknown. State whether line numbers refer to the original or revised manuscript.
+## Edge cases
 
-Quote manageable changes when they make verification easier; summarize a very large addition and give its precise section instead of copying pages. A long reply with few manuscript edits can be justified only when the public account is already adequate. A response-only result can answer a specific question only if the published conclusions remain assessable without it.
-
-## Variants and edge cases
-
-- **Major revision with many comments:** Build a table before drafting prose so no point is lost.
-- **Reviewer overreach:** Separate the valid underlying concern from the excessive requested experiment.
-- **Wrong reviewer claim:** Correct the record calmly and cite the manuscript location or new clarification.
-- **Conflicting reviewer demands:** Explain the tradeoff to the editor and show a consistent decision.
-- **No manuscript change:** Justify why no change is needed and make sure the decision is not merely defensive.
+- **Reviewer overreach:** separate the valid underlying concern from the excessive requested experiment.
+- **Factual reviewer error:** correct calmly with exact manuscript location or new clarification.
+- **Conflicting demands:** explain the tradeoff to the editor and show a consistent resolution.
+- **No manuscript change:** justify clearly and verify the refusal is evidence-based, not defensive.
 
 ## Anti-patterns
 
-- Skipping hard reviewer sub-points.
-- Writing "done" without saying what changed or where.
-- Answering with irritation, sarcasm, or claims about reviewer competence.
-- Overpromising analyses, experiments, or claims that were not performed.
-- Letting the response letter become less organized than the reviews.
-- Treating every request as mandatory when claim narrowing would solve the problem.
+- Skipping hard sub-points; writing "done" without stating what changed and where.
+- Sarcasm, irritation, or questioning reviewer competence.
+- Overpromising unperformed work; treating every request as mandatory when claim narrowing suffices; disorganized letters harder to follow than the reviews.
 
 ## Diagnostic questions
 
-- Is every numbered point answered?
-- Does each accepted comment include a manuscript location?
-- Are new experiments, new analyses, clarifications, and text edits distinguished?
-- Does disagreement include evidence, constraint, and a bounded alternative?
-- Were misunderstandings inspected for a useful clarification, and is any non-change explained?
-- Can the editor see the major revision package in the opening summary?
-- Are unresolved issues explicitly named rather than hidden?
+- Is every point/sub-point answered with exact locations for all accepted edits?
+- Are new experiments, analyses, clarifications, and text edits clearly distinguished?
+- Does every disagreement state evidence, constraints, and a bounded alternative?
+- Were misunderstandings checked for manuscript clarity, with any non-change justified?
+- Does the opening summary map major changes and name unresolved issues explicitly?
 
-## Output patterns / mini-templates
+## Mini-templates
 
-**Opening summary**
-
+**Opening summary:**
 ```text
-We thank the editor and reviewers for their constructive feedback. In the revised manuscript, we have [major change 1], [major change 2], and [major change 3]. We also clarified [topic] and narrowed [claim] to match the available evidence.
+We thank the editor and reviewers for their feedback. In the revision, we [major change 1], [major change 2], and [major change 3], clarified [topic], and narrowed [claim] to match available evidence.
 ```
 
-**Accepted change**
+**Accepted change:** `Reviewer: [comment] | Response: We agree and revised [section/line] to [specific change], clarifying [reason].`
 
-```text
-Reviewer comment: [quoted or paraphrased comment]
+**Respectful disagreement:** `Reviewer: [comment] | Response: We appreciate the concern. We did not perform [work] because [evidence/constraint/scope]. To address the underlying issue, we revised [location] to [claim limit/limitation/clarification].`
 
-Response: We agree and have revised [section/location] to [specific change]. This change clarifies [reason].
-```
+**Reviewer misunderstanding** *(only when an edit was actually made; else cite existing context)*: `Response: Our original wording was unclear; we revised [location] to state [clarification] and distinguish [A] from [B].`
 
-**Respectful disagreement**
+**Response map row:** `Comment: [#/label] | Concern: [summary] | Type: [change/clarification/analysis/claim limit/disagreement/editor note] | Change/rationale: [details] | Location: [section/line/fig]`
 
-```text
-Reviewer comment: [comment]
+**Examples:**
+- *"We did not add a new animal cohort; we narrowed the claim to the measured cellular response and noted organism-level validation as future work."*
+- *"R1 wanted mechanistic detail while R2 wanted a shorter Discussion; we added two mechanistic sentences and cut a speculative paragraph."*
 
-Response: We appreciate the concern. We have not performed [requested work] because [evidence/constraint/scope reason]. To address the underlying issue, we revised [location] to [claim limit, limitation, or clarification].
-```
-
-**Reviewer misunderstanding**
-
-Use this wording only when a useful manuscript clarification was actually made. Otherwise explain the existing context and justified non-change.
-
-```text
-Response: This comment showed that our original wording was unclear. We revised [location] to state [clarification] and now distinguish [A] from [B].
-```
-
-**Response map row**
-
-```text
-Reviewer/comment: [number and short label]
-Original concern: [quoted or paraphrased concern]
-Response type: [change/clarification/analysis/claim limit/disagreement/editor note]
-Manuscript change: [what changed or why no change was made]
-Location: [section/page/line/table/figure]
-```
-
-## Examples
-
-- "We did not add a new animal cohort. Instead, we narrowed the claim from organism-level efficacy to the measured cellular response and added a limitation explaining that organism-level validation remains future work."
-- "Reviewer 1 requested more mechanistic detail, while Reviewer 2 asked us to shorten the discussion. We added two sentences that specify the mechanism and removed a speculative paragraph so the section is clearer but not longer."
-
-## When not to apply this
-
-Do not use this playbook for writing the peer review itself. Use it when the user is the author responding to reviews or preparing a revision package.
+**Not for:** writing peer reviews (use `peer-reviewing.md`).

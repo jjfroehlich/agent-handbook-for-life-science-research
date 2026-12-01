@@ -6,15 +6,15 @@
 
 # Rejection, transfer and published reviews
 
-Start with the editor’s reasons for rejection and discuss them with coauthors. If the paper does not suit the journal’s audience, another destination may be appropriate. If the main conclusion lacks support, address that problem before submitting elsewhere.
+Almost every strong paper gets rejected at least once. Give yourself a day to let the sting wear off, then look closely at *why* the editor turned it down and talk it over with your coauthors. If it’s simply a mismatch with the journal’s readership, moving on to a better-fitting venue is usually the smartest move. If the reviewers caught a real gap in the evidence, fix that gap before sending the paper anywhere else.
 
 <a id="resubmission-decision"></a>
 
 ## Understanding the rejection
 
-Read the decision letter alongside the reports. Identify the concerns the editor considers decisive: the journal’s audience, the contribution, a weakness in the evidence, or some combination. Reviewers can disagree, and the editor may give one concern more weight than several favorable assessments. [[1]](#ref-resubmission-editors2019).
+Read the editor’s letter right beside the reviewer reports to see which concerns actually drove the decision—was it audience fit, perceived advance, a hole in the data, or a mix? Reviewers often disagree, and an editor will sometimes weight one fatal flaw over two glowing reviews [[1]](#ref-resubmission-editors2019).
 
-Discuss the next step with your coauthors before writing to the journal. Separate work that would improve the paper wherever it is submitted from work intended to meet this journal’s expectations. Consider the time required, available resources and whether the revised contribution would justify another attempt there. Agree on an alternative destination as well. [[2]](#ref-resubmission-gosling2022).
+Talk through your options with your coauthors before emailing anyone. Separate changes that genuinely strengthen the paper *anywhere* from extras aimed only at this one journal, and weigh the time and benchwork involved against simply submitting to your next-choice venue [[2]](#ref-resubmission-gosling2022).
 
 <a id="resubmission-routes"></a>**Choosing the next route**
 
@@ -31,45 +31,45 @@ Discuss the next step with your coauthors before writing to the journal. Separat
 </thead>
 <tbody>
 <tr>
-<td>The contribution does not suit the journal’s audience or selection criteria.</td>
-<td>Reassess the destination. Appeal only if you can identify a consequential misunderstanding of the contribution.</td>
+<td>The paper doesn’t fit the journal’s audience or editorial bar.</td>
+<td>Move to a better-fitting journal. Only appeal if the editor clearly misunderstood the core contribution.</td>
 </tr>
 <tr>
-<td>A central claim lacks evidence.</td>
-<td>Decide whether to obtain that evidence, narrow the claim or substantially rework the paper before submitting again.</td>
+<td>A central claim lacks support.</td>
+<td>Either collect the missing evidence, narrow the claim, or rework the paper before submitting again.</td>
 </tr>
 <tr>
-<td>A factual error appears to determine the rejection.</td>
-<td>Check the appeal policy and show how correcting the error changes the assessment.</td>
+<td>A clear factual error drove the rejection.</td>
+<td>Check the journal’s appeal rules and show how correcting the error changes the assessment.</td>
 </tr>
 <tr>
-<td>The editor explicitly invites a substantially revised new submission.</td>
-<td>Clarify the expected changes, assess whether they are feasible and follow the specified resubmission route.</td>
+<td>The editor invites a substantially revised new submission (“reject and resubmit”).</td>
+<td>Clarify what changes are expected, check whether they’re feasible, and follow the specified resubmission route.</td>
 </tr>
 </tbody>
 </table>
 
-A rejection with an invitation to submit new work differs from a revision request: the journal may want to reconsider the project only after substantial changes. If the wording leaves this unclear, ask whether the proposed work would make a new submission appropriate and which concern it must resolve. Briefly describe the work rather than asking whether there is any chance of acceptance. [[3]](#ref-resubmission-chat2021); [[4]](#ref-resubmission-wilke2017).
+A “reject with invitation to resubmit” is not a routine revision—it usually means the journal will only look again after major new work. If the letter is vague, send a short note describing the specific work you plan to do and asking whether that would address the decisive concern, rather than asking broadly whether you “have a chance” [[3]](#ref-resubmission-chat2021); [[4]](#ref-resubmission-wilke2017).
 
 <a id="resubmission-appeal"></a>
 
 ## Decide whether to appeal
 
-An appeal is most useful when you can show why the reasoning behind the rejection should change. Correcting an incidental error is unlikely to help if another unresolved concern still justifies rejection. A successful appeal may lead to further revision or review. [[4]](#ref-resubmission-wilke2017); [[1]](#ref-resubmission-editors2019).
+Appeals work best when you can show clearly why the reasoning behind the rejection doesn’t hold up. Pointing out a minor typo or side misunderstanding won’t move the needle if another major concern still stands—and remember that even a successful appeal usually leads to another round of revision or review, not instant acceptance [[4]](#ref-resubmission-wilke2017).
 
-Check the journal’s permitted grounds, deadline, recipient and required documents. In the PLOS One process consulted for this chapter, an appeal must be written and sent through the stated route with the appeal form. A significant factual error or documented competing interest is considered only when correcting it would change the decision. Informal appeals are not accepted; while an appeal is active, the manuscript remains under consideration and must not be submitted elsewhere. Other journals may use different procedures. Recheck the applicable instructions before acting. [[5]](#ref-resubmission-plosprocess).
+Before writing, check the journal’s actual appeal rules: permitted grounds, deadlines, who receives it, and whether a formal form is required. For example, *PLOS One* requires a formal written appeal through its designated route, considers factual errors or competing interests only when they would change the decision, and keeps the manuscript under consideration (meaning you cannot submit elsewhere) while the appeal is open [[5]](#ref-resubmission-plosprocess). Policies vary widely across publishers, so always check the current instructions.
 
 <a id="resubmission-letter"></a>
 
 ### Explain the decisive issue
 
-Open with the manuscript title or identifier and the request for reconsideration. State the editor’s decisive concern, then explain the error or new information with precise manuscript locations. Where several concerns determined the decision, address each; do not select only the easiest criticism. Supply a point-by-point response if the journal requires one. [[4]](#ref-resubmission-wilke2017).
+Start your appeal with the manuscript title, ID, and a clear request for reconsideration. Restate the editor’s decisive concern accurately, then show the factual error or new evidence with exact manuscript locations. If two or three major concerns drove the rejection, address *all* of them rather than cherry-picking the easiest one, and attach a point-by-point response if the journal asks for it [[4]](#ref-resubmission-wilke2017).
 
-New results may change an editor’s assessment if they resolve the reason for rejection. State what the completed experiments show and identify any work still proposed. If the concern is relevance to the journal, explain what its readers would learn that the editor’s assessment overlooked. [[1]](#ref-resubmission-editors2019).
+If new experiments resolve the reason for rejection, state plainly what’s already completed versus what’s still planned. If the rejection was about scope or broad interest, explain specifically what the journal’s readers would gain that the initial assessment missed [[1]](#ref-resubmission-editors2019).
 
 <a id="resubmission-appeal-example"></a>**Example: appealing a factual misunderstanding**
 
-In the fictional Brake study, inspired by Tang and colleagues (2024) [[6]](#ref-resubmission-tang2024), disrupting translation leaves the RNA-derived DNA product intact but removes growth arrest and phage restriction. Separate expression of the Brake protein restores both effects. Suppose the editor rejects the paper on the mistaken premise that the translation-disrupting change also prevented DNA production, so the protein’s contribution could not be distinguished from the DNA’s. The appeal can point to the control already present in Figure 3A.
+In the Brake study (inspired by Tang and colleagues, 2024 [[6]](#ref-resubmission-tang2024)), blocking translation leaves the RNA-derived DNA intact while abolishing growth arrest and phage restriction, and expressing the protein separately restores both. Suppose an editor rejects the paper under the mistaken impression that blocking translation also wiped out DNA production. The appeal points straight to the existing control in Figure 3A.
 
 Dear Editor,
 
@@ -81,57 +81,53 @@ These results distinguish the protein’s contribution from DNA production and a
 
 Thank you for considering our appeal.
 
-If the editor had also rejected the paper for insufficient novelty, the appeal would need to address that judgment too.
+Of course, if the editor had also rejected the paper for insufficient breadth or novelty, the appeal would have to answer that concern too.
 
 <a id="resubmission-permission"></a>
 
 ### Resubmitting to the same journal
 
-If the reports raise a possible conflict of interest or inappropriate conduct, describe the specific evidence through the journal’s complaints or appeal procedure. Explain separately whether it affects the scientific decision. PLOS One, for example, asks authors to raise concerns about correspondence with journal staff and sets explicit grounds for an appeal. [[5]](#ref-resubmission-plosprocess).
+If you spot a real conflict of interest or inappropriate reviewer conduct, report the specific facts through the journal’s complaints or appeal channel—separating the conduct issue from the scientific merit of the decision [[5]](#ref-resubmission-plosprocess).
 
-A substantially revised manuscript may be eligible for a fresh submission to the same journal, but check its rules or obtain the editor’s agreement first. Disclose the previous submission and explain the changes. Wilke advocates this route as an alternative to appeal; its suitability depends on the journal and the extent of revision. [[4]](#ref-resubmission-wilke2017).
+Sometimes, after a major overhaul, a fresh submission to the same journal makes more sense than a formal appeal—Wilke recommends this route when the paper has changed substantially—but check the journal’s policy or get the editor’s okay first, and disclose the prior submission openly [[4]](#ref-resubmission-wilke2017).
 
-If you abandon a pending appeal, notify the journal and resolve its status before submitting elsewhere. After a final rejection, return to the scientific concerns and the next journal’s criteria with your coauthors. Keep an appeal and a transfer or new submission as separate routes; do not pursue them at the same time. [[5]](#ref-resubmission-plosprocess); [[7]](#ref-resubmission-naturetransfer); [[2]](#ref-resubmission-gosling2022).
+Never run an appeal and a transfer or new submission in parallel. If you decide to drop an appeal, withdraw it cleanly with the journal before submitting anywhere else [[7]](#ref-resubmission-naturetransfer).
 
 <a id="resubmission-transfer"></a>
 
 ## Transfer or submit elsewhere
 
-A transfer offer is worth considering alongside other suitable journals. Check the destination’s audience, publication criteria, article type, charges and licensing arrangements using the approach in [Choosing a journal and submitting a paper](01-choosing-a-journal-and-submitting-a-paper.md#submission-chapter). Agree the choice with your coauthors. [[2]](#ref-resubmission-gosling2022).
+When a publisher offers a manuscript transfer, treat it as one option alongside the rest of your shortlist—not an automatic default. Check the receiving journal’s readership, bar, article types, fees, and license just as you would for any fresh submission (see [Choosing a journal and submitting a paper](01-choosing-a-journal-and-submitting-a-paper.md#submission-chapter)), and agree on the choice with your coauthors [[2]](#ref-resubmission-gosling2022).
 
-Find out whether the offer is an automated suggestion, a recommendation from the original editor, or follows consultation with the receiving editor. Nature Portfolio describes all three; the receiving journal makes its own editorial decision, and authors choose whether to transfer. [[7]](#ref-resubmission-naturetransfer).
+Find out what kind of offer you actually received. At Nature Portfolio, for instance, a transfer offer can be an automated suggestion, a recommendation from the original editor, or the result of direct consultation with the receiving editor—and in every case the receiving journal makes its own decision [[7]](#ref-resubmission-naturetransfer).
 
-Check which files and correspondence will transfer, including earlier versions, and remove confidential material you do not want to send. The Nature Portfolio guide consulted for this chapter permits file changes during transfer. It also prohibits an appeal while the paper is being transferred for consideration elsewhere. Check the receiving journal’s applicable instructions before proceeding. [[7]](#ref-resubmission-naturetransfer).
+Before transferring, check which files and letters travel along, strip out anything confidential you don’t want forwarded, and verify whether you can update the manuscript during transfer (many publishers allow it, while forbidding simultaneous appeals). Don’t assume that clicking a transfer link finishes submission, carries over a preprint opt-in, or guarantees the receiving editor won’t invite new reviewers—check each step explicitly [[7]](#ref-resubmission-naturetransfer).
 
-Inspect the actual stages of the transfer route. Viewing or selecting a suggested destination need not complete transfer or formal submission. Check any new preprint-deposition choice, which may not inherit an earlier opt-in, and do not assume that all reports, identities or received dates carry forward unchanged. The receiving journal may seek new reviewers. These are destination-specific process questions to verify, not assurances supplied by a transfer link. [[7]](#ref-resubmission-naturetransfer).
-
-Review transfer follows the journals’ agreements about confidentiality and identity. Do not forward an editor’s confidential material or reveal a reviewer on the assumption that permission to use the report also permits disclosure. COPE advises journals and reviewers to establish what can be shared in a transfer. [[8]](#ref-resubmission-cope2017).
+Keep confidentiality intact when reviews are shared across journals: never forward an editor’s private correspondence or reveal a reviewer’s name unless the journal’s transfer rules explicitly authorize it [[8]](#ref-resubmission-cope2017).
 
 <a id="resubmission-package"></a>
 
 ### Prepare the next submission
 
-Correct known errors and unsupported claims in the next version. For a new submission, address valid criticisms and decide whether requests for a broader study are necessary for the new destination. If a claim depends on missing evidence, obtain it or revise the claim throughout the paper. [[2]](#ref-resubmission-gosling2022).
+Don’t blindly upload an unchanged draft to the next journal—fix real errors and unsupported claims first. Even if you’re moving to a more specialized venue where a broad “extra project” request no longer applies, valid technical criticisms will almost certainly come up again with new reviewers [[2]](#ref-resubmission-gosling2022).
 
-Some transfer routes allow a plan for outstanding work. Nature Portfolio advises distinguishing completed changes from proposed work and explaining the effort required. Establish the receiving journal’s interest before undertaking substantial destination-specific work. [[7]](#ref-resubmission-naturetransfer). Detailed response planning is covered in [Responding to peer review](03-responding-to-peer-review.md#pilot).
-
-Update the cover letter and replace obsolete files. With an ordinary submission, previous reports may not reach the receiving editor automatically; follow its instructions on submission history and earlier correspondence. For transfers, check that the intended response and revised files accompany the manuscript. [[7]](#ref-resubmission-naturetransfer); [[2]](#ref-resubmission-gosling2022).
+Some transfer portals let you include a brief revision plan for work you haven’t done yet; separate completed changes from proposed work clearly, and confirm the receiving editor’s interest before spending months on journal-specific experiments [[7]](#ref-resubmission-naturetransfer) (see [Responding to peer review](03-responding-to-peer-review.md#pilot) for response planning). Always write a fresh cover letter tailored to the new journal, swap out old files, and check the journal’s policy on sharing prior review reports.
 
 <a id="resubmission-history"></a>
 
 ## Read and publish review histories
 
-Published reviews can show how a paper’s evidence and interpretation were challenged and revised. Begin with the final article, then follow an important concern through the report, the authors’ response and the corresponding change. Note the dates, manuscript versions and journals involved. A report written for an earlier version may criticize a claim that no longer appears in the paper; a request from one journal may reflect its particular expectations. [[9]](#ref-resubmission-cheeseman2018).
+Published peer-review histories are a goldmine for seeing how a paper’s claims were stress-tested and tightened. Start with the published article, then trace a key question back through the reviewer report, the authors’ reply, and the final text—keeping an eye on dates and versions, since a sharp critique from Round 1 may target a claim that was already fixed or cut before publication [[9]](#ref-resubmission-cheeseman2018).
 
 <a id="resubmission-reading"></a>
 
 ### Follow the concern into the paper
 
-For each concern that matters to your reading, identify what the reviewer questioned and how the authors answered. Did they add evidence, correct an analysis, explain an existing control, narrow a claim or leave the point unresolved? Check the final paper rather than relying on the response’s description of the change. If the corresponding manuscript version is unavailable, you may be able to assess the final claim without reconstructing exactly what the reviewer saw. [[9]](#ref-resubmission-cheeseman2018).
+For any issue you care about, trace what the reviewer asked and what actually changed: did the authors add data, fix an analysis, clarify an existing control, narrow a claim, or leave it open? Always check the final paper itself rather than taking the response letter’s summary at face value [[9]](#ref-resubmission-cheeseman2018).
 
 <a id="resubmission-history-example"></a>**Example: following a corrected claim**
 
-In this Brake example, the recorded experiment measured growth arrest; recovery was not tested.
+In this Brake exchange, the experiment measured growth arrest without testing recovery.
 
 - *The growth trajectories in Figure 4B do not establish survival. Did the arrested cells resume growth after infection?*
 
@@ -141,33 +137,31 @@ We did not measure recovery after infection. We have removed the survival claim 
 
 Infected cells stopped growing during observation; whether they subsequently recovered was not tested.
 
-The claim is corrected; recovery remains untested.
+Checking the published text confirms the survival claim is gone and recovery is clearly marked as untested.
 
-When using published correspondence to learn about reviewing, examine how the reviewer explains a problem and whether the response resolves it in the manuscript. The number of review rounds and the severity of the language do not tell you whether a criticism was justified or a repair adequate. [[10]](#ref-resubmission-plostoolbox); [[9]](#ref-resubmission-cheeseman2018).
+If you’re reading published reviews to become a better reviewer yourself, look at *how* a comment pinpoints a gap and whether the reply actually fixes it in the manuscript—the number of rounds or how tough the tone sounds tells you very little on its own [[10]](#ref-resubmission-plostoolbox).
 
 <a id="resubmission-consent"></a>
 
 ### Check what becomes public
 
-“Open review” can describe different arrangements. Reports may be published without reviewer names; a signed report may be visible to authors without being publicly available. Review transfer and post-publication commenting are further, separate practices. Check the journal’s model rather than inferring these choices from the label. [[10]](#ref-resubmission-plostoolbox).
+“Open review” means completely different things at different journals. Some publish anonymous reports, some show signed reports only to authors, and others publish full decision letters and attachments. Never guess from the label—check the journal’s actual policy [[10]](#ref-resubmission-plostoolbox).
 
-Before agreeing to publish a review history, inspect what it includes and who can consent to publication. In the PLOS One process consulted for this chapter, authors can opt into publication of decision letters, reports, responses and attachments; names appear when reviewers have signed their reports, and ethical considerations can limit publication. Recheck the journal’s model and permissions for the history you intend to publish. [[5]](#ref-resubmission-plosprocess).
+Before opting to publish a review history, check what’s included and whose consent is needed. At *PLOS One*, for instance, authors can opt in to publish decision letters, reports, replies, and attachments, with reviewer names shown only when reviewers chose to sign (subject to ethical limits) [[5]](#ref-resubmission-plosprocess). If reports originated at an earlier journal, verify who can authorize publishing them and keep confidential correspondence private until permissions are clear. When quoting or teaching from an already published review, check its license and cite the exact report and version [[8]](#ref-resubmission-cope2017); [[9]](#ref-resubmission-cheeseman2018).
 
-If earlier reports came from another journal, ask how their publication is authorized and how the original context will be identified. Keep confidential correspondence private until the applicable permissions are clear. For teaching or quoting from an already published report, check its stated license and cite the particular report and version. [[8]](#ref-resubmission-cope2017); [[9]](#ref-resubmission-cheeseman2018).
-
-Consider what transparency would help and whom it could expose. Published reports can provide learning examples and context that the final article omits, but those proposed benefits do not establish better review quality or protect a junior reviewer from retaliation. Secondary studies summarized in the toolbox report mixed outcomes. Signing and publication therefore remain separate, context-sensitive choices; a general preference for openness need not settle every case. Preparing a history also takes work, and a practitioner’s estimate is not a universal cost or obligation to pay. [[10]](#ref-resubmission-plostoolbox); [[9]](#ref-resubmission-cheeseman2018).
+Weigh transparency realistically. Published histories offer valuable context and teaching material, yet empirical studies show mixed evidence on whether open review improves review quality—and signing reports can expose junior reviewers to real career or retaliation risk [[10]](#ref-resubmission-plostoolbox). Treat signing and publishing reports as separate, context-dependent choices rather than a blanket rule.
 
 <a id="resubmission-checklist"></a>**Before taking the next step**
 
-- Coauthors agree on the route and the work required before proceeding.
+- Coauthors agree on the next route—appeal, transfer, or new submission—and the work it takes.
 
-- An appeal addresses a decision-relevant issue and meets the journal’s instructions.
+- Any appeal targets a decisive issue and follows the journal’s formal instructions.
 
-- The paper is no longer under consideration elsewhere when the next submission begins.
+- The manuscript is cleanly withdrawn or declined before starting a new submission elsewhere.
 
-- The next package addresses valid criticisms and contains the intended files and correspondence.
+- The next submission fixes valid criticisms, updates the cover letter, and includes the right files.
 
-- Any shared or published reviews follow the relevant permissions and identify their manuscript context.
+- Any shared or published review history respects permissions, confidentiality, and version context.
 
 <a id="resubmission-references"></a>
 

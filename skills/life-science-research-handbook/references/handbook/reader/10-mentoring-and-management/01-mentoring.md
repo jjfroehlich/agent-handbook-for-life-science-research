@@ -6,115 +6,117 @@
 
 # Mentoring
 
-Discuss what the researcher wants to learn and what support the mentor can provide. A short mentoring agreement can record those expectations and give both people something to revisit as the work and the researcher’s needs change [[6]](#ref-mentoring-masterskreeger2017).
+Good mentoring rarely happens by accident. Most friction between a mentor and a trainee starts with unspoken assumptions—how fast drafts come back, how much independence is expected, or what happens when an experiment stalls. A candid conversation early on, captured in a short mentoring agreement, gives both of you something concrete to come back to as the project and the trainee’s needs evolve [[6]](#ref-mentoring-masterskreeger2017).
 
 <a id="mentoring-agreement"></a>
 
 ## Agreeing expectations
 
-Prepare separately before the first substantial conversation or when revisiting the arrangement. The researcher identifies current work, decisions they want help with, capabilities they want to develop and circumstances that affect what they can undertake. The mentor identifies what support they can reliably provide, where another person is better placed to help and which constraints are fixed. Begin with the researcher’s account, then compare it with the mentor’s expectations. Preparing independently gives both people a chance to identify priorities before either adopts the other’s view [[7]](#ref-mentoring-vincent2015).
+Before your first real expectations talk—or whenever you’re revisiting the arrangement—it helps if both of you prepare separately. The trainee jots down what they’re working on, which decisions they want help with, which skills they want to build, and any practical limits on their time. The mentor notes what support they can reliably offer, where someone else is a better fit, and which constraints can’t move. When you meet, let the trainee go first. Preparing on your own keeps either person from quietly adopting the other’s agenda before saying what they actually need [[7]](#ref-mentoring-vincent2015).
 
-Record the decisions in language that both people can use. A concise agreement might cover:
+Write down what you agree on in plain language you’ll both actually use. A short agreement usually covers:
 
-- **Purpose:** Which research decisions and development goals should this relationship support now? What lies outside its scope?
+- **Purpose:** Which research decisions and growth goals does this relationship support right now, and what falls outside it?
 
-- **Contact:** Which meetings are protected? What belongs in a meeting, a short message or a written draft? What counts as urgent?
+- **Contact:** Which meetings are protected? What belongs in a meeting versus a quick message or a written draft, and what actually counts as urgent?
 
-- **Preparation:** What should the researcher send or decide before a meeting? What will the mentor read, check or arrange?
+- **Preparation:** What will the trainee send or think through beforehand? What will the mentor read, check, or set up?
 
-- **Decisions:** Which choices can the researcher make independently? Which require discussion because of cost, safety, ethics, shared resources or project commitments?
+- **Decisions:** Which calls can the trainee make on their own, and which ones need a check-in because of cost, safety, ethics, shared equipment, or group commitments?
 
-- **Feedback:** How will each person ask for feedback on work, reasoning and the relationship? How quickly can each realistically respond?
+- **Feedback:** How will each of you ask for feedback on the science, the workflow, and the relationship itself? What’s a realistic turnaround time?
 
-- **Boundaries:** What working-time, privacy and leave expectations apply? Which matters should go to a programme, manager, committee or specialist service?
+- **Boundaries:** What working-hour, privacy, and leave norms apply? Which issues belong with a program, manager, committee, or specialist office instead?
 
-- **Development:** Which capability or opportunity will be developed next, and how will practice and feedback occur?
+- **Development:** What skill or experience comes next, and how will practice and feedback happen?
 
-- **Review:** When will the agreement be revisited, and what event should trigger an earlier conversation?
+- **Review:** When will you revisit this agreement, and what would trigger an earlier check-in?
 
-Choose a meeting interval that fits the current work and test whether it produces useful decisions. A weekly meeting that repeatedly ends without a choice, action or feedback is not automatically better than a less frequent meeting with good preparation. Conversely, a new method, a difficult transition or a stalled project may justify temporarily closer contact. Early-career researchers surveyed in a 2026 preprint placed high value on useful regular meetings, open communication, boundaries and participation in decisions; the study does not imply one schedule for every relationship [[5]](#ref-mentoring-martinezgoni2026).
+Pick a meeting rhythm that matches the work in front of you, and check whether those meetings actually produce decisions. A weekly check-in that drags on without a decision, action, or clear feedback isn’t automatically better than a biweekly meeting where both people show up prepared. On the other hand, learning a new method, navigating a transition, or untangling a stalled project often justifies tighter contact for a while. Early-career researchers surveyed in a 2026 preprint consistently valued useful regular meetings, open communication, clear boundaries, and a voice in decisions—though no single schedule fits every pair [[5]](#ref-mentoring-martinezgoni2026).
 
-Do not require disclosure of private circumstances. A researcher can state the work consequence—“I cannot attend before 10:00 for the next six weeks” or “I need to change the travel plan”—without explaining a diagnosis, family matter or other personal detail. The mentor should explain which constraints can be changed, which require another office and how to reach that office.
+Nobody should have to disclose private medical or family details just to negotiate workable hours. A trainee can simply name the work constraint—“I can’t make meetings before 10:00 for the next six weeks” or “I need to adjust the travel plan”—without explaining why. The mentor’s job is to be clear about which adjustments they can make directly, which ones require another office, and how to reach that office.
 
-Keep individual supervision and development in this agreement. Put practices shared across the group in the [lab manual](02-lab-manuals-and-shared-expectations.md#manuals-chapter), and keep safety, employment, data and programme requirements in their authoritative records.
+This agreement is for individual supervision and growth. Group-wide norms belong in the [lab manual](02-lab-manuals-and-shared-expectations.md#manuals-chapter), while safety, employment, data, and degree requirements live in their official institutional records.
 
 <a id="mentoring-judgment"></a>
 
 ## Use meetings to develop judgment
 
-Bring the material needed for one or two consequential questions. A useful agenda says what has changed, what decision is needed and what the researcher currently recommends. Attach a figure, short rationale or draft when the evidence itself matters; routine status can be brief so the meeting has time for the decision.
+A mentoring meeting works best when it centers on one or two real decisions rather than a blow-by-blow status report. A quick written agenda—what changed, what needs deciding, and what the trainee currently recommends—keeps routine updates brief and leaves room for the hard part. If the evidence itself is the crux, sending a figure, short rationale, or draft ahead of time saves twenty minutes of catching up.
 
-When the researcher can frame a next step, ask them to explain what its possible results would tell them before supplying your own answer. If they cannot yet choose one, work through an example and find out what is missing. They may need help interpreting a control, training in the method or a decision about access that only you can make. Asking them to be more independent will not resolve a decision they lack the knowledge or authority to make.
+When a trainee is ready to propose a next step, ask them what each possible outcome would tell them before you jump in with your own answer. If they’re stuck, work through an example together to see what’s actually missing. Sometimes they need help reading a control, hands-on training in a technique, or an access decision only you can make. Telling someone to “be more independent” never fixes a gap in knowledge or authority.
 
-Give a novice a task on which they can practise without putting irreplaceable material or a major project commitment at risk. Arrange a demonstration of the technique and its common failure modes, beginning with a task whose expected behavior is already known. First establish who can competently demonstrate this workflow: a mentor’s available time and access to documentation do not establish that expertise. If neither the mentor nor an available colleague has the required capability, identify the support gap before promising a demonstration. As performance becomes reliable, shorten the instructions and move responsibility for planning, execution and interpretation to the researcher [[4]](#ref-mentoring-lukeman2013). When choosing a research problem together, consider whether it interests the researcher, whether it is feasible with the available expertise and what they would learn by pursuing it [[2]](#ref-mentoring-alon2009).
+For a brand-new technique, start with a low-stakes task where the expected result is already known—not irreplaceable samples or a make-or-break deadline. Before promising a demonstration, check who can genuinely teach the workflow well; having free time or a PDF protocol isn’t the same as knowing a method’s failure modes. If neither you nor anyone in the lab has that expertise, name the gap up front instead of winging it. Once the trainee runs the basics reliably, you can step back from step-by-step instructions and hand over planning, execution, and first-pass interpretation [[4]](#ref-mentoring-lukeman2013). When you’re picking a research problem together, weigh three things: whether it genuinely interests the trainee, whether the group has the expertise to pull it off, and what they’ll learn by tackling it [[2]](#ref-mentoring-alon2009).
 
 <a id="mentoring-judgment-example"></a>**Example: mentor a decision without taking it over**
 
-In this fictional example, Aruna is a second-year doctoral researcher studying a signaling reporter in cultured cells. She can run the established assay and controls reproducibly and can plan and document a complete run without supervision. Two later pilot runs after a perturbation show different reporter timing. The second also has lower viability and uses a new reagent lot. There is time for one more run this week: either a limited diagnostic comparison or the first large downstream assay.
+Aruna is a second-year PhD student studying a signaling reporter in cultured cells. She runs the core assay and controls reliably and can plan and document a full run on her own. Two recent pilot runs after a perturbation showed different reporter timing, and the second run also had lower cell viability and used a new reagent lot. There’s only time for one run this week: either a quick diagnostic check or the first big downstream assay.
 
-Aruna’s mentor begins: “Which run would you do this week?”
+Her mentor opens with a question: “Which run would you do this week?”
 
-“Delay the downstream assay and compare the old and new lots in the same culture batch,” Aruna says. “I’ll use the established controls and record viability.”
+“I’d hold off on the downstream assay and compare the old and new lots side by side in the same culture batch,” Aruna says. “I’ll include the usual controls and track viability.”
 
-“What would that let you conclude?”
+“And what would that let you conclude?”
 
-“If the timing follows the lot and the controls and viability are acceptable, I’ll replace that lot and start the downstream assay next week. If it does not, or viability still differs, the comparison has not resolved the earlier inconsistency and I’ll bring back the options before the next run.”
+“If the timing tracks with the reagent lot and the controls and viability look good, I’ll swap out the bad lot and start the downstream assay next week. If it doesn’t—or if viability is still off—then the lot isn’t the whole story, and I’ll bring options back before we commit to another run.”
 
-The mentor asks what delaying the downstream assay costs. They agree to use this week’s run to check the reagent-lot explanation before committing to the larger assay. The mentor confirms access to the old lot and control material and offers to review Aruna’s one-paragraph rationale before she commits the material. Aruna owns the design, run and first interpretation. Their follow-up will examine the controls and viability before deciding whether to proceed.
+Her mentor asks what delaying the downstream assay will cost. They agree it’s worth spending this week to rule out the reagent lot before burning time and reagents on the big run. The mentor confirms she can access the old lot and control stocks and offers to glance over her one-paragraph rationale before she starts. Aruna owns the design, the run, and the first interpretation, and they’ll review the controls and viability together before moving ahead.
 
-If Aruna had never run the assay, the same handover would be premature. First check who has the expertise and availability to demonstrate this workflow; being Aruna’s mentor does not settle that question. Arrange a demonstration and observed practice with that person, then check that Aruna can recognize failed controls. If suitable help is unavailable, resolve that support gap rather than assume the demonstration can happen. If the choice could irreversibly consume rare material, the mentor should join the decision even after Aruna has mastered the technique. Match support to demonstrated capability for this task and the cost of error.
+If Aruna had never run the assay before, that same handover would be way too early. You’d first figure out who actually knows the workflow well enough to demo it (being her PI doesn’t automatically make it you), arrange observed practice, and make sure she can spot a failed control. If nobody around can teach it, solve that training gap before promising a walkthrough. And even after someone masters a technique, a call that could burn through rare or irreplaceable material still warrants a joint decision. Always match your level of support to two things: what the person has already shown they can do on this specific task, and how expensive a mistake would be.
 
-Peer and specialist mentors can provide day-to-day methods knowledge that the primary mentor lacks. Agree which training they will provide and recognize that contribution. A junior researcher should not become solely responsible for another person’s training. The primary mentor must check that the teacher has time and credit, and that the learner knows who will review their progress and help when the teacher cannot.
+Senior trainees and specialists often teach day-to-day methods far better than the PI can. Just make sure you explicitly agree on what they’re teaching and recognize that time—never quietly dump a newcomer’s entire training onto a junior lab member. As the primary mentor, it’s on you to verify that the teacher has the bandwidth and credit for the role, and that the learner knows who’s tracking their bigger-picture progress.
 
 <a id="mentoring-feedback"></a>
 
 ## Feedback
 
-Be clear about what needs to change. “The conclusion exceeds these controls” concerns scientific reasoning. “I need the figure two days before the meeting if you want line-by-line comments” concerns workflow. “I spoke for most of our last three meetings; I want you to present your recommendation first next time” concerns the mentoring relationship. Mixing these can turn a correctable issue into a judgment about the person.
+Feedback lands much better when you separate the science, the workflow, and the relationship. Saying *“The conclusion goes beyond what these controls support”* is about scientific reasoning. *“I need the figure two days before our meeting if you want line-by-line comments”* is about workflow. *“I talked for most of our last three meetings—next time I want to hear your recommendation first”* is about how you’re working together. When those three get tangled up, a fixable snag starts to feel like a verdict on the person.
 
-Point to the part of the work or the interaction that needs to change, explain the problem and agree what will happen differently next time. The researcher should also be able to say which support was useful, where advice conflicted or arrived too late and what they need next. Reciprocal feedback does not make the power relationship equal; it gives the senior person information they are responsible for acting on.
+When something needs to change, point to the specific piece of work or interaction, explain why it’s a problem, and agree on what you’ll both try differently next time. That street runs both ways: trainees need room to tell you which advice helped, where feedback clashed or showed up too late, and what they need next. Asking for reciprocal feedback doesn’t erase the power imbalance—it just gives the senior person the information they’re responsible for acting on.
 
-When the same problem recurs, compare it with the agreement. Ask whether the expectation was unclear, the promised support was unavailable, the capability was overestimated or circumstances changed. Revise the arrangement and set a review point. Serious credit appropriation, retaliation, blocked access to other advice, coercive disclosure or unsafe practice can require help beyond an ordinary feedback conversation; a serious act need not be repeated [[3]](#ref-mentoring-chopra2016). Use a committee, programme lead, manager, ombud or the institution’s current formal route according to its actual remit. Do not require the more vulnerable person to repair the relationship alone.
+If the same snag keeps coming back, pull out your mentoring agreement and look at what broke down. Was the expectation fuzzy? Did promised support fall through? Did we overestimate readiness, or did outside circumstances shift? Adjust the plan and set a date to check back in.
+
+Serious misconduct is a different category altogether. Credit theft, retaliation, blocking someone from seeking outside advice, forcing personal disclosures, or unsafe practices don’t need to happen twice before you escalate [[3]](#ref-mentoring-chopra2016). Depending on what your institution actually offers, bring in a thesis committee, program director, manager, ombuds office, or formal reporting channel—and never leave the person with less power to fix the situation on their own.
 
 <a id="mentoring-development"></a>
 
 ## Plan development beyond the immediate project
 
-Hold a broader planning conversation periodically and at transitions. Both people prepare independently; the researcher speaks first. Review recent work and discuss what they want to learn or explore next, including career questions that their current project will not answer. Identify opportunities to do that work, the support needed and any limits on time or access. Agree a small number of actions and dates so that development receives time alongside project tasks.
+Day-to-day troubleshooting easily swallows every meeting unless you carve out time to zoom out. Once or twice a year—and whenever a trainee hits a transition—hold a dedicated planning conversation. Both of you prepare beforehand, and the trainee speaks first. Look back at recent work, then talk about what they want to learn or explore next, including career questions their current project won’t answer. Map out concrete opportunities, the support they’ll need, and any real limits on time or access, then lock in a few specific actions and dates so development doesn’t lose out to the next bench deadline.
 
-Ask what the mentor or group should keep, change or stop, and give that feedback time before moving to the mentor’s assessment. An unclear writing handoff, a manuscript waiting in the PI’s queue and too much rotation-student mentoring need different changes. Clarify the handoff, provide review time or reduce the training assignment; record where the time will come from. Visible joint notes can retain both prepared views without requiring a particular paper form. Revisit a missed goal’s obstacles rather than automatically carrying it into the next plan [[7]](#ref-mentoring-vincent2015).
+Before giving your own assessment, ask what you or the group should keep doing, change, or stop. Give that conversation real space. A messy writing handoff, a manuscript sitting in the PI’s inbox for six weeks, and an overloaded rotation-student mentoring load each need a different fix—clarify the handoff, block review time, or lighten the training load, and be explicit about where the time will come from. Shared notes can capture both perspectives without forcing you into a rigid HR form. And when a goal from last time didn’t happen, look at what actually blocked it instead of blindly rolling it onto next year’s list [[7]](#ref-mentoring-vincent2015).
 
-Look for opportunities to practise the skill in real work. A researcher learning to write could draft part of a paper and discuss the revisions with a coauthor. Someone learning how publication decisions are made could join an editorial conversation or work through a review with an experienced colleague [[1]](#ref-mentoring-allis2017); [[8]](#ref-mentoring-chat2021). Obtain permission before involving a trainee in confidential communication, and agree their role.
+The best way to build a skill is inside real work. A trainee working on their writing can draft a section of a paper and walk through the edits with a coauthor. Someone curious about how publishing works can join a revision discussion or co-review a manuscript with an experienced colleague—just get the editor’s or collaborator’s permission first whenever confidentiality applies, and agree on the trainee’s role [[1]](#ref-mentoring-allis2017); [[8]](#ref-mentoring-chat2021).
 
-A useful plan names one near-term opportunity and what evidence will show learning. “Improve presentations” is difficult to act on. “Give the next 10-minute project update; rehearse once with the postdoc; ask two colleagues whether the decision and uncertainty were clear; review the recording with the mentor on 12 November” creates practice and feedback.
+Concrete plans beat vague wishes every time. *“Get better at talks”* sits on a page and goes nowhere. *“Give the next 10-minute project update, rehearse once with the postdoc, ask two labmates whether the main decision and caveats were clear, and review the recording with my mentor on 12 November”* actually creates practice and feedback.
 
-Career development may reveal options that the primary mentor does not know well. Use [exploring career options](../09-career-development/01-exploring-career-options.md#career-options-chapter) to compare paths, then identify someone who can supply current experience. The mentor’s responsibility is to support an informed choice, including when it differs from their own path.
+Sometimes a career conversation points toward paths the primary mentor doesn’t know firsthand. Start with [exploring career options](../09-career-development/01-exploring-career-options.md#career-options-chapter) to compare directions, then track down someone who actually works in that space. A mentor’s job is to help the trainee make an informed choice—even when that path looks nothing like the mentor’s own.
 
 <a id="mentoring-network"></a>
 
 ## Build a mentoring network
 
-One person rarely provides deep technical guidance, project authority, career knowledge, sponsorship and confidential perspective. List the roles the researcher needs now and where each can come from: primary supervisor, methods expert, collaborator, committee member, peer, career contact or institutional adviser.
+No single person can be your deep methods expert, project sponsor, career guide, and confidential sounding board all at once. It helps to map out the roles a researcher needs right now and where each one can realistically come from: a primary supervisor, a technical specialist, a collaborator, a committee member, a peer, a career contact, or an institutional adviser.
 
-The primary mentor should welcome complementary mentors, make introductions where useful and state that seeking other advice is expected. Multiple relationships can reduce dependence and make conflicting advice visible [[3]](#ref-mentoring-chopra2016). When advice conflicts, return to the decision: which adviser has relevant knowledge or authority, what assumptions differ and who ultimately owns the choice?
+As a primary mentor, make it unmistakably clear that seeking outside advice is normal and welcome—and make introductions where you can. Having more than one mentor lowers unhealthy dependence on a single PI and brings conflicting advice into the open [[3]](#ref-mentoring-chopra2016). When two mentors disagree, bring it back to the actual decision: who has the relevant expertise or authority here, what assumptions are driving the split, and who ultimately owns the call?
 
 <a id="mentoring-checklist"></a>**Review a mentoring relationship**
 
-- Both people can state the current purpose, boundaries and next review date.
+- We can both state what this mentoring relationship is for right now, where its boundaries sit, and when we’ll revisit it.
 
-- Meetings end with a decision, action or clearly named unresolved question.
+- Our meetings actually end with a decision, a next step, or a clearly named open question.
 
-- The researcher explains reasoning when ready; a novice receives enough teaching to frame a next step.
+- When the trainee is ready, they lay out their own reasoning first; when they’re new to a task, they get real teaching instead of vague calls to be independent.
 
-- Support matches capability for the particular task and the cost of error.
+- The level of oversight matches what they’ve shown on this specific task and how costly a mistake would be.
 
-- Feedback can travel in both directions without requiring private disclosure.
+- Feedback moves in both directions without anyone having to disclose private personal details.
 
-- The development plan includes real practice, feedback and a date, not only aspirations.
+- Our development plan names real practice, feedback, and a date—not just aspirations.
 
-- Other mentors cover needs that the primary relationship cannot meet.
+- Other mentors or contacts cover the technical, career, or confidential needs one person can’t meet alone.
 
-- Serious or repeated power, safety, credit or conduct problems have a route beyond the direct supervisor.
+- If a serious power, safety, credit, or conduct issue comes up, there’s a clear route outside the direct supervisor.
 
 <a id="mentoring-references"></a>
 

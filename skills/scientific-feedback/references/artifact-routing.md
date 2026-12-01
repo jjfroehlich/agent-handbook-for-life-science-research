@@ -32,6 +32,10 @@ Route the artifact to the fewest domain lenses that explain the main feedback ri
 - Audience-facing study proposals being reviewed across scientific question, evidence, feasibility, and communication: apply the research-strategy-and-project-design lens plus the relevant communication or writing lens.
 - Software implementation plans, computational analysis workflows, pipeline documentation, model-selection reports, requirements documents, requirements-to-code crosswalks, and completed-run diagnostics: use general technical, code, statistical, or data-analysis review. Do not route them here or to research strategy merely because the user asks what to do next.
 - Lab handbooks, mentoring compacts, feedback scripts, IDPs, conflict notes, and culture documents: apply the mentoring-management-and-lab-culture lens.
+- Preprints, preprint feedback, and open peer-review packages: apply publishing-and-peer-review alongside scientific-writing (and data-visualization-and-figures if figures or image panels are also under review).
+- AI-use disclosures or lab AI policies: apply mentoring-management-and-lab-culture (for lab norms and governance) paired with publishing-and-peer-review (for journal/reviewer disclosure boundaries) or research-strategy-and-project-design (when evaluating whether AI/ML fits the scientific question).
+- Thesis defense decks, viva prep, and qualifying-exam proposals: apply scientific-communication (delivery, Q&A, slides) paired with scientific-writing (thesis argument) or grant-writing (when converting a qualifying exam into a fellowship proposal).
+- Biological image integrity reviews spanning claims and panels: apply data-visualization-and-figures (duplication, repositioning, alteration, and splicing QC) paired with scientific-writing (methods/legend disclosure) or publishing-and-peer-review / mentoring-management-and-lab-culture (when handling suspected errors or corrections).
 
 ## Variants and edge cases
 

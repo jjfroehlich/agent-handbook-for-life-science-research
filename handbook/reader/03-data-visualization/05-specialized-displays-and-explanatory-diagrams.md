@@ -6,7 +6,7 @@
 
 # Specialized displays and explanatory diagrams
 
-Explain how to read the display. In a heatmap, label the quantity shown by color and explain how the rows and columns are ordered. In a pathway diagram, identify the molecules or processes and explain what the arrows mean.
+Specialized plots and schematics pack a lot of biology into a small space, which means they fail fast if readers aren’t told how to decode them. In a heatmap, people need to know what the color actually measures and how the rows and columns were ordered. In a pathway diagram, they need clear labels on the molecules or steps and an unambiguous key for every arrow style.
 
 <a id="specialist-data"></a>
 
@@ -16,11 +16,11 @@ Explain how to read the display. In a heatmap, label the quantity shown by color
 
 ### Heatmaps
 
-Use a heatmap to compare patterns across many genes, samples or conditions. Decide whether color should show abundance, a ratio to a reference or a standardized value. With row standardization, each gene is centered and scaled separately. The colors then show which samples have high or low values for that gene; they cannot tell readers which gene is more abundant. Name the quantity on the color key. [[1]](#ref-specialist-heatmaps2012); [[2]](#ref-specialist-ligraphs).
+Heatmaps earn their keep when you’re scanning for patterns across dozens of genes, samples, or conditions at once. Before you plot a single cell, decide whether color should show raw abundance, a ratio against a control, or a standardized score. When you row-standardize (z-score) each gene separately, the colors show which samples run high or low for *that* gene—they can’t tell a reader which gene is more abundant overall. Putting the exact quantity right on the color key prevents that misreading [[1]](#ref-specialist-heatmaps2012).
 
-Arrange rows and columns to expose the comparison. Keep time points in chronological order and doses in concentration order. Group samples by known conditions when those conditions are the focus; cluster them when the question is which samples have similar profiles. Apply the same order to accompanying annotations and related panels. A sample-group strip beside a heatmap can show whether an apparent cluster follows treatment, batch or another recorded characteristic. [[1]](#ref-specialist-heatmaps2012); [[2]](#ref-specialist-ligraphs).
+Row and column order often makes or breaks a heatmap. Time points belong in chronological order and doses in concentration order, never scrambled by clustering. For samples, grouping by known experimental conditions works best when those conditions are the story, whereas clustering makes sense when you want to see which samples naturally share similar profiles. Whatever order you pick, carry it over to every accompanying annotation strip and linked panel—a sample-group bar running beside a clustered heatmap immediately shows whether an eye-catching cluster tracks treatment, batch, or another recorded covariate [[2]](#ref-specialist-ligraphs).
 
-In hierarchical clustering, branches can rotate without changing their relationships, and neighboring rows on the page need not be close relatives in the tree. Retain the dendrogram when those relationships matter. State the transformation, distance measure and clustering method in the caption or Methods. [[1]](#ref-specialist-heatmaps2012).
+One quirk of hierarchical clustering catches people off guard: dendrogram branches can spin freely around their joints without changing the tree at all, so two rows sitting next to each other on the page aren’t necessarily close relatives. Whenever those tree relationships matter, keep the dendrogram visible, and document the data transformation, distance metric, and clustering method in the caption or Methods [[1]](#ref-specialist-heatmaps2012).
 
 <a id="specialist-heatmap-example"></a>**Ordering rows while preserving time**
 
@@ -28,15 +28,15 @@ In hierarchical clustering, branches can rotate without changing their relations
 
 The same six invented gene profiles in alphabetical order and grouped by the time of their maximum. Both heatmaps retain columns at 0, 1, 2 and 4 hours and an identical zero-to-three color scale.
 
-Equal column widths do not represent equal elapsed time here. Use a line plot with proportional time spacing when readers need to compare rates.
+Notice that equal column widths don’t reflect equal elapsed time here—there’s a two-hour jump between the last two columns. If readers need to compare rates of change, aligned line plots with proportional time axes work far better.
 
-Inspect the value distribution before fixing the color limits. A few extreme values can leave most cells nearly the same shade. A transformation may make differences among the less extreme values easier to see. Another option is to assign values above a chosen limit the same endpoint color; label the limit and make the extreme values available so readers can identify them. Use the [color-scale guidance](03-color-symbols-and-accessibility.md#color-scales) to choose a sequential or diverging palette. For close comparisons between a few profiles, aligned line plots are easier to read than small color differences. [[2]](#ref-specialist-ligraphs); [[1]](#ref-specialist-heatmaps2012).
+Always glance at the distribution of values before locking down color limits. A handful of extreme outliers can compress almost every other cell into the same flat shade. Transforming the values often opens up contrast across the bulk of the matrix, or you can cap the scale at a chosen limit so values beyond it share the endpoint color—just flag that saturation on the colorbar and keep the extreme values accessible. See the [color-scale guidance](03-color-symbols-and-accessibility.md#color-scales) for picking sequential versus diverging palettes. And if you’re only comparing a few gene profiles closely, aligned line plots beat squinting at subtle shade differences [[2]](#ref-specialist-ligraphs).
 
 <a id="specialist-genome"></a>
 
 ### Genomic tracks and rearrangements
 
-Use aligned tracks when readers need to compare signals at the same locus. Show the genomic interval and coordinate scale, identify the reference assembly, and align gene models and measurements to the same positions. Tracks being compared for signal magnitude need compatible units and the same vertical scale. A track rescaled to its own maximum can show its shape, but its height cannot then be compared directly with a neighboring track. [[3]](#ref-specialist-genome2012); [[4]](#ref-specialist-browser2012).
+Aligned tracks are the natural choice when readers need to compare multiple signals across the same genomic locus. Give them their bearings with the genomic interval, coordinate scale, and reference assembly, with gene models lined up directly beneath the signal tracks. Any tracks being compared for signal height need compatible units and identical vertical limits—auto-scaling a track to its own peak reveals its shape, at the cost of making its height impossible to compare against its neighbors [[3]](#ref-specialist-genome2012); [[4]](#ref-specialist-browser2012).
 
 <a id="specialist-tracks-example"></a>**Shared and separate track ranges**
 
@@ -44,21 +44,21 @@ Use aligned tracks when readers need to compare signals at the same locus. Show 
 
 Track B has one quarter of A’s signal at every position. Shared ranges show that difference; separate ranges give the peaks the same apparent height. Both columns contain the same invented values and genomic positions.
 
-A chromosome-wide view can hide a narrow peak because many bases contribute to each displayed bin. Use a locus view to show local detail, adding an overview if readers also need to locate it on the chromosome. Mark any breaks where intervening sequence has been removed. To compare regions around a feature such as a transcription start site, align them at that feature and orient them consistently. The horizontal coordinate then describes distance from the feature rather than absolute position in the genome. [[3]](#ref-specialist-genome2012).
+Zooming out to an entire chromosome averages thousands of bases into each bin, which can completely flatten a sharp local peak. A tight locus view brings that detail back, paired with a chromosome ideogram if readers need to see where the locus sits, and explicit break marks wherever intervening sequence has been cut out. When you’re comparing many loci around a landmark like a transcription start site, align them on that feature in a consistent strand orientation so the horizontal axis measures distance from the landmark rather than raw genomic coordinates [[3]](#ref-specialist-genome2012).
 
-When there are too many tracks to read, a heatmap can fit them into less space while retaining a row for each sample. Exact signal magnitudes will be harder to judge from color. Averaging tracks reduces clutter too, but hides differences between samples; an inferred state also replaces measured values with a summary. Keep the individual tracks available if those differences affect the interpretation. For a few profiles, an overlay may work, provided filled areas and blended colors do not obscure one another. [[4]](#ref-specialist-browser2012).
+Once you have dozens of samples, stacked tracks quickly turn unreadable. Packing them into a heatmap saves vertical space while still giving every sample its own row, though exact peak heights become harder to read from color alone. Averaging tracks or plotting an inferred chromatin state also cuts clutter, yet both hide sample-to-sample variation—so keep individual tracks available whenever that variation could change the interpretation. Overlaying a few profiles on one axis can work too, as long as filled curves and blended colors don’t bury one another [[4]](#ref-specialist-browser2012).
 
-For structural variation, decide whether readers need to locate breakpoints or understand the rearranged sequence. Arcs connect the joined positions; arranging the genome in a circle brings distant loci closer, although the arcs can become crowded. To show an inversion or a new sequence order, use sequence blocks with their orientation marked, or a dot plot comparing reference and variant coordinates. In the dot plot, corresponding segments form lines whose direction shows their orientation. [[5]](#ref-specialist-variation2012).
+For structural variation, your layout depends on whether readers need to spot breakpoints or follow the rearranged sequence. Connecting arcs—linear or wrapped around a circle—make long-range joins easy to trace, though dense circles turn into hairballs fast. When inversions or new segment orders are the main story, oriented sequence blocks or a reference-versus-variant dot plot (where diagonal direction reveals segment orientation) communicate the rearrangement much more cleanly [[5]](#ref-specialist-variation2012).
 
 <a id="specialist-networks"></a>
 
 ### Networks
 
-Use a node-link diagram when readers need to follow a path or identify a node’s neighbors. Define what a connection represents: physical interaction, coexpression, regulation and sequence adjacency are different relationships. Add arrowheads only when direction is part of the data. Try alternative layouts, then retain one that makes the relevant paths and groups easy to follow. Unless positions have a defined biological meaning, proximity on the page is a layout choice. [[6]](#ref-specialist-networks2012); [[2]](#ref-specialist-ligraphs).
+A node-link diagram works well when readers need to trace a path across steps or spot a node’s immediate neighbors. Spell out what an edge actually means—physical binding, coexpression, transcriptional regulation, and sequence adjacency are very different claims—and only put arrowheads on edges when direction is truly in the data. Try a couple of layout algorithms and pick one that keeps key paths and clusters legible, remembering that unless coordinates carry a biological meaning, two nodes sitting close together on the page is just a layout artifact [[6]](#ref-specialist-networks2012).
 
-For dense networks, an adjacency matrix avoids overlapping edges. The same nodes appear along both axes, and a marked cell records a connection between its row and column nodes. Placing related nodes together can reveal groups with many connections within them and fewer between them. To follow a chain through several nodes, use a node-link diagram instead. If you show only part of a network, explain how you selected it. [[6]](#ref-specialist-networks2012).
+Once a network gets dense, hairball node-link plots hide more than they show, and an adjacency matrix becomes a much cleaner alternative. Listing the same nodes along both rows and columns lets each marked cell record a connection without a single crossing edge, and reordering related nodes together makes tightly connected modules pop right out. If readers need to trace multi-step chains, though, a node-link view is still easier to read. Whenever you display only a filtered subnetwork, explain the selection rule [[6]](#ref-specialist-networks2012).
 
-For a directed network, label which axis contains the source and which contains the target; a row-to-column connection is different from its reverse. Explain whether an empty cell means an observed absence, an untested pair or simply no recorded connection. Keep missing or untested entries distinct when the dataset provides that information. A compact matrix improves lookup only if the reader can recover the relationship represented by each cell.
+For directed networks, an adjacency matrix needs explicit axis labels showing which side is the source and which is the target, since A→B isn’t the same as B→A. Clarify what an empty cell means too—an observed non-interaction, an untested pair, or simply no recorded link—and keep missing or untested entries visually distinct whenever your dataset tracks them. A compact matrix only helps if readers can recover the exact relationship behind every cell.
 
 <a id="specialist-network-example"></a>**Two views of the same connections**
 
@@ -66,17 +66,17 @@ For a directed network, label which axis contains the source and which contains 
 
 An undirected six-node network beside its adjacency matrix. The C–D bridge is blue in both views; other recorded edges are dark gray.
 
-Follow the path from A through C and D to F in the node-link view; use row C of the matrix to find its direct neighbors. A light cell means no connection is recorded in this invented dataset.
+In the node-link view, your eye naturally traces the path from A through C and D to F; in the matrix, scanning across row C immediately lists all of C’s direct neighbors. Light cells mean no connection is recorded in this invented dataset.
 
-When adding expression or activity to a network, keep node positions fixed across conditions and use color to show the measured quantity. Put each condition in a separate panel so readers can compare states side by side. With animation, they must remember earlier frames. [[7]](#ref-specialist-integrating2012).
+When you overlay expression or activity measurements onto a network across conditions, freeze the node coordinates across every panel and let color carry the measured quantity. Side-by-side small multiples beat animations here because readers can compare states directly instead of trying to hold earlier frames in memory [[7]](#ref-specialist-integrating2012).
 
 <a id="specialist-sets"></a>
 
 ### Set intersections
 
-For a few simple overlaps, a labeled Euler or Venn diagram can be sufficient. Use UpSet when there are many sets or when readers need to compare intersection sizes. Its bars provide a common baseline for counts, and the membership matrix below identifies the set combination for each bar. Include set totals when the size of an intersection needs that context. Order intersections by size or by the combinations relevant to the question. [[8]](#ref-specialist-lexgehlenborg2014).
+For two or three sets, a cleanly labeled Venn or Euler diagram gets the point across. Once you have four or more sets—or whenever readers need to compare intersection sizes accurately—switch to an UpSet plot. Its vertical bars put every intersection count on a common baseline, while the dot matrix underneath spells out exactly which combination of sets each bar represents. Adding set-size bars on the side supplies useful context, and sorting intersections either by size or by the combinations central to your question makes the takeaway easy to scan [[8]](#ref-specialist-lexgehlenborg2014).
 
-Distinguish exclusive combinations from inclusive overlap. “A and B only” excludes members of C; “A and B” may include them. In an exclusive UpSet display, active dots identify the included sets and inactive dots exclude the others. A heatmap of pairwise overlaps can show overlap counts, but it does not identify which elements make up a three-way intersection. Define the counting rule, and identify omitted or filtered intersections. [[8]](#ref-specialist-lexgehlenborg2014).
+Be crystal clear about exclusive versus inclusive counts. “A and B only” leaves out anything also in C, whereas “A and B” includes the three-way overlap. In an exclusive UpSet plot, filled dots mark the included sets and muted dots mark the excluded ones. A pairwise-overlap heatmap can summarize two-way counts quickly, yet it can’t tell readers which items sit inside a three-way intersection. Always state your counting rule and note any empty or small intersections you filtered out [[8]](#ref-specialist-lexgehlenborg2014).
 
 <a id="specialist-intersections-example"></a>**Reading an exclusive intersection**
 
@@ -88,17 +88,17 @@ Each upper bar counts the combination marked directly below it. The blue bar cou
 
 ### Multivariable displays
 
-For a multifactor experiment, assign the main comparisons to rows and columns before adding color, size or shape. For example, a grid can put cell types in rows and treatments in columns, with the same signaling diagram in each cell. Measured responses then appear at their corresponding pathway nodes. This is useful when the pathway explains the results; a conventional plot is simpler when readers only need to compare magnitudes. [[9]](#ref-specialist-multidimensional2013).
+In a multifactor experiment, let row and column layout carry your primary comparisons before piling on color, size, and shape. A small-multiple grid can put cell types in rows and treatments in columns, repeating a miniature signaling diagram inside each cell with measured values mapped onto the pathway nodes. That pays off when the pathway topology actually explains the responses—when readers just need to compare magnitudes, a conventional plot is simpler and sharper [[9]](#ref-specialist-multidimensional2013).
 
-Use a scatterplot matrix to inspect pairwise relationships among variables. Use parallel coordinates when the profile of an individual sample across several variables matters: each sample becomes a line joining its values on parallel axes. Axis order and scaling affect the patterns, so keep comparable measurements on comparable scales and label any separate scaling. Too many overlapping profiles or repeated categorical values can make individual lines impossible to follow. [[10]](#ref-specialist-plane2012).
+For exploring pairwise correlations across several numerical variables, a scatterplot matrix gives a quick overview. When you care more about tracking individual samples across multiple variables, parallel coordinates turn each sample into a continuous line crossing a row of vertical axes. Because axis order and scaling strongly shape what patterns appear, keep comparable measurements on matched scales and label any separately scaled axes. Once too many lines overlap—or many observations share identical categorical values—individual profiles get lost in the tangle [[10]](#ref-specialist-plane2012).
 
 <a id="specialist-temporal"></a>
 
 ### Cycles and trajectories
 
-To compare repeated cycles, align corresponding time intervals, then examine when the response begins, when it peaks or how long it lasts. Keep elapsed-time units when duration matters. Rescaling cycles to a common phase can clarify their shape, but hides differences in cycle length. Aligned linear plots make precise comparisons easier than radial plots. When a plot’s axes already show other quantities, connect successive observations and indicate their order to show a trajectory through time. Use separate panels for selected times when readers need to compare positions at those times. [[11]](#ref-specialist-streit2015).
+Comparing repeated cycles is easiest when corresponding time windows sit aligned on the same horizontal axis, letting readers check onset, peak timing, and duration at a glance. Keep real elapsed-time units whenever cycle duration matters—stretching cycles onto a shared 0–100% phase axis highlights wave shape while erasing differences in period length. Straight aligned panels also beat circular radial plots for reading off precise differences. When both axes already encode other variables, connecting consecutive time points with ordered markers or arrows traces the system’s trajectory, and pulling out key time points into separate panels helps readers compare snapshots directly [[11]](#ref-specialist-streit2015).
 
-When responses span very different ranges, small multiples can show each pattern more clearly. Use shared scales for magnitude comparisons. If individual scales are necessary, make the ranges conspicuous and consider retaining a common-scale overview beside the enlarged detail. [[12]](#ref-specialist-mcinerny2015).
+When trajectories span wildly different amplitudes, splitting them into small multiples keeps subtle curves from getting crushed. Stick to shared scales for magnitude comparisons; if individual scales are unavoidable, make the axis limits unmistakable and consider keeping a small common-scale overview right beside the expanded panels [[12]](#ref-specialist-mcinerny2015).
 
 <a id="specialist-explanations"></a>
 
@@ -108,9 +108,9 @@ When responses span very different ranges, small multiples can show each pattern
 
 ### Show the experimental design
 
-Sketch the starting material, the main operations and the resulting measurements. Keep the same objects recognizable from one step to the next, and label the operation that changes them. If a sample splits into control and treatment branches, align corresponding steps so the difference between branches is easy to locate. Show collection points on a proportional timeline when their spacing matters; otherwise a sequence of labeled steps is sufficient. [[13]](#ref-specialist-wong2011).
+A good experimental schematic walks readers smoothly from starting material through the key interventions to the final readout. Keep each biological object visually recognizable from step to step, and label the action that transforms it. Whenever a sample splits into control and treated arms, align matching steps vertically or horizontally so the exact point of divergence jumps out. Put collection points on a proportional timeline when spacing matters; otherwise a clean sequence of labeled steps is plenty [[13]](#ref-specialist-wong2011).
 
-Include biological structures when they help explain the procedure, such as a compartment boundary that locates a reaction. Use a text label if readers might not recognize a pictogram. A schematic heatmap can stand for an analysis step, but label it as a schematic so it cannot be mistaken for a result. [[14]](#ref-specialist-natureconcept); [[13]](#ref-specialist-wong2011).
+Draw anatomical or cellular context—like a membrane or compartment boundary—whenever it helps explain where a reaction happens. If there’s any chance a reader won’t recognize an icon, pair it with a plain text label. A miniature schematic heatmap can stand in for a downstream analysis step, as long as you explicitly mark it as a schematic so nobody mistakes it for real data [[14]](#ref-specialist-natureconcept).
 
 <a id="specialist-schematic-example"></a>**Experimental sequence and biological explanation**
 
@@ -118,31 +118,31 @@ Include biological structures when they help explain the procedure, such as a co
 
 A hypothetical split-culture experiment and a separate signaling diagram. Experimental arrows connect culture, intervention, ligand pulse and reporter measurement. Mechanism arrows connect ligand, receptor, kinase and a proposed nuclear response.
 
-The experimental arrows mark a sequence of operations; the mechanism arrows represent biological effects. The dashed edge identifies the untested connection.
+Notice the separation of visual jobs: the experimental arrows trace a sequence of bench steps, whereas the mechanism arrows depict biological effects, with a dashed line flagging the untested step.
 
 <a id="specialist-mechanism"></a>
 
 ### Mechanisms and pathways
 
-Define each type of connection in the figure or legend. A plain line can show an association, an arrow a directed process and a blunt end inhibition. To connect a label to an object, use a line without an arrowhead and keep it visually distinct from the biological connections. Otherwise, readers may mistake it for another reaction. [[15]](#ref-specialist-arrows2011).
+Every line style in a pathway diagram needs a clear definition in the figure or legend—for instance, a plain line for association, a pointed arrow for activation or flow, and a blunt bar for inhibition. When you run a leader line from a text label to a structure, leave off the arrowhead and keep its stroke visually distinct from biological edges so readers don’t misread a callout as another biochemical reaction [[15]](#ref-specialist-arrows2011).
 
-Arrange the main pathway in a consistent reading direction, with branches and feedback loops routed around it. Place nodes on a simple grid and use consistent connection points to reduce crossings. Group components by compartment or function where that grouping helps explain the process. Keep node shapes consistent rather than stretching each one to fit its label. [[16]](#ref-specialist-pathways2016).
+Lay out the main pathway in one steady reading direction (usually left to right or top to bottom), routing side branches and feedback loops cleanly around it. Snapping nodes onto a light grid and attaching arrows at consistent anchor points cuts down on distracting crossings. Grouping components by compartment or function helps orient the eye, and keeping node shapes uniform looks far cleaner than stretching every box to match the length of its text [[16]](#ref-specialist-pathways2016).
 
-Preserve spatial relationships when they are part of the explanation: a membrane crossing, a cortical layer or the location of a synaptic contact may be essential. When location is irrelevant, move nodes to make the connections clearer. Avoid drawing precise anatomical routes when only connectivity is known. Mark proposed or indirect steps explicitly, using a defined dashed line or a short label. [[17]](#ref-specialist-circuits2016).
+Keep real spatial geometry whenever it’s part of the biology—crossing a plasma membrane, spanning cortical layers, or pinpointing a synaptic contact. When physical position isn’t part of the claim, feel free to move nodes around for cleaner wiring, and resist sketching precise anatomical tracts when your data only establish connectivity. Mark hypothesized or indirect links unmistakably with a defined dashed line or a short label [[17]](#ref-specialist-circuits2016).
 
-Check what the drawing implies beyond its labels: a location chosen for convenience can assert a specificity that the evidence does not establish. Rough sketches help expose such assumptions before polishing. [[19]](#ref-specialist-wongpencil2012). For example, placing a protein inside a nucleus asserts more than saying that it is intracellular. Making one object much larger can suggest abundance or importance even when size is only a drawing convenience. Use a less specific arrangement or explain schematic size and placement when those properties are unknown. Likewise, an arrow from an observed binding event to gene expression needs its own evidence; the binding result alone does not establish that causal step.
+Before polishing a diagram, pause and ask what the picture quietly claims beyond its labels. Quick pencil sketches are great for catching unintended implications early [[19]](#ref-specialist-wongpencil2012). Tucking a protein inside a nucleus asserts nuclear localization, not just intracellular presence; drawing one molecule three times larger than its partner hints at higher abundance or importance even if you only enlarged it to fit a long name. If those details aren’t known, choose a more neutral layout or note that size and placement are schematic. By the same token, drawing a solid arrow from a binding assay straight to gene expression claims a causal step that binding alone doesn’t prove.
 
 <a id="specialist-abstract"></a>
 
 ### Overviews and graphical abstracts
 
-Sketch a sequence for a process, parallel views for a comparison, or a focused scene for a spatial mechanism. Reserve circular layouts for cycles. Compare rough alternatives before polishing the artwork. [[18]](#ref-specialist-jamborabstracts2024).
+Match the overall composition to the story: a linear sequence for a process, parallel panels for a comparison, a focused scene for a spatial mechanism, and a circular layout only for genuine biological cycles. Sketching two or three rough thumbnails first makes it easy to pick the clearest structure before you open vector software [[18]](#ref-specialist-jamborabstracts2024).
 
-A graphical abstract about a finding should show the finding, not just the workflow used to obtain it. A methods contribution may instead need the distinctive operation and the capability it enables. Include a result plot only when readers can understand it at the displayed size. A procedural overview can use a simplified symbol for a measurement step; a quantitative result still needs enough labeling to identify its quantities and groups. [[13]](#ref-specialist-wong2011); [[18]](#ref-specialist-jamborabstracts2024).
+If a graphical abstract summarizes a biological discovery, lead with the finding rather than a flowchart of your lab protocol. For a methods paper, highlight the distinctive trick and what new capability it unlocks. Only drop a real data plot into an abstract if readers can still decode it at thumbnail size—a workflow overview can use a clean icon for an assay step, whereas a quantitative plot still needs legible axes and group labels [[13]](#ref-specialist-wong2011); [[18]](#ref-specialist-jamborabstracts2024).
 
-Emphasize the main action and simplify the surroundings. Keep illustrations consistent in detail, stroke and color meaning. Label unfamiliar objects directly, replace decorative icons with text, and remove repeated steps that add no information. If using an icon library, check the selected asset’s attribution and publication conditions. [[14]](#ref-specialist-natureconcept); [[18]](#ref-specialist-jamborabstracts2024).
+Keep the spotlight on the main action and strip back background detail. Consistent line weights, detail levels, and color meanings make a diagram feel coherent. Label unfamiliar structures directly, swap decorative clip art for crisp text, and cut repetitive intermediate steps that don’t move the story forward. If you pull graphics from an icon library, double-check the license and attribution terms before submitting [[14]](#ref-specialist-natureconcept).
 
-Show a rough version to a colleague before refining it. Ask what they notice first, where they start reading and what each arrow means. Then inspect the final version at its actual display size: a diagram that works across a full page may need fewer elements when used as a thumbnail. [[18]](#ref-specialist-jamborabstracts2024).
+Finally, test a rough draft on a colleague before spending hours refining gradients. Ask them what catches their eye first, where they start reading, and what each arrow means. Then check the finished graphic at its true display size: a diagram that looks spacious across a full manuscript page often needs half as many elements to survive as a small online thumbnail [[18]](#ref-specialist-jamborabstracts2024).
 
 <a id="specialist-check"></a>**Final display check**
 

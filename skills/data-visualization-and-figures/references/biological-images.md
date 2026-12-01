@@ -31,3 +31,13 @@ State selection and replicate context when an image represents a broader result.
 Describe software versions, settings, manual steps and availability sufficiently to understand the result. An established workflow and a new or retrained model have different reporting needs; the latter needs applicable training provenance, validation examples and limitations. Distinguish source recommendations from current venue requirements. Large-data sharing may use faithful cropped or reduced versions when appropriate, while preserving originals and explaining what was omitted. Do not claim unavailable datasets or unknown metadata were inspected.
 
 Use legends and accessible descriptions to identify the material, channels and consequential processing. They complement legible images; they cannot repair a structure that disappears at final size.
+
+## Check for image duplication and undisclosed splicing
+
+Before submission, have at least two team members independently inspect all photographic panels—gels, blots, microscopy fields, specimen photos, and flow-cytometry plots across both main and supplementary figures—rather than relying on a single figure assembler or coauthor count. Routine visual inspection (including brief brightness/contrast sweeps) catches three recurring failure modes:
+
+- **Category I (simple duplication):** identical panels used for different experimental conditions. Reuse of a loading control is valid only when it derives from the exact same experiment and is explicitly documented as such.
+- **Category II (duplication with repositioning):** panels reused after shifting, rotating, mirroring, or cropping an overlapping field to look like a separate condition.
+- **Category III (duplication with alteration):** bands, cells, or features cloned, stamped, or patched within or across panels.
+
+Also avoid undisclosed vertical lane splices ("cuts") in gels or blots and cosmetic background patching ("beautification") to hide smudges; show uncropped originals or clearly demarcated splice lines where permitted. Visual inspection alone cannot prove intent—always verify anomalies against original raw image files, and if one duplication is confirmed, audit all related figures from the same workflow.

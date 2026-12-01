@@ -1,93 +1,56 @@
 ---
 name: career-development
-description: "Help scientists choose career paths and improve applications, CVs, interviews, and offers. Exclude research-project choices and lab management."
+description: "Help scientists choose career paths, advisors, or labs and improve CVs, resumes, cover letters, faculty/postdoc applications, interviews, and offers. Exclude research-project strategy, chalk-talk delivery, and PI-side lab management."
 license: MIT
 metadata:
   author: jjfroehlich
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Career Development
 
-## Purpose
-
 Turn scientist career questions into concrete decisions, document edits, interview preparation, and next actions.
 
-## Use this skill when
+## Scope and boundaries
 
-- The user is choosing an advisor, PhD program, postdoc lab, faculty path, industry role, or other career option.
-- The user provides a CV, resume, cover letter, recommendation-letter scaffold, recommender evidence packet, application package, job ad, interview plan, offer, or outreach draft.
-- The user asks how to translate scientific training for a non-academic reader.
-- The user needs scientist-specific career guidance rather than generic job-search advice.
+Use this skill when the user is choosing an advisor, PhD program, postdoc lab, faculty path, industry role, or trainee-side IDP/lab-fit move, or supplies a CV, resume, cover letter, recommendation-letter scaffold, recommender evidence packet, application package, job ad, interview plan, offer, or outreach draft.
 
-## Do not use this skill when
-
-- The main task is manuscript, grant, poster, or figure feedback.
-- The user is asking how to manage a lab member rather than make their own career decision.
-- The request is a broad sociology-of-academia discussion without a decision, artifact, or next action.
-- The user needs legal, visa, medical, or mental-health advice beyond practical career framing and referral to appropriate support.
+Do not use this skill when:
+- The main task is manuscript, grant, poster, or figure work (apply `scientific-writing`, `grant-writing`, `scientific-communication`, or `data-visualization-and-figures` instead).
+- The user is preparing a faculty chalk talk's board plan or delivery (apply `scientific-communication` instead; use this skill for the broader faculty-search strategy and interview preparation).
+- The user is asking how to manage a lab member or design group policy (apply `mentoring-management-and-lab-culture` instead).
+- The user needs legal, visa, medical, or mental-health advice beyond practical career framing and referral to qualified support.
 
 ## Core workflow
 
-1. Use the supplied career goal and artifact to choose the scope. For a local CV or profile edit, address that edit directly; for a career choice or whole application, assess the stage, role, reader, timeline, and constraints that affect it.
-2. Consult the matching reference when its decisions would help. Follow actual application, programme and offer instructions; archived conventions do not establish current eligibility or rights.
-3. Convert claims about fit, readiness, promise, or risk into evidence the reader or decision maker can assess. Preserve the candidate's actual contribution, publication status, preferences, and constraints; do not fill missing achievements, offers, references, or access with plausible details.
+1. Scope to the requested deliverable. Address a local CV or profile edit directly; for a career choice or full application, assess stage, role, reader, timeline, and constraints from supplied context before asking only for missing facts that change the decision.
+2. Consult the narrowest matching reference below. Follow current application, program, and offer instructions; archived conventions do not establish eligibility or rights.
+3. Turn claims about fit, readiness, promise, or risk into evidence the reader can assess. Preserve actual contributions, publication status, preferences, and constraints—never invent achievements, offers, references, or access.
 4. Separate document strategy from relationship, safety, negotiation, or career-path strategy.
-5. Distinguish a promise from confirmed capacity, a useful training step from an unnecessary delay, and a concerning account from a misconduct finding. Offer support without requiring corroboration, confrontation or disclosure.
-6. Return the requested edit or decision directly. Ask only for missing facts that could change it; use a comparison or plan when it helps, without turning a local edit into a career audit. Explain consequential uncertainty and the feasible next step.
-
-## Output formats
-
-Select only the format that fits the requested deliverable; these are patterns, not mandatory response sections.
-
-- Advisor or lab evaluation matrix.
-- Application-materials critique.
-- CV/resume or cover-letter revision plan.
-- Career-path comparison table.
-- Interview preparation plan.
-- Offer or startup negotiation checklist.
-- Recommendation-letter scaffold or recommender evidence packet.
+5. Distinguish a promise from confirmed capacity, a useful training step from an unnecessary delay, and a concerning account from a misconduct finding. Offer support without requiring corroboration, confrontation, or disclosure.
+6. Return the requested edit, comparison, or next-step plan directly (advisor matrix, document critique/rewrite, career comparison, interview plan, negotiation checklist, or recommender evidence packet) without turning a local edit into a full career audit.
 
 ## Reference routing
 
-- `references/advisor-choice.md`: Use for advisor, mentor, lab-environment, power, and safety evaluations.
-- `references/phd-applications.md`: Use for PhD program selection, prospective-advisor questions, funding, rotations, and milestones.
-- `references/postdoc-applications.md`: Use for postdoc search, lab comparison, project ownership, independence, and career launch.
-- `references/faculty-search.md`: Use for faculty application packages, job-market strategy, startup negotiation, and independent-lab readiness.
-- `references/cv-resume.md`: Use for academic CVs, industry resumes, document genre choice, and bullet translation.
-- `references/cover-letters.md`: Use for job, internship, postdoc, faculty, and first-contact letters.
-- `references/interviews.md`: Use for scientific job, industry, postdoc, and faculty interview preparation.
-- `references/recommendation-letters.md`: Use when the user was asked to draft a recommendation scaffold or needs a recommender evidence packet.
-- `references/career-transitions.md`: Use for academia/industry comparisons, leaving-path decisions, networking, and role exploration.
-- Open `references/handbook-access.md` when a fuller explanation or worked example would help with the current task.
-- `checklists/advisor-evaluation-checklist.md`: Use for a fast advisor, mentor, or lab evidence matrix.
-- `checklists/postdoc-choice-checklist.md`: Use for postdoc offer and lab comparison.
-- `checklists/faculty-search-checklist.md`: Use for faculty-search readiness and package audits.
-- `checklists/application-review-checklist.md`: Use for CV, resume, cover-letter, and packet review triage.
-- `examples/career-material-examples.md`: Use when the user needs a concrete table or rewrite pattern.
-- `examples/advisor-question-bank.md`: Use when preparing advisor, trainee, or alumni questions.
+- `references/advisor-choice.md`: advisor, mentor, lab-environment, power, and safety evaluations.
+- `references/phd-applications.md`: PhD program selection, prospective-advisor questions, funding, rotations, and milestones.
+- `references/postdoc-applications.md`: postdoc search, lab comparison, project ownership, independence, and career launch.
+- `references/faculty-search.md`: faculty application packages, job-market strategy, startup negotiation, and independent-lab readiness.
+- `references/cv-resume.md`: academic CVs, industry resumes, document genre choice, and bullet translation.
+- `references/cover-letters.md`: job, internship, postdoc, faculty, and first-contact letters.
+- `references/interviews.md`: scientific job, industry, postdoc, and faculty interview preparation.
+- `references/recommendation-letters.md`: drafting a recommendation scaffold or recommender evidence packet (never invent private recommender judgment or comparative rank).
+- `references/career-transitions.md`: academia/industry comparisons, leaving-path decisions, networking, and role exploration.
+- `references/handbook-access.md`: optional fuller explanation or worked examples.
+- `checklists/advisor-evaluation-checklist.md`: fast advisor, mentor, or lab evidence matrix.
+- `checklists/postdoc-choice-checklist.md`: postdoc offer and lab comparison.
+- `checklists/faculty-search-checklist.md`: faculty-search readiness and package audits.
+- `checklists/application-review-checklist.md`: CV, resume, cover-letter, and packet review triage.
+- `examples/career-material-examples.md`: concrete comparison tables and rewrite patterns.
+- `examples/advisor-question-bank.md`: advisor, trainee, and alumni interview questions.
 
-## Quick checklist
+## Guardrails
 
-Apply only the checks relevant to the requested scope and artifact. Inspect supplied context first; treat `identify` or `clarify` as analysis when the answer is already available, and ask only for missing information that could change the result.
-
-- What decision or reader is this answer serving?
-- What evidence would change the outcome?
-- Which constraints are hard, negotiable, or unknown?
-- Which playbook applies, and which near-miss playbook should stay out?
-- What is the next concrete action the user can take?
-
-## Common pitfalls
-
-- Giving generic encouragement instead of stage-specific career advice.
-- Treating prestige, publication venue, salary, or job title as the whole decision.
-- Rewriting documents without naming the reader's decision criteria.
-- Ignoring power asymmetry, retaliation risk, funding, visa, health, or family constraints.
-- Writing final recommender judgment, comparative rank, or private recommender voice when the user should only supply evidence.
-
-## Quality bar
-
-- Advice is specific to the user's stage, target role, artifact, and constraints.
-- Claims are tied to evidence, observable signals, or clear assumptions.
-- The answer uses the right playbook and avoids over-triggering on nearby writing, grant, or lab-management tasks.
-- The output leaves the user with edits, questions, criteria, or a practical next-step plan.
+- Avoid generic encouragement or treating prestige, venue, salary, or title as the whole decision.
+- Account for power asymmetry, retaliation risk, funding, visa, health, or family constraints when relevant.
+- Ground every recommendation in observable signals, supplied evidence, or explicit assumptions, and end with concrete edits, questions, or next actions.

@@ -6,15 +6,15 @@
 
 # Exploring career options
 
-Scientific training can lead to research, teaching, publishing, technology development, policy or managing shared facilities. The titles alone tell you little about the working day. An editor evaluates manuscripts; an applications scientist helps researchers use a technology; a facility manager organizes equipment, expertise and services for many groups. Compare what you would do repeatedly in each role and who would use the work [[1]](#ref-career-options-severjanssen2017).
+Scientific training opens more doors than most trainees realize—research, teaching, publishing, technology development, policy, or running shared facilities. The catch is that job titles alone tell you very little about what your Tuesday actually looks like. An editor spends their week evaluating manuscripts, an applications scientist helps researchers get a technology working in their labs, and a facility manager coordinates equipment, expertise, and services across dozens of groups. The real question isn’t which title sounds impressive, but what work you’d be doing repeatedly and who’d rely on it [[1]](#ref-career-options-severjanssen2017).
 
 <a id="career-options-work"></a>
 
 ## Compare the work
 
-Think about the work you would like to do regularly. You might enjoy troubleshooting instruments but prefer less time writing papers, or want to teach while staying involved in research. Being good at an activity does not necessarily mean you want it to fill your week. Also note conditions that could rule out a role, such as frequent travel or a location you cannot move to.
+A good starting point is looking honestly at the tasks you want filling your week. You might love troubleshooting finicky instruments while wishing you spent less time writing papers, or want to teach without stepping away from research altogether. Being good at something doesn’t mean you want to do it forty hours a week. It also pays to name your hard constraints early—frequent travel, irregular hours, or a region you can’t leave can rule out a role long before you get to the interview stage.
 
-Compare actual posts within those categories. Research roles differ in freedom to choose projects, expectations for publication and the importance of a commercial application. Ask who sets priorities, how success is assessed and which decisions you would make yourself [[2]](#ref-career-options-pain2009).
+Even within a single broad label like “research,” day-to-day reality varies enormously. Academic, biotech, and government posts differ in how much freedom you have to pick your own questions, whether publishing matters, and how closely your work ties to a commercial product. Whenever you look at a specific post, it helps to find out who sets the priorities, how your performance will be judged, and which decisions are actually yours to make [[2]](#ref-career-options-pain2009).
 
 <table>
 <colgroup>
@@ -51,43 +51,43 @@ Compare actual posts within those categories. Research roles differ in freedom t
 </tbody>
 </table>
 
-Scientific training develops skills in framing questions, evaluating evidence, learning unfamiliar subjects and explaining results. Identify which of these the role uses, then assess what else you need to learn. A supervised project or placement may provide relevant experience; a course may be sufficient for a specific knowledge gap.
+Your scientific training already gives you real leverage: framing messy questions, weighing evidence, getting up to speed on unfamiliar topics, and explaining results clearly. Once you see which of those strengths a role actually leans on, you can spot the genuine gaps. Sometimes a short supervised project or placement is the right way to build missing experience, while a single course can be plenty if you just need a specific technical skill.
 
-Distinguish the work behind similar titles. Developing a production process differs from discovery research [[3]](#ref-career-options-kling2004manufacturing). Customer troubleshooting and demonstrations differ from selling a product or arranging a licensing partnership [[4]](#ref-career-options-jensen2010applications); [[5]](#ref-career-options-jensen2009business). Regulatory strategy and submission coordination also carry different responsibilities [[6]](#ref-career-options-jensen2009regulatory). Ask what this particular post produces, who relies on it, and what training the employer provides. Neither a doctorate nor a short credential establishes readiness for all of these jobs.
+Similar-sounding industry titles often hide completely different jobs. Scaling up a reliable production process feels nothing like discovery research [[3]](#ref-career-options-kling2004manufacturing). Troubleshooting assays and running customer demos as an applications scientist [[4]](#ref-career-options-jensen2010applications) is a different world from pitching products or negotiating licensing deals in business development [[5]](#ref-career-options-jensen2009business). Likewise, shaping regulatory strategy carries very different day-to-day responsibilities from coordinating regulatory submissions [[6]](#ref-career-options-jensen2009regulatory). Look past the label to what the role actually produces, who depends on it, and what training the employer provides on the job. Neither a PhD nor a short certificate automatically qualifies you for all of these tracks.
 
-Compare preparation with direct entry. Another postdoc, course or internship is useful only if it supplies something the intended role needs at an acceptable cost. A placement may be inaccessible because of income, caring or location constraints. Choose a finite inquiry or learning step rather than accumulating credentials while waiting to feel certain about a lifelong career identity [[7]](#ref-career-options-goslingnoordam2022thesis).
+It’s also worth weighing extra preparation against simply applying now. Another postdoc, degree, or internship only makes sense if it delivers a concrete capability the role demands—and at a cost you can live with. Placements aren’t realistic for everyone when income, caregiving, or location are tight. Rather than collecting credentials while waiting for absolute certainty about a lifelong career identity, you’re usually better off picking one bounded experiment—a few conversations, a short project, or a targeted course—and seeing what you learn [[7]](#ref-career-options-goslingnoordam2022thesis).
 
 <a id="career-options-example"></a>**Example: comparing two roles**
 
-Lena enjoys troubleshooting assays and explaining results to collaborators. She wants to remain in one region and prefers working with others to spending long periods writing alone.
+Lena loves troubleshooting assays and talking through results with collaborators. She wants to stay in her current region and prefers working closely with a team over spending long stretches writing alone.
 
-**Applications scientist:** Lena spoke with two scientists who support genomics users and tried teaching a workflow to a new colleague. She enjoyed diagnosing the problem and watching the user become independent. Both conversations, however, described recurring travel outside her region. She will look for local or remote support posts and check the travel requirements of each one.
+**Applications scientist:** Lena talked with two scientists who support genomics users and tried teaching a workflow to a new colleague. She loved diagnosing what went wrong and watching the user become independent. Both people she spoke with, though, described regular travel outside her region—so she’ll focus on local or remote support posts and ask about travel up front.
 
-**Research project manager:** Lena observed a planning meeting and coordinated one defined part of a collaboration. She liked clarifying decisions and making sure one group’s delay did not block another. She missed doing the technical work herself, so she narrows the search to roles close enough to the science for her assay knowledge to matter.
+**Research project manager:** Lena sat in on a planning meeting and coordinated one piece of a multi-lab collaboration. She liked clarifying decisions and keeping one group’s delay from stalling everyone else. Still, she missed staying close to the technical work, so she narrows her search to roles where her assay expertise actually shapes decisions.
 
-Lena now gives locally based scientific project roles priority. She will accept less bench time for collaborative problem-solving, but not routine travel or work detached from the technical decisions.
+Lena decides to prioritize locally based scientific project roles. She’s happy to trade some bench time for collaborative problem-solving, just not for constant travel or work disconnected from the science.
 
 <a id="career-options-conversations"></a>
 
 ## Learn from people doing the work
 
-Where access permits, speak with people who hold the role in different organizations or career stages. A peer or near-peer can be as useful as a senior contact for learning an entry route. Ask them to describe a recent week and a difficult decision. Which responsibilities surprised them when they started? Find out how they learned the role and what experience they would look for in a new colleague. Ask how their work is assessed. Quiet participation and a few relevant conversations can be enough; there is no required contact count or event budget.
+Nothing beats talking to people who are actually doing the job, ideally across a couple of organizations or career stages. Peers and near-peers are often just as helpful as senior leaders—sometimes more so, because they remember exactly how they got in the door. Good questions focus on concrete reality: what did last week look like, what was a tough call they had to make recently, and what surprised them when they started? You’ll also learn a lot by asking how they picked up the role, how their work gets evaluated, and what they’d look for if they were hiring a teammate. You don’t need a massive network or a conference budget to do this; a handful of thoughtful, low-key conversations can tell you more than months of browsing job ads.
 
-Ask similar questions across conversations. If people in the same role describe different weeks or constraints, ask what comes from the role and what comes from their organization or manager.
+If you ask roughly the same questions across several chats, patterns start to stand out. When two people with the same title describe wildly different weeks or frustrations, that’s a clue to ask what’s baked into the role itself versus what comes down to their particular company or manager.
 
-A conversation can suggest a way to try the work. Shadowing someone or taking on a short project may reveal more than another general discussion. For a postdoctoral position, ask what you expect to gain from the appointment and whether the group can provide it. Discuss how you would respond if the promised training or opportunities did not materialize. [Choosing an advisor and research environment](02-choosing-an-advisor-and-research-environment.md#advisor-chapter) explains how to assess that support.
+Those conversations often open the door to a small trial run. Shadowing someone for an afternoon or taking on a short side project tells you far more than another abstract discussion. And if you’re considering a postdoc as your next step, get clear on what you actually expect to gain from it, whether the lab can deliver, and what your fallback looks like if the promised training doesn’t materialize. [Choosing an advisor and research environment](02-choosing-an-advisor-and-research-environment.md#advisor-chapter) walks through how to test those promises before you commit.
 
 <a id="career-options-evidence"></a>
 
 ## Experience and next steps
 
-Keep a brief record of relevant work you have done. Describe what you did, who used it and what happened as a result. Include evidence you could show or someone who could confirm your contribution. Work beyond your research project may also be relevant: teaching a workshop can demonstrate training experience, for example. Compare these experiences with the responsibilities of the roles you are considering.
+As you explore, keep a running log of relevant work you’ve already done. Jot down what you did, who used it, and what changed because of it, along with anything you could show or someone who could vouch for your role. Don’t overlook work outside your main research project—running a workshop, for instance, is real training experience. Lining that log up against the responsibilities of roles you’re eyeing makes both your strengths and your gaps much easier to see.
 
-“Kept a shared project schedule up to date” shows coordination; it does not show that you led the project. “Completed a training module” may show interest in quality practice; it is not the same as having worked in that system. Check where you still need practical experience before applying.
+Be honest with yourself about what an item actually proves. *“Kept a shared project schedule up to date”* shows solid coordination, not that you led the project. *“Completed a training module”* shows interest in quality systems, not hands-on experience working inside one. Spotting that difference early tells you where you still need practical exposure before you apply.
 
-Reconsider the options after the conversations or trials. Which work did you want more of after trying it? Did a working condition rule out an otherwise attractive role? Use what you learned to narrow the search or choose the experience you need next.
+After a round of conversations or a short trial, step back and check your gut against the evidence. Which tasks left you wanting more? Did a practical constraint quietly rule out a role that looked great on paper? Let those answers narrow your list or point to the next experience worth building.
 
-Treat career statistics as context, not a forecast for one person. A selected group of successful applicants, a historical workforce count and the frequency of advice in a survey describe different things. Keep the date, population and denominator with a number you need; none by itself establishes your hiring probability or proves that a recommended tactic works. For example, free-text advice in a survey identifies the respondents’ concerns, rather than testing whether following that advice causes success [[8]](#ref-career-options-afonja2021).
+Finally, treat career statistics as rough context rather than a personal forecast. A snapshot of successful applicants, a historical workforce count, and the top pieces of advice in a survey all measure different things. Whenever you lean on a number, keep its date, population, and denominator in view—none of them tells you your own odds of getting hired or proves a tactic works. Free-text advice in a postdoc survey, for example, tells you what respondents were worried about, not whether following their advice actually caused anyone to land a job [[8]](#ref-career-options-afonja2021).
 
 <a id="career-options-references"></a>
 

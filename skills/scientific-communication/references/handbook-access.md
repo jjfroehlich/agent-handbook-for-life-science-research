@@ -24,5 +24,7 @@ If the runtime reports the installed handbook skill's directory, use that locati
 | Rehearsal and scientific questions | C22, Delivering a talk and answering questions | `delivery-rehearse`, `delivery-questions`, `delivery-brake-question` |
 | Poster hierarchy and conversation | C23, Posters | `poster-arrange`, `poster-readability`, `poster-conversation`, `poster-brake-excerpt` |
 | Short explanations and interactive program discussion | C24, Elevator pitches and chalk talks | `pitch-conversation`, `pitch-brake-example`, `pitch-chalk-talk`, `pitch-chalk-response` |
+| PhD thesis defenses, vivas and qualifying exams | C46, Defending a thesis and qualifying exams | `defense-alignment`, `defense-reread`, `defense-qualifying`, `defense-live-qa`, `defense-after` |
+| Conferences, low-stress networking and starting collaborations | C48, Scientific meetings, networking, and building collaborations | `meetings-planning`, `meetings-networking`, `meetings-collaborations`, `meetings-manuscripts` |
 
 For layout, label readability, contrast or spatial hierarchy, inspect the linked HTML and actual image or supplied artifact when reader text is insufficient. Reading the agent edition alone is not visual inspection. Retain essential comparisons, controls and uncertainty even when an example's layout or word budget suggests a shorter format.

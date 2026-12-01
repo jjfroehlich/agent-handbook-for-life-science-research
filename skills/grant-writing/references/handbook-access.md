@@ -23,5 +23,6 @@ If the runtime reports the installed handbook skill's directory, use that locati
 | Opportunity fit, requirements, costs, and choice | C29, Choosing an opportunity and planning the application | `grant-plan-fit`, `grant-plan-requirements`, `grant-plan-costs`, `grant-plan-worked-choice` |
 | Contributors and preparation schedule | C29 | `grant-plan-contributors`, `grant-plan-schedule`, `grant-plan-worked-plan` |
 | Scientific question, aims, feasibility, and proposal prose | C30, Writing the proposal | `proposal-question`, `proposal-aims`, `proposal-feasibility`, `proposal-excerpt`, `proposal-readability` |
+| Converting a qualifying or candidacy exam into a fellowship proposal | C46, Defending a thesis and qualifying exams | `defense-qualifying` |
 | Interview answers and rehearsal | C31, Funding interviews and preparing for an award | `grant-start-interview`, `grant-start-rehearse`, `grant-start-interview-example` |
 | Selection, conditions, and readiness to begin | C31 | `grant-start-decision`, `grant-start-prepare`, `grant-start-award-example` |

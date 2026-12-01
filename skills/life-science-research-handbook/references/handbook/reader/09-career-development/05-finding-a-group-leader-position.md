@@ -6,41 +6,41 @@
 
 # Finding a group leader position
 
-Leading a group changes the work as well as the job title. You would set research priorities, support people and obtain resources alongside doing science. Decide whether you want that combination, then look for positions whose research, teaching and mentoring responsibilities fit the group you intend to build. [[3]](#ref-faculty-tregoningmcdermott2020).
+Running your own lab doesn’t just change your title—it changes what your days are made of. Alongside doing science, you’ll be setting research direction, mentoring people, and chasing the funding to keep the doors open. Before you dive into the market, be honest with yourself about whether you actually want that mix, and look for departments whose balance of research, teaching, and mentoring fits the lab you want to build [[3]](#ref-faculty-tregoningmcdermott2020).
 
 <a id="faculty-program"></a>
 
 ## Define an independent program
 
-Build the program around questions you intend to lead. Explain how your previous work prepares you to address them, which projects you would begin, and how their results would guide later work. Independence can come from a distinct question or approach within the same field. Discuss with your current supervisor which questions each group will pursue, what materials or data can be transferred, and where collaboration will continue. Agree who will lead the overlapping work; continued collaboration need not prevent you from developing a distinct program. [[2]](#ref-faculty-martin2017).
+A faculty search committee isn’t hiring a super-postdoc—they’re looking for a coherent research program you can lead yourself. That means spelling out the big questions you want to own, how your past work equips you to tackle them, which projects come out of the gate first, and where their results lead next. Independence doesn’t require abandoning your field; a distinct question or fresh experimental approach within the same area is plenty. Have an explicit conversation with your current PI early on about which questions stay with their lab, which ones go with you, what reagents or data can move, and where you’ll keep collaborating. Agreeing clearly on who leads any overlapping work lets you stay collaborators without blurring your independence [[2]](#ref-faculty-martin2017).
 
-Prepare a short program summary before searching widely. Include the people, facilities and funding needed to start; these needs will help you assess calls and later offers. If an essential assay can only be performed in your current lab, agree how that work could continue or develop an alternative before making it central to the proposal.
+Before you start sending applications everywhere, write a one-page summary of your program—including the people, core facilities, and startup funding you’ll need to launch. That sheet becomes your yardstick for judging job ads and, later, startup offers. If a crucial assay only runs in your current lab, work out how you’ll keep access to it—or build an alternative—before making it the linchpin of your proposal.
 
 <a id="faculty-search"></a>
 
 ## Finding suitable positions
 
-Compare each call with your program summary. A research institute, a university department and a teaching-focused position may offer very different time, facilities and student populations. Check whether your projects can work in that setting, who you could collaborate with and how the group would be staffed. Use recent faculty appointments and conversations with colleagues to understand the local expectations. [[2]](#ref-faculty-martin2017).
+Stack each job ad against your program summary rather than applying blindly. A standalone research institute, a large research university, and a teaching-focused college offer wildly different protected time, core facilities, and trainee pools. You want to know whether your first projects can genuinely run in that environment, who your natural collaborators would be, and how you’d recruit your first team. Looking at recent hires and talking to colleagues who know the department usually tells you far more about local expectations than the ad itself [[2]](#ref-faculty-martin2017).
 
-For each role, keep the advertised criteria and requested materials alongside the parts of your program that fit and the questions you still need to ask. Confirm facilities, appointment terms and local expectations with the host. A department’s scientific interests may match yours even when its available space or staffing cannot support your first projects. [[2]](#ref-faculty-martin2017).
+A simple working sheet keeps each target post straight: the advertised criteria and required documents on one side, the pieces of your program that fit and your open questions on the other. Always verify facilities, appointment terms, and local expectations directly with the host. A department can love your science and still lack the lab space, animal housing, or staffing model your Year 1 projects require.
 
-Readiness is a judgment about the actual work and setting, not a universal threshold of papers, journals, awards, age or postdoc years. A particular award can provide evidence without being a prerequisite. Historical search calendars and successful applicants’ offer counts do not give your selection probability. A rejection can prompt useful revision or a different search, but does not by itself diagnose a scientific or personal deficiency [[2]](#ref-faculty-martin2017); [[4]](#ref-faculty-snapp2023).
+Readiness is a judgment about your actual work and the setting you’re targeting, not a magic threshold of papers, journal names, fellowships, age, or postdoc years [[2]](#ref-faculty-martin2017). A prestigious award can strengthen a file without being a prerequisite. Historical search timelines and other applicants’ offer counts won’t tell you your own odds either—and a rejection is a prompt to rethink your pitch or target list, not a verdict on your worth as a scientist [[4]](#ref-faculty-snapp2023).
 
 <a id="faculty-application"></a>
 
 ## Prepare the faculty application
 
-Adapt the materials to the call, using [CVs, resumes, letters and references](03-cvs-resumes-letters-and-references.md#applications-chapter). The research statement should connect your important contributions to the program you intend to build. Write for scientists outside your specialty: explain why the question matters, how your prior work prepares you to address it, and what you will lead. Give enough experimental detail for them to assess whether the first projects are feasible. The exact balance between past and future work depends on the call. [[2]](#ref-faculty-martin2017); [[4]](#ref-faculty-snapp2023).
+Tailor every piece of the packet to the specific call, drawing on [CVs, resumes, letters and references](03-cvs-resumes-letters-and-references.md#applications-chapter). Your research statement has to bridge what you’ve already accomplished and the independent program you’re pitching [[2]](#ref-faculty-martin2017). Remember that most of the search committee works outside your narrow subfield: make clear why the question matters broadly, why you’re the right person to answer it, and give enough experimental detail to convince them that your first projects will actually work. How much space goes to past versus future work depends on the call [[4]](#ref-faculty-snapp2023).
 
-Use the letter to explain your interest in the position and the contribution you would make. In a teaching or mentoring statement, connect experience to specific plans for this setting: what you have taught, how you helped someone learn, and how you would develop that work with the students or researchers there. [[2]](#ref-faculty-martin2017).
+Your cover letter is where you explain why *this* department makes sense and what you’d add to it. In a teaching or mentoring statement, tie what you’ve already done—what you’ve taught, how you’ve helped trainees grow—to concrete plans for the students and researchers at that institution [[2]](#ref-faculty-martin2017).
 
-Keep existing experience distinct from plans. Teaching-heavy positions may need a substantial teaching portfolio and an undergraduate research plan that fits the learners, time and facilities. An inclusion statement should connect relevant experience, methods and reflection to feasible contributions rather than claim values or activities the candidate cannot substantiate [[4]](#ref-faculty-snapp2023).
+Committees also look for a clean line between what you’ve actually done and what you plan to do. Teaching-heavy roles may expect a substantial teaching portfolio plus an undergraduate research plan that fits local schedules and lab equipment. Similarly, an inclusion statement lands best when it connects real experience, concrete practices, and honest reflection to feasible plans rather than lofty promises you can’t back up [[4]](#ref-faculty-snapp2023).
 
 <a id="faculty-readiness"></a>
 
 ### Test readiness with the research statement
 
-Drafting the statement can help you judge readiness. You need both an account of completed work and credible future projects. Organize the draft around four parts:
+Drafting your research statement is often the fastest way to find out whether your program is truly ready. You need both a solid track record and credible Year 1 projects, structured around four clear parts:
 
 <table>
 <colgroup>
@@ -73,7 +73,7 @@ Drafting the statement can help you judge readiness. You need both an account of
 </tbody>
 </table>
 
-The following planning sheet uses the hypothetical epithelial-injury program introduced in [Chalk talks](../06-communicating-research/05-elevator-pitches-and-chalk-talks.md#pitch-chalk-talk).
+The planning sheet below uses the epithelial-injury program introduced in [Chalk talks](../06-communicating-research/05-elevator-pitches-and-chalk-talks.md#pitch-chalk-talk).
 
 <a id="faculty-program-example"></a>**Example: turn a program into a research-statement plan**
 
@@ -92,35 +92,35 @@ The following planning sheet uses the hypothetical epithelial-injury program int
 **Conditions for starting**
  Confirm access to primary airway organoid cultures, a cue-clearance assay, sufficient single-cell facility capacity and a first researcher able to run the functional assay. State an alternative analysis or facility route if the preferred access is unavailable.
 
-Give the draft to readers with different roles: one who knows the field, one who can assess a related scientific question, and one who understands the prospective setting. Ask them to mark the first point where they lose the question, cannot distinguish the projects, or cannot see how the work starts. Revise the plan behind the prose when their answer exposes a missing comparison, dependency or boundary.
+Once you have a draft, hand it to three different readers: someone inside your field, a smart scientist in an adjacent area, and someone who knows the kind of institution you’re targeting. Ask them to mark the very first paragraph where they lose the big question, can’t tell the projects apart, or can’t picture how you’d get started. When they stumble over a missing comparison, dependency, or boundary with your PI, fix the underlying plan—not just the wording.
 
-Share the program summary and application materials with your referees, including the agreed boundary with your current lab. See [reference requests](03-cvs-resumes-letters-and-references.md#applications-references) for coordinating their submissions.
+Your referees will write much stronger letters when they have your program summary, draft materials, and the agreed boundary with your current lab so everything reinforces the same story. See [reference requests](03-cvs-resumes-letters-and-references.md#applications-references) for keeping multiple deadlines organized.
 
 <a id="faculty-interview"></a>
 
 ## Prepare for the interview
 
-Before a visit or remote interview, ask for the itinerary, audiences and presentation formats. Read recent work by the people you will meet. Prepare concise explanations of your previous contributions, initial projects, independence, possible funding routes and teaching experience. Discuss genuine scientific connections with prospective colleagues, and use meetings with recent hires to ask how the department supports a new group. [[2]](#ref-faculty-martin2017); [[4]](#ref-faculty-snapp2023).
+Before a campus visit or remote interview, ask for the schedule, who you’ll be meeting, and the exact formats for your talks. Skimming recent papers from the faculty on your itinerary makes 1-on-1 meetings far more rewarding, and having crisp explanations ready for your past work, starter projects, independence, funding ideas, and teaching saves you from rambling when you’re tired [[2]](#ref-faculty-martin2017). Look for genuine scientific overlap with prospective colleagues, and ask recent hires how well the department actually backs new PIs once the honeymoon ends [[4]](#ref-faculty-snapp2023).
 
-Match questions to the person who can answer them. A facility director can explain capacity, fees and sample preparation; a department chair can clarify teaching, review and space commitments; a recent hire can describe what support was available in practice; trainees can describe supervision and local research life. Record the answer, the person who gave it and what still needs written confirmation. For a resource your first project depends on, ask when you could use it and what would have to be arranged first.
+You’ll get far more useful answers when you aim each question at the person who actually owns that piece. A core director can tell you about capacity, user fees, and sample prep, while a department chair can clarify teaching loads, tenure review, and lab space. Recent hires know what support looks like in practice, and trainees will tell you what day-to-day research life feels like. Jotting down what you hear, who said it, and what still needs to go in writing saves a lot of guesswork later. For any resource your Year 1 project depends on, find out when you’d realistically get access and what has to be set up first.
 
-Visits also reveal leadership, trainee voice and how support changes over time. Ask who has authority over tenure or renewal and which assurances require another decision. Request useful meetings and access arrangements. Personal questions can be answered, redirected or declined according to your preferences and risk; a collegial visit does not create a duty to disclose private plans [[4]](#ref-faculty-snapp2023).
+Campus visits also show you how leadership operates, whether trainees have a voice, and how support evolves past year one. It helps to learn who actually holds authority over tenure or renewal and which promises still need sign-off from a dean or committee. You can always request specific meetings or accessibility arrangements. And if personal questions come up during a casual dinner or coffee, you’re completely free to answer, redirect, or decline as you see fit—a warm visit doesn’t oblige you to share private family or partner plans [[4]](#ref-faculty-snapp2023).
 
-For the job talk, use [Explaining research to an audience](../06-communicating-research/01-explaining-research-to-an-audience.md#audience-chapter), [Designing a presentation](../06-communicating-research/02-designing-a-presentation.md#slide-chapter) and [Delivering a talk and answering questions](../06-communicating-research/03-delivering-a-talk-and-answering-questions.md#delivery-chapter) to develop and rehearse a scientific explanation. For a chalk talk, use the [board-map method](../06-communicating-research/05-elevator-pitches-and-chalk-talks.md#pitch-chalk-talk): show the program overview, a comparison that distinguishes your proposed explanations, and how different findings would change the next experiment. Rehearse interruptions and returning to the map.
+For your seminar, [Explaining research to an audience](../06-communicating-research/01-explaining-research-to-an-audience.md#audience-chapter), [Designing a presentation](../06-communicating-research/02-designing-a-presentation.md#slide-chapter), and [Delivering a talk and answering questions](../06-communicating-research/03-delivering-a-talk-and-answering-questions.md#delivery-chapter) cover building and rehearsing a clear talk. For the chalk talk, lean on the [board-map method](../06-communicating-research/05-elevator-pitches-and-chalk-talks.md#pitch-chalk-talk): lay out the big picture, a discriminating comparison between competing explanations, and how different outcomes steer the next experiment—and practice handling interruptions and steering back to your map.
 
 <a id="faculty-offer"></a>
 
 ## Comparing and negotiating offers
 
-Once an offer exists, cost the first projects and compare their needs with the proposed support. Include staffing and running costs as well as equipment and space. Check when the resources become available and what restrictions apply: do salary amounts include benefits, for example, and must startup funds be spent by a particular date? Also discuss the teaching and service expected while you establish the group. Use these details to explain each request. [[1]](#ref-faculty-fox2017); [[4]](#ref-faculty-snapp2023).
+When an offer arrives, price out your first projects from the ground up and compare what they cost against what’s on the table. Don’t stop at equipment and bench space—include salaries, benefits, reagents, and core fees. Check *when* funds actually hit your account and what strings come attached, such as spending deadlines or whether salary lines include fringe benefits [[1]](#ref-faculty-fox2017). Talk through teaching and committee expectations during your startup years, too, so every item you ask for ties directly to getting the lab up and running [[4]](#ref-faculty-snapp2023).
 
-Clarify the salary period and any grant-funded share before comparing totals; nine- and twelve-month figures need not cover the same work period. Include core user fees, purchasing and appointment authority, fund release dates, restrictions, teaching/service timing and renewal or promotion duties. Rank requests against the program and personal constraints. Use only real alternatives; an invented competing offer cannot justify a negotiation [[1]](#ref-faculty-fox2017); [[4]](#ref-faculty-snapp2023).
+Before comparing salary numbers across offers, make sure you’re comparing like with like—nine-month and twelve-month salaries don’t cover the same period, and some posts expect part of your salary to come off grants [[1]](#ref-faculty-fox2017). Factor in core user fees, hiring and purchasing authority, fund release dates, teaching relief timing, and renewal or promotion criteria. Rank your requests by what your science and your life actually need. And only negotiate with real alternatives—inventing a fake competing offer can backfire badly [[4]](#ref-faculty-snapp2023).
 
-For the proposed epithelial program, access to an established single-cell facility could reduce the need to purchase equipment. Check its capacity, charges and sample-preparation support before removing those items from the budget. Airway-organoid culture, cue-clearance measurements, staffing and facility access must also be available when each project is due to begin.
+Going back to our epithelial-injury program, strong access to an existing single-cell core might let you skip buying expensive instruments—as long as you verify the core’s capacity, charges, and sample-prep support before crossing those items off your budget. You also need airway-organoid culture space, cue-clearance assays, your first hire, and core access lined up by the time each project is supposed to start.
 
-Use the same categories to compare offers, including the start date, teaching load, appointment or review timetable and personal constraints. Prioritize the requests that determine whether you can establish the program. Discuss alternatives when an item is unavailable—for example, funded facility access instead of equipment—and ask for the agreed resources and conditions in writing. Seek advice from recent hires and an experienced colleague who understands the local appointment system. [[1]](#ref-faculty-fox2017).
+Use the same yardsticks when weighing multiple offers, alongside start dates, teaching loads, review timelines, and personal priorities. Put your energy into the items that decide whether your program can actually launch. When a department can’t give you a specific piece of equipment, ask about creative substitutes—like guaranteed core-facility credits—and get every agreed term in writing. Running your draft numbers past recent hires and a trusted senior colleague who knows the local system is one of the highest-return moves you can make [[1]](#ref-faculty-fox2017).
 
-For the hypothetical epithelial program, a request sheet could look like this:
+For the epithelial-injury program, a negotiation sheet might look like this:
 
 <table>
 <colgroup>
@@ -164,9 +164,9 @@ For the hypothetical epithelial program, a request sheet could look like this:
 </tbody>
 </table>
 
-The written follow-up should lead with appreciation, then separate essential clarifications from ranked requests. Each request should name the work it enables. Avoid copying another applicant’s list: equipment access, teaching arrangements, appointment terms and negotiable items vary by institution and jurisdiction.
+When you send your written follow-up, open with genuine appreciation, then separate quick clarifying questions from your ranked requests—tying each request to the specific science it unlocks. Resist copying a friend’s startup wishlist, since core access, teaching norms, appointment rules, and what’s negotiable vary enormously across institutions and countries.
 
-Track material changes through the institution’s authorized final approval. An encouraging conversation, an intermediate letter or your signature may not settle every appointment condition. After accepting, plan approvals, space preparation, deliveries, staffing, teaching, award deadlines and housing against real lead times. Confirm how prior-lab data, materials, manuscripts and accounts can continue or transfer; acceptance alone neither authorizes that movement nor makes the new laboratory operational [[1]](#ref-faculty-fox2017); [[4]](#ref-faculty-snapp2023).
+Keep track of every revision until it passes the institution’s final authorized sign-off; an encouraging phone call, a draft memo, or even your signature doesn’t always finalize every condition [[1]](#ref-faculty-fox2017). Once you accept, map out ethics approvals, lab renovations, equipment lead times, hiring, teaching prep, grant deadlines, and housing against realistic calendars. And confirm in writing how data, reagents, manuscripts, and accounts from your prior lab will transfer or continue—signing an offer letter doesn’t automatically authorize moving materials or make the new bench ready on day one [[4]](#ref-faculty-snapp2023).
 
 <a id="faculty-references"></a>
 

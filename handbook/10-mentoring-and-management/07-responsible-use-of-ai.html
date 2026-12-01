@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Responsible use of AI in life-science research – Life Science Research Handbook</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../10-mentoring-and-management/08-research-integrity-and-handling-errors.html" rel="next">
+<link href="../10-mentoring-and-management/06-feedback-and-conflict.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d691c7c7c10039d91e32a5f97934d048.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../assets/styles/styles.css">
+<link rel="stylesheet" href="../assets/styles/web.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../10-mentoring-and-management/01-mentoring.html">Work culture and management</a></li><li class="breadcrumb-item"><a href="../10-mentoring-and-management/07-responsible-use-of-ai.html">Responsible use of AI in life-science research</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Life Science Research Handbook</a> 
+        <div class="sidebar-tools-main">
+    <a href="../life-science-research-handbook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About this handbook</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Research strategy and project design</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../01-research-strategy/01-choosing-a-scientific-problem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Choosing a scientific problem</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../01-research-strategy/02-developing-ideas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Developing ideas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../01-research-strategy/03-connecting-questions-models-and-experiments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Connecting questions, models and experiments</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../01-research-strategy/04-planning-and-reviewing-a-research-project.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Planning and reviewing a research project</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">Reading the literature</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../02-reading-the-literature/01-keeping-up-with-the-literature.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Keeping up with the literature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../02-reading-the-literature/02-understanding-a-research-paper.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Understanding a research paper</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../02-reading-the-literature/03-comparing-and-synthesizing-papers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Comparing and synthesizing papers</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Data visualization</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../03-data-visualization/01-choosing-a-figure-or-table.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Choosing a figure or table</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../03-data-visualization/02-showing-observations-and-uncertainty.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Showing observations and uncertainty</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../03-data-visualization/03-color-symbols-and-accessibility.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Color, symbols and accessibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../03-data-visualization/04-biological-images.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Biological images</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../03-data-visualization/05-specialized-displays-and-explanatory-diagrams.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Specialized displays and explanatory diagrams</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../03-data-visualization/06-preparing-figures-for-publication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preparing figures for publication</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">Writing a paper</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../04-writing-a-paper/01-planning-the-paper.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Planning the paper</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../04-writing-a-paper/02-titles-abstracts-and-introductions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Titles, abstracts and introductions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../04-writing-a-paper/03-methods-results-and-figure-legends.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Methods, results and figure legends</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../04-writing-a-paper/04-discussion-and-conclusions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Discussion and conclusions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../04-writing-a-paper/05-drafting-reviewing-and-revising-a-paper.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Drafting, reviewing and revising a paper</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Writing and defending a thesis</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../05-writing-a-thesis/01-from-thesis-plan-to-finished-text.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">From thesis plan to finished text</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../05-writing-a-thesis/02-defending-a-thesis-and-qualifying-exams.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Defending a thesis and qualifying exams</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false">
+ <span class="menu-text">Communicating research</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06-communicating-research/01-explaining-research-to-an-audience.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Explaining research to an audience</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06-communicating-research/02-designing-a-presentation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Designing a presentation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06-communicating-research/03-delivering-a-talk-and-answering-questions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Delivering a talk and answering questions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06-communicating-research/04-posters.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Posters</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06-communicating-research/05-elevator-pitches-and-chalk-talks.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Elevator pitches and chalk talks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06-communicating-research/06-meetings-networking-and-collaborations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Scientific meetings, networking, and building collaborations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Writing grants and fellowships</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../07-grants-and-fellowships/01-choosing-an-opportunity-and-planning-the-application.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Choosing an opportunity and planning the application</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../07-grants-and-fellowships/02-writing-the-proposal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Writing the proposal</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../07-grants-and-fellowships/03-funding-interviews-and-preparing-for-an-award.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Funding interviews and preparing for an award</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
+ <span class="menu-text">Publishing</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../08-publishing/01-choosing-a-journal-and-submitting-a-paper.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Choosing a journal and submitting a paper</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../08-publishing/02-reviewing-a-manuscript.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Reviewing a manuscript</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../08-publishing/03-responding-to-peer-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Responding to peer review</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../08-publishing/04-rejection-transfer-and-published-reviews.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Rejection, transfer and published reviews</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../08-publishing/05-preprints-and-open-peer-review.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preprints, open peer review, and post-publication discourse</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false">
+ <span class="menu-text">Career development</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../09-career-development/01-exploring-career-options.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Exploring career options</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../09-career-development/02-choosing-an-advisor-and-research-environment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Choosing an advisor and research environment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../09-career-development/03-cvs-resumes-letters-and-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CVs, resumes, letters and references</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../09-career-development/04-finding-and-applying-for-positions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Finding and applying for positions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../09-career-development/05-finding-a-group-leader-position.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Finding a group leader position</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../09-career-development/06-career-transitions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Career transitions</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Work culture and management</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/01-mentoring.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mentoring</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/02-lab-manuals-and-shared-expectations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lab manuals and shared expectations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/03-leading-and-reviewing-a-research-group.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Leading and reviewing a research group</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/04-collaboration-authorship-and-credit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Collaboration, authorship and credit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/05-sustainable-and-inclusive-research-workplaces.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Sustainable and inclusive research workplaces</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/06-feedback-and-conflict.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Feedback and conflict</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/07-responsible-use-of-ai.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Responsible use of AI in life-science research</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10-mentoring-and-management/08-research-integrity-and-handling-errors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Research integrity, ethics, and handling errors</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="1">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#ai-help-vs-mislead" id="toc-ai-help-vs-mislead" class="nav-link active" data-scroll-target="#ai-help-vs-mislead">Where AI helps and where it misleads</a></li>
+  <li><a href="#ai-hard-boundaries" id="toc-ai-hard-boundaries" class="nav-link" data-scroll-target="#ai-hard-boundaries">Hard boundaries</a></li>
+  <li><a href="#ai-disclosure" id="toc-ai-disclosure" class="nav-link" data-scroll-target="#ai-disclosure">Disclosing AI use in published work</a></li>
+  <li><a href="#ai-lab-norms" id="toc-ai-lab-norms" class="nav-link" data-scroll-target="#ai-lab-norms">Setting shared norms in your lab</a></li>
+  <li><a href="#ai-references" id="toc-ai-references" class="nav-link" data-scroll-target="#ai-references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../10-mentoring-and-management/01-mentoring.html">Work culture and management</a></li><li class="breadcrumb-item"><a href="../10-mentoring-and-management/07-responsible-use-of-ai.html">Responsible use of AI in life-science research</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="ai-chapter" class="quarto-section-identifier">Responsible use of AI in life-science research</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>AI tools now sit inside almost every stage of a life-science project—code editors, literature searchers, statistical notebooks, manuscript drafts, and multi-step agents that plan and run analyses. Most researchers aren’t asking <em>whether</em> to use these tools anymore; they’re trying to figure out where legitimate help ends and scientific corner-cutting begins.</p>
+<p>One reality check up front: specific AI rules are a moving target. Universities, funders, and journals each maintain their own policies, and they update them fast as chat tools evolve into autonomous research agents. What <em>has</em> already stabilized across major publishers, funding bodies, and practicing computational biologists is a shared core of principles: human accountability never transfers to a model, outputs must be independently verified, confidential material stays out of unsecured systems, and substantive AI use gets disclosed plainly <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-helmy2025">[5]</a>; <a href="#ref-ai-natureportfolioai">[7]</a>. Treat this chapter as a durable playbook built on those shared principles, and always check the current policy of your institution, funder, or target journal before submitting a paper, grant, or review.</p>
+<section id="ai-help-vs-mislead" class="level2">
+<h2 class="anchored" data-anchor-id="ai-help-vs-mislead">Where AI helps and where it misleads</h2>
+<p>The cleanest way to judge an AI workflow is to ask a simple question: <em>are you accelerating a decision you already understand and can verify, or are you outsourcing scientific judgment?</em> When you already know the biological question, statistical test, or algorithm you want, an LLM saves real hours. When you hand over the reasoning itself, fluent output starts disguising subtle errors as progress <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-smith2024llm">[9]</a>.</p>
+<p>In day-to-day lab work, LLMs earn their keep on bounded, testable tasks. They are genuinely useful for polishing idiomatic English—a real equity boost for non-native English speakers facing language bias in peer review—and for sketching rough outlines when you’re stuck on a blank page <a href="#ref-ai-smith2024llm">[9]</a>. On the computational side, they excel at syntax lookup across Python, R, and Bash, refactoring messy scripts, and drafting unit tests or input assertions for classic bioinformatics traps like gene-ID conversion errors, swapped sample labels, missing metadata, or mismatched reference genomes <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-smith2024llm">[9]</a>. They can also surface grey literature (NGO or government reports missed by standard indices), build quick triage summaries of open-access papers before you read them in full, and run a final cross-section consistency sweep across main text, supplementary methods, figures, and code <em>after</em> co-authors finish human review <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-smith2024llm">[9]</a>.</p>
+<p>Where AI misleads is subtler than obvious nonsense. Four failure modes show up repeatedly:</p>
+<ul>
+<li><strong>Fluent hallucinations and the halo effect.</strong> Confident prose lulls even domain experts into trusting wrong numbers, inverted trends, and fabricated references <a href="#ref-ai-smith2024llm">[9]</a>. Checking that a DOI resolves isn’t enough anymore: a model can cite a real paper with the exact right title while misstating its findings or confusing biomass with organism counts <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-smith2024llm">[9]</a>. Hard-to-audit tasks like summarizing a long paper or a two-hour meeting carry the highest risk of uncritical trust.</li>
+<li><strong>Sycophancy and accelerated p-hacking.</strong> Chatbots are tuned to agree. Ask <em>“how can I smooth these curves?”</em> or <em>“which test gives a significant result?”</em> and a model will happily suggest outlier drops, axis rescalings, or alternative normalizations until <em>p</em> crosses 0.05—turning exploratory tinkering into unauditable data manipulation <a href="#ref-ai-auslander2026">[1]</a>.</li>
+<li><strong>“Vibe-coding” in scientific analysis.</strong> Code that runs without crashing and outputs a clean plot can still hide an indexing bug, wrong normalization, or biological assumption error that breaks the conclusion <a href="#ref-ai-auslander2026">[1]</a>. If you couldn’t derive the underlying algorithmic logic yourself—or test it against a reconstructed input-output case—don’t put AI-generated code in a research pipeline <a href="#ref-ai-auslander2026">[1]</a>.</li>
+<li><strong>The illusion of understanding in predictive AI.</strong> Teams adopting broader machine-learning or deep-learning models face a parallel trap: chasing a narrow benchmark score while skipping naive and simple baselines (such as random forests or linear models), never testing parameter recovery on synthetic ground-truth data, ignoring physical or biological constraints, and failing to check out-of-distribution generalization or separate statistical (aleatoric) from systematic (epistemic) uncertainty <a href="#ref-ai-crilly2025">[2]</a>.</li>
+</ul>
+<p>Autonomous <strong>agentic AI</strong> systems—which chain together planning, search, code execution, and file edits—raise the stakes further. Because an agent acts across multiple steps, it is easy to lose track of <em>why</em> a methodological branch was taken or which files changed. Treat any agent as an untrusted tool under least-privilege permissions, never as an independent scientist <a href="#ref-ai-ec2026genai">[4]</a>. Insert explicit human validation checkpoints before major analytical decisions, keep raw data read-only to prevent irreversible deletion, watch for software-license or copyright violations, and never let an agent submit unreviewed pull requests that waste open-source maintainers’ time <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-ec2026genai">[4]</a>.</p>
+<p>The risk-tier map below adapts Nature Portfolio’s traffic-light model alongside computational-biology and European Research Area guidance so you can triage a task before prompting <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-natureportfolioai">[7]</a>.</p>
+<div id="fig-ai-risk-tiers" class="handbook-plot quarto-float quarto-figure quarto-figure-center anchored" alt="Three-column risk and confidentiality triage for AI in life-science research showing escalating oversight from left to right: Low risk Assistive (language editing, formatting, syntax lookup, unit tests; keep confidential data out and check venue disclosure rules), Moderate risk Substantive (outlining, literature triage, code refactoring, consistency checks; predefine tests, add human checkpoints, and disclose tool, scope, and verification), and High risk Prohibited (uploading peer or grant reviews to public models, listing or citing AI as an author, generating or altering primary data or bioimages; hard stop).">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ai-risk-tiers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../assets/images/diagram-ai-risk-tiers.png" class="handbook-plot img-fluid figure-img" style="width:5.5in" alt="Three-column risk and confidentiality triage for AI in life-science research showing escalating oversight from left to right: Low risk Assistive (language editing, formatting, syntax lookup, unit tests; keep confidential data out and check venue disclosure rules), Moderate risk Substantive (outlining, literature triage, code refactoring, consistency checks; predefine tests, add human checkpoints, and disclose tool, scope, and verification), and High risk Prohibited (uploading peer or grant reviews to public models, listing or citing AI as an author, generating or altering primary data or bioimages; hard stop).">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ai-risk-tiers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Triaging AI tasks into low-risk assistive, moderate-risk substantive, and prohibited red-line tiers clarifies when human checkpoints, disclosure, or a hard stop are required. Original schematic diagram.
+</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Risk tier</th>
+<th>Typical research tasks</th>
+<th>Required guardrails</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Low-risk assistive</strong></td>
+<td>Spelling, grammar, and clarity edits; formatting; syntax lookup for a method you chose; drafting unit tests</td>
+<td>Keep confidential data out of public tools; confirm edits didn’t change scientific meaning; check venue disclosure rules <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-natureportfolioai">[7]</a>; <a href="#ref-ai-plosai">[8]</a></td>
+</tr>
+<tr class="even">
+<td><strong>Caution (substantive)</strong></td>
+<td>Literature triage; outlining; debugging or refactoring analysis scripts; post-review consistency checks; conceptual schematics</td>
+<td>Predefine statistical tests yourself; audit every line, claim, and primary source; keep versions/logs when needed; disclose tool, scope, and verification <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-plosai">[8]</a></td>
+</tr>
+<tr class="odd">
+<td><strong>Not permitted (red line)</strong></td>
+<td>Listing or citing AI as an author; generating or altering primary data or biological images; delegating test selection or peer/grant review judgment; uploading sensitive or unpublished work to unsecured models</td>
+<td>Hard stop—use deterministic version-controlled scripts, human expert judgment, and governed secure tools instead <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-dfg2026ai">[3]</a>; <a href="#ref-ai-icmjeai">[6]</a>; <a href="#ref-ai-natureportfolioai">[7]</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ai-hard-boundaries" class="level2">
+<h2 class="anchored" data-anchor-id="ai-hard-boundaries">Hard boundaries</h2>
+<p>Policies differ on edge cases like translation tools, but four hard boundaries hold across virtually every major publisher, funder, and research-integrity code.</p>
+<section id="no-ai-authorshipand-no-citing-ai-as-an-author" class="level3">
+<h3 class="anchored" data-anchor-id="no-ai-authorshipand-no-citing-ai-as-an-author">No AI authorship—and no citing AI as an author</h3>
+<p>Under ICMJE recommendations, authorship requires meeting all four criteria together: substantial intellectual contribution, drafting or critical revision, final approval, and public accountability for accuracy and integrity <a href="#ref-ai-icmjeai">[6]</a>. An AI system cannot give consent, investigate an error, or answer for a retraction. Neither chatbots nor agents can be listed as authors or co-authors, and you shouldn’t cite a chatbot as an author in a reference list <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-icmjeai">[6]</a>. Human authors own every hypothesis, interpretation, limitation, citation, and check against plagiarism <a href="#ref-ai-icmjeai">[6]</a>; <a href="#ref-ai-plosai">[8]</a>.</p>
+</section>
+<section id="primary-data-statistics-and-biological-image-integrity" class="level3">
+<h3 class="anchored" data-anchor-id="primary-data-statistics-and-biological-image-integrity">Primary data, statistics, and biological image integrity</h3>
+<p>Never use generative AI to create, alter, denoise, fill in, or cosmetically enhance raw experimental data, primary analytical outputs, blots, or microscopy images <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-natureportfolioai">[7]</a>; <a href="#ref-ai-plosai">[8]</a>. Photorealistic AI-generated images (deepfakes) of specimens or gels are prohibited, and all quantitative processing and publication plots should run through deterministic, version-controlled scripts (R or Python in Git with pinned Conda or Docker environments) rather than direct chatbot outputs <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-crilly2025">[2]</a>; <a href="#ref-ai-natureportfolioai">[7]</a>. Predefine statistical tests before looking at outcomes and compute all results in deterministic software <a href="#ref-ai-auslander2026">[1]</a>. Archive raw data and unmodified images so you can supply them if integrity questions arise <a href="#ref-ai-plosai">[8]</a>.</p>
+<p>Note the boundary between primary data and conceptual artwork: some publishers (such as PLOS) allow AI-assisted illustrative or summary schematics—if they never misrepresent primary data, expose sensitive inputs, or violate copyright licenses, and are disclosed in the figure legend—while others restrict AI imagery more tightly <a href="#ref-ai-natureportfolioai">[7]</a>; <a href="#ref-ai-plosai">[8]</a>. Check the target journal’s figure policy before generating even a schematic.</p>
+</section>
+<section id="confidentiality-of-sensitive-and-unpublished-data" class="level3">
+<h3 class="anchored" data-anchor-id="confidentiality-of-sensitive-and-unpublished-data">Confidentiality of sensitive and unpublished data</h3>
+<p>Treat anything pasted into a public consumer chatbot as potentially logged, retained, or used for model training <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-ec2026genai">[4]</a>. A three-tier data rule keeps daily choices clear <a href="#ref-ai-auslander2026">[1]</a>:</p>
+<ol type="1">
+<li><strong>Protect:</strong> Raw sequences, clinical or patient records, identifiable personal data, proprietary materials, and dual-use or research-security data never enter public LLMs without explicit institutional authorization and a verified lawful basis <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-ec2026genai">[4]</a>. Legacy confidentiality agreements still bind you even if they predate LLMs <a href="#ref-ai-smith2024llm">[9]</a>.</li>
+<li><strong>Obtain permissions:</strong> Unpublished manuscripts, preliminary results, custom algorithms, and collaborator drafts require co-author and institutional consent plus verified non-training privacy controls <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-ec2026genai">[4]</a>.</li>
+<li><strong>Use responsibly:</strong> Public data, general concepts, package discovery, and de-identified syntax queries carry low confidentiality risk <a href="#ref-ai-auslander2026">[1]</a>.</li>
+</ol>
+<p>Watch out for <strong>third-party AI tools</strong> sneaking into meetings. Automated AI note-takers and transcription bots can quietly ingest unpublished data or grant ideas during a video call. Tell collaborators up front if you plan to use an AI summarizer—getting consent and explaining data protection—and disable external meeting bots during confidential discussions <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-smith2024llm">[9]</a>.</p>
+</section>
+<section id="strict-confidentiality-and-human-judgment-in-peer-and-grant-review" class="level3">
+<h3 class="anchored" data-anchor-id="strict-confidentiality-and-human-judgment-in-peer-and-grant-review">Strict confidentiality and human judgment in peer and grant review</h3>
+<p>Peer review and grant evaluation carry the strictest AI boundaries in science. Manuscripts and proposals are entrusted to you in confidence; uploading them, summarizing them, or pasting revealing excerpts into a public AI tool breaches confidentiality, jeopardizes authors’ IP, and risks feeding unpublished discoveries into commercial training data <a href="#ref-ai-dfg2026ai">[3]</a>; <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-plosai">[8]</a>. Never delegate core evaluation of novelty, rigor, evidence sufficiency, or an accept/reject recommendation to AI <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-natureportfolioai">[7]</a>. Beyond confidentiality, models trained on existing discourse exhibit <strong>status quo bias</strong>—rating conventional proposals more favorably than paradigm-shifting ideas—and fluent AI drafts induce automation bias <a href="#ref-ai-dfg2026ai">[3]</a>.</p>
+<p>Exact rules vary sharply across organizations, so check the invitation letter first:</p>
+<ul>
+<li><strong>Strict upload bans:</strong> PLOS bars reviewers and editors from uploading unpublished submissions, summaries, or revealing comments to <em>any</em> generative AI tool, allowing only narrow non-confidential support (such as polishing generic phrasing with no manuscript details) with disclosure—and warns that non-compliant AI review can trigger institutional notification, removal from editorial boards, and even post-publication retraction of the article regardless of its scientific merit <a href="#ref-ai-plosai">[8]</a>. Major funders such as the NIH and CIHR similarly restrict or prohibit AI in proposal review <a href="#ref-ai-helmy2025">[5]</a>.</li>
+<li><strong>Conditional secure support:</strong> DFG Form 4.04 permits strictly supportive AI tasks in proposal review (background literature lookup, expanding your own directional notes, structural editing) <em>only</em> if core judgment stays human, substantive use is disclosed in a few explanatory sentences, and the system runs (1) strictly locally on your device, (2) on a trusted university or public-institute server, or (3) under a contractual cloud license with no-training, no-logging, and no-storage actively enabled <a href="#ref-ai-dfg2026ai">[3]</a>. Uploading entrusted proposal content into a training-enabled LLM can constitute formal scientific misconduct under DFG rules <a href="#ref-ai-dfg2026ai">[3]</a>.</li>
+</ul>
+<p>On the applicant side, never embed <strong>hidden prompts</strong>—white-on-white text, tiny fonts, or metadata instructions meant to steer an AI reviewer—inside a proposal or manuscript; funders explicitly prohibit hidden prompts as adversarial manipulation <a href="#ref-ai-ec2026genai">[4]</a>.</p>
+</section>
+</section>
+<section id="ai-disclosure" class="level2">
+<h2 class="anchored" data-anchor-id="ai-disclosure">Disclosing AI use in published work</h2>
+<p>Transparent disclosure lets readers and editors tell responsible assistance apart from hidden fabrication. Disclosure norms are still converging internationally—for example, through the World Conference on Research Integrity’s global reporting standard effort—so exact rules vary by venue <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-plosai">[8]</a>.</p>
+<p>One practical boundary bridges most policies: separate <strong>routine technical editing</strong> from <strong>substantive assistance</strong> <a href="#ref-ai-ec2026genai">[4]</a>. Purely mechanical aids—spellchecking, basic grammar fixes, or formatting—generally do not require disclosure under PLOS, DFG, or European Research Area guidance <a href="#ref-ai-dfg2026ai">[3]</a>; <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-plosai">[8]</a>. Any AI use that shapes human judgment, generates or develops analysis scripts or code, assists with literature screening or drafting, or produces illustrative figures <em>does</em> require disclosure <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-icmjeai">[6]</a>; <a href="#ref-ai-plosai">[8]</a>. Because ICMJE asks authors to report AI-assisted writing help in both the cover letter and Acknowledgments, and Nature Portfolio encourages declaring even low-risk assistive uses to build trust, err on the side of disclosing whenever a policy is ambiguous <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-icmjeai">[6]</a>; <a href="#ref-ai-natureportfolioai">[7]</a>.</p>
+<p>Make every disclosure concrete rather than boilerplate. Follow PLOS’s three-part standard—echoed by European Research Area guidance—by stating: <strong>(1) the tool name and version</strong>, <strong>(2) how it was used and which parts of the paper, code, or figures were affected</strong>, and <strong>(3) how you verified the outputs</strong> <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-helmy2025">[5]</a>; <a href="#ref-ai-plosai">[8]</a>. Because generative and agentic models are non-deterministic, also decide whether to archive prompts, logs, model versions, and parameters whenever they are needed to audit or reproduce a methodological step <a href="#ref-ai-ec2026genai">[4]</a>.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Type of AI assistance</th>
+<th>Typical disclosure rule</th>
+<th>Standard placement</th>
+<th>What to state</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Basic spelling, grammar, or formatting</strong></td>
+<td>Usually exempt (PLOS, DFG, EC ERA); optional or required at some ICMJE/Nature venues</td>
+<td>Acknowledgments (if disclosed) + cover letter where required</td>
+<td>Tool/version; confirmation edits stayed strictly editorial <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-icmjeai">[6]</a>; <a href="#ref-ai-plosai">[8]</a></td>
+</tr>
+<tr class="even">
+<td><strong>Substantive writing support, translation, or consistency checks</strong></td>
+<td>Required (recommended for translation)</td>
+<td>Acknowledgments (+ cover letter for ICMJE journals)</td>
+<td>Tool/version, exact scope (e.g., post-review consistency check), and human audit <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-icmjeai">[6]</a>; <a href="#ref-ai-plosai">[8]</a></td>
+</tr>
+<tr class="odd">
+<td><strong>Analysis scripts, debugging, or unit tests</strong></td>
+<td>Required (PLOS, EC ERA substantial use)</td>
+<td>Methods (or Code Availability subsection)</td>
+<td>Tool/version, affected scripts/tests, and how code was audited and benchmarked <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-plosai">[8]</a></td>
+</tr>
+<tr class="even">
+<td><strong>Illustrative schematics</strong> <em>(never primary data)</em></td>
+<td>Required (verify journal allows illustrative AI art)</td>
+<td>Relevant figure legend (+ Methods if workflow-relevant)</td>
+<td>Tool/version, visual element generated, copyright compliance, accuracy check <a href="#ref-ai-icmjeai">[6]</a>; <a href="#ref-ai-plosai">[8]</a></td>
+</tr>
+<tr class="odd">
+<td><strong>Permitted supportive use in review</strong></td>
+<td>Required for substantive support (where allowed)</td>
+<td>Review form or decision letter</td>
+<td>Permissible purpose, extent of support, and human ownership of merit judgment <a href="#ref-ai-dfg2026ai">[3]</a>; <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-plosai">[8]</a></td>
+</tr>
+</tbody>
+</table>
+<div class="example-indent block" data-inset="(left: 12pt)" data-breakable="true">
+<div class="worked-example block" data-fill="rgb(&quot;f5f7f8&quot;)" data-inset="12pt" data-radius="3pt" data-breakable="true">
+<div class="block" data-sticky="true">
+<p><strong>Example: concrete AI-use disclosure notes</strong></p>
+</div>
+<p><strong>In Acknowledgments (language and consistency assistance):</strong> During final revision, the authors used ChatGPT (GPT-4o, OpenAI) solely to check grammatical clarity for non-native English phrasing and to flag numerical inconsistencies across the main text, tables, and supplementary methods after co-author review. Every suggested edit was verified against the underlying analysis scripts by the corresponding author; all scientific ideas, interpretations, and conclusions are solely those of the authors.</p>
+<p><strong>In Methods (computational pipeline assistance):</strong> An LLM coding assistant (Claude 3.7 Sonnet, Anthropic) was used to draft unit tests for sample-label matching and to refactor plotting scripts in R (v4.4.1). All statistical tests were predefined by the authors and executed deterministically in R; every line of AI-assisted code was audited manually and verified against synthetic datasets with known ground-truth parameters before generating study results.</p>
+</div>
+</div>
+</section>
+<section id="ai-lab-norms" class="level2">
+<h2 class="anchored" data-anchor-id="ai-lab-norms">Setting shared norms in your lab</h2>
+<p>Silence is the worst lab AI policy. When a PI never brings up AI in lab meeting, trainees are left guessing whether a coding assistant is encouraged, tolerated, or an unspoken offense—and people who fear judgment hide legitimate uses instead of asking how to verify them.</p>
+<p>Start with a candid group conversation rather than a top-down memo. Walk through two or three real tasks from your lab’s own work—debugging an expression script, triaging a methods paper, tightening a fellowship abstract—and examine a real failure together, like a hallucinated citation or a plausible script that silently drops missing values. Turn that discussion into short, living norms in your <a href="../10-mentoring-and-management/02-lab-manuals-and-shared-expectations.html#manuals-chapter">lab manual</a>, and record project-specific data or tool permissions in your <a href="../10-mentoring-and-management/04-collaboration-authorship-and-credit.html#collaboration-chapter">collaboration agreement</a>.</p>
+<p>Three habits make lab-level norms stick:</p>
+<ul>
+<li><strong>Protect skill building, not just speed.</strong> Relying on AI too early in a PhD or postdoc can erode the core skills—formulating hypotheses, checking statistical assumptions, debugging code, structuring an argument—needed to catch AI mistakes later <a href="#ref-ai-auslander2026">[1]</a>; <a href="#ref-ai-helmy2025">[5]</a>. Judge assistance by task-specific competence: looking up R syntax for a mixed model you understand differs from letting an LLM choose the model and interpret the biology. A group may adopt a local training norm—like having trainees draft their first Results or Discussion section themselves before using AI to critique clarity—as long as it’s framed as an educational choice for that lab, not a universal publishing ban.</li>
+<li><strong>Build a stigma-free disclosure culture.</strong> Studies cited in the European Commission’s living guidelines show that disclosing AI writing help can unfairly lower perceived quality scores, pushing honest researchers toward underreporting <a href="#ref-ai-ec2026genai">[4]</a>. Both PLOS and the EC ERA Forum stress that honest disclosure must not be penalized <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-plosai">[8]</a>. Model transparency in your own scripts and drafts, ask <em>“how did you verify this?”</em> rather than <em>“did you use AI?”</em>, and keep internal norms advisory and revisable outside hard integrity and confidentiality lines.</li>
+<li><strong>Provide safe tools and revisit the rules.</strong> Telling a lab not to paste unpublished data into consumer chatbots works far better when you point them to your institution’s locally hosted or governed AI environment—and track which model versions the group relies on, since silent updates can shift behavior mid-project <a href="#ref-ai-ec2026genai">[4]</a>; <a href="#ref-ai-helmy2025">[5]</a>. Put a 15-minute AI-norms check on the lab calendar once or twice a year so your written guidance keeps pace with the tools your team actually uses <a href="#ref-ai-helmy2025">[5]</a>.</li>
+</ul>
+<div id="ai-checklist" class="callout callout-style-default callout-note callout-titled" title="Quick check before you share or submit">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Quick check before you share or submit
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Current policy checked:</strong> I’ve verified the latest AI rules for our institution, funder, and target journal (or review invitation).</li>
+<li><strong>Human ownership intact:</strong> Every hypothesis, statistical test choice, interpretation, and conclusion is ours; no AI tool is listed or cited as an author.</li>
+<li><strong>Outputs verified:</strong> AI-assisted code was audited line by line and tested against deterministic benchmarks or synthetic controls; every cited paper was checked for both existence <em>and</em> actual content.</li>
+<li><strong>Data and images clean:</strong> Primary data, statistical calculations, and biological images were never generated or altered by generative AI; all plots come from version-controlled scripts.</li>
+<li><strong>Confidentiality protected:</strong> No clinical, identifiable, proprietary, or unpublished review material entered an unsecured public AI tool or an unconsented AI meeting note-taker.</li>
+<li><strong>Disclosure ready:</strong> Any substantive AI use is documented with tool name/version, exact scope, and verification method in the right section (Methods, Acknowledgments, figure legend, cover letter, or review form).</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="ai-references" class="level2">
+<h2 class="anchored" data-anchor-id="ai-references">References</h2>
+<div class="chapter-references" typst:text:size="9.5pt">
+<div class="block" data-breakable="false">
+<ol type="1">
+<li><p><span id="ref-ai-auslander2026"><a href="https://doi.org/10.1371/journal.pcbi.1014882">Auslander, N. (2026). <strong>Ten simple rules for responsible use of AI and LLMs in computational biology.</strong> <em>PLOS Computational Biology</em>, 22(10), e1014882.</a></span></p></li>
+<li><p><span id="ref-ai-crilly2025"><a href="https://doi.org/10.1371/journal.pcbi.1013259">Crilly, A., Malivert, A., Jørgensen, A. C. S., Heaney, C. E., Vera Gonzalez, G. I., Ghosh, M., Fernandez Perez, M., Mieskolainen, M. M., Azzouzi, M., &amp; Li, Z. (2025). <strong>Ten simple rules for navigating AI in science.</strong> <em>PLOS Computational Biology</em>, 21(7), e1013259.</a></span></p></li>
+<li><p><span id="ref-ai-dfg2026ai"><a href="https://www.dfg.de/">Deutsche Forschungsgemeinschaft (DFG). (2026). <strong>Guideline on the Use of Artificial Intelligence in the Review Process.</strong> Form 4.04 (03/26).</a></span></p></li>
+<li><p><span id="ref-ai-ec2026genai"><a href="https://european-research-area.ec.europa.eu/">European Commission, Directorate-General for Research and Innovation, ERA Forum. (2026). <strong>Living guidelines on the responsible use of generative AI in research.</strong> Fourth edition, October 2026.</a></span></p></li>
+<li><p><span id="ref-ai-helmy2025"><a href="https://doi.org/10.1371/journal.pcbi.1013588">Helmy, M., Jin, L., Alhossary, A., Mansour, T., Pellagrina, D., &amp; Selvarajoo, K. (2025). <strong>Ten simple rules for optimal and careful use of generative AI in science.</strong> <em>PLOS Computational Biology</em>, 21(10), e1013588.</a></span></p></li>
+<li><p><span id="ref-ai-icmjeai"><a href="https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html">International Committee of Medical Journal Editors (ICMJE). (n.d.). <strong>Defining the Role of Authors and Contributors.</strong> <em>ICMJE Recommendations</em>.</a></span></p></li>
+<li><p><span id="ref-ai-natureportfolioai"><a href="https://www.nature.com/nature-portfolio/editorial-policies/ai">Nature Portfolio. (n.d.). <strong>Artificial Intelligence (AI).</strong> <em>Nature Portfolio Editorial Policies</em>.</a></span></p></li>
+<li><p><span id="ref-ai-plosai"><a href="https://journals.plos.org/plosone/s/ethical-publishing-practice">PLOS. (n.d.). <strong>Ethical Publishing Practice: Artificial Intelligence Tools and Technologies.</strong> <em>PLOS One Editorial and Publishing Policies</em>.</a></span></p></li>
+<li><p><span id="ref-ai-smith2024llm"><a href="https://doi.org/10.1371/journal.pcbi.1011767">Smith, G. R., Bello, C., Bialic-Murphy, L., Clark, E., Delavaux, C. S., Fournier de Lauriere, C., van den Hoogen, J., Lauber, T., Ma, H., Maynard, D. S., Mirman, M., Mo, L., Rebindaine, D., Reek, J. E., Werden, L. K., Wu, Z., Yang, G., Zhao, Q., Zohner, C. M., &amp; Crowther, T. W. (2024). <strong>Ten simple rules for using large language models in science, version 1.0.</strong> <em>PLOS Computational Biology</em>, 20(1), e1011767.</a></span></p></li>
+</ol>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+
+/* Keep the authored topic/chapter hierarchy and identify the current page. */
+
+document.addEventListener('DOMContentLoaded', () => {
+
+  document.querySelector('#quarto-sidebar a.sidebar-link.active')?.setAttribute('aria-current', 'page');
+
+});
+
+</script>
+
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../10-mentoring-and-management/06-feedback-and-conflict.html" class="pagination-link" aria-label="Feedback and conflict">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Feedback and conflict</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../10-mentoring-and-management/08-research-integrity-and-handling-errors.html" class="pagination-link" aria-label="Research integrity, ethics, and handling errors">
+        <span class="nav-page-text">Research integrity, ethics, and handling errors</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

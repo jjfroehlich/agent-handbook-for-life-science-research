@@ -6,101 +6,107 @@
 
 # Drafting, reviewing and revising a paper
 
-Writing can reveal that you have not explained why an experiment supports a conclusion. Resolve such problems before polishing sentences. As the draft develops, check the evidence, arrange the results so readers can follow the reasoning, and then edit the paragraphs and sentences. New findings or feedback may require you to revisit earlier decisions.
+Nothing exposes a shaky link in your reasoning faster than trying to write it down. When you notice you haven’t actually explained why an experiment supports a claim, fix that before you spend an hour polishing sentences. The cleanest path through a draft works from the outside in: lock down the evidence, arrange the argument so readers can follow it, and only then tune paragraphs and prose—knowing that fresh data or sharp feedback may pull you back a step along the way.
 
-The examples use the fictional [Brake study](01-planning-the-paper.md#brake-case), inspired by Tang and colleagues (2024) [[12]](#ref-revision-tang2024).
+The examples below continue the [Brake study](01-planning-the-paper.md#brake-case), inspired by Tang and colleagues (2024) [[12]](#ref-revision-tang2024).
 
 <a id="revision-start"></a>
 
 ## Starting a draft
 
-The main workflow below concerns a research paper. For a review article, choose the form that serves its purpose. An integrative review connects findings around questions, disagreements and methodological limits; a descriptive review can introduce selected studies individually. Keep source-linked notes distinct from copied passages, explain the review’s actual scope and avoid claiming an exhaustive or current search that was not performed. [Comparing and synthesizing papers](../02-reading-the-literature/03-comparing-and-synthesizing-papers.md#synthesis-writing) develops those choices. A prose revision of an already completed review need not restart its literature search unless a consequential claim depends on missing or outdated evidence.
+The workflow below focuses on an original research paper. If you’re writing a review article instead, pick the structure that fits your goal: an integrative review weaves studies around shared questions, conflicts, and methodological limits, while a descriptive review walks through selected papers one by one. Keep your own synthesis notes clearly separate from copied text, spell out the review’s real scope, and don’t imply an exhaustive or up-to-date literature search if you didn’t run one (see [Comparing and synthesizing papers](../02-reading-the-literature/03-comparing-and-synthesizing-papers.md#synthesis-writing) for those choices). Revising the prose of a finished review doesn’t require redoing the literature search unless a key claim leans on missing or outdated evidence.
 
 <a id="revision-entry"></a>
 
 ### Choose a passage you can develop
 
-If the question and figures are settled, start with a Results passage whose comparison you understand well. Explain the finding and draft the corresponding Methods from the records. [[1]](#ref-revision-wilke2013); [[2]](#ref-revision-pain2023).
+Where you start depends on what’s already clear in your head. If your question and figures are settled, jumping into a Results section you know cold—and drafting its matching Methods straight from your notes—gets words on the page fast [[1]](#ref-revision-wilke2013); [[2]](#ref-revision-pain2023).
 
-If you have results but are unsure how they fit together, draft a working title and a short statement of what the study adds. Sketch the question and background for the Introduction. Then check the figures: do they support the answer you have proposed? [[3]](#ref-revision-carandini2022).
+If you have a pile of results but aren’t quite sure how they hang together, try drafting a working title, a two-sentence contribution statement, and a rough sketch of the Introduction’s puzzle. Then look back at your figures and ask whether they actually back up the answer you just wrote [[3]](#ref-revision-carandini2022).
 
-State the paragraph’s purpose, then develop it with the figures, analysis outputs and sources beside you. Mark missing information precisely—for example, “confirm which samples enter this comparison”—and continue where you can. [[4]](#ref-revision-mensh2017); [[2]](#ref-revision-pain2023).
+Whichever section you pick, jot down the paragraph’s one-line goal and keep the relevant figures, stats output, and papers open beside you. Whenever a number or detail is missing, drop in a concrete placeholder—like “confirm which samples enter this comparison”—and keep moving so a minor lookup doesn’t derail your momentum [[4]](#ref-revision-mensh2017); [[2]](#ref-revision-pain2023).
 
 <a id="revision-sessions"></a>
 
 ### Make writing sessions manageable
 
-Choose a task you can tackle in the available writing time: draft one result, revise a transition or check a Discussion claim. If you stall, make the task smaller. Allow a longer session when you need to reread the whole argument. [[5]](#ref-revision-grogan2019); [[2]](#ref-revision-pain2023).
+Big, vague goals like “work on the paper” invite procrastination. Match the task to the time you actually have: draft one Results paragraph, smooth a transition, or verify a single Discussion claim. If you stall out, shrink the task again—and save longer uninterrupted blocks for reading the whole argument end to end [[5]](#ref-revision-grogan2019); [[2]](#ref-revision-pain2023).
 
-If sentence polishing prevents progress, explain the finding aloud or write an informal version before refining the terminology. Correct errors that block your thinking, but leave equivalent wording choices for later. [[5]](#ref-revision-grogan2019); [[6]](#ref-revision-savage2019).
+When perfectionism freezes you mid-sentence, talk the finding out loud or type an informal, plain-English version first, then tighten the terminology on the next pass. Fix errors that actually trip up your logic, and leave stylistic coin-flips for later [[5]](#ref-revision-grogan2019); [[6]](#ref-revision-savage2019).
 
-When stuck, ask why. If you do not understand a result, inspect it or discuss it with a collaborator. If only the opening sentence is troublesome, draft the evidence and return to it. A break may help when concentration has faded. A shared writing session or an agreed date for sending a draft can help you return to the work. [[5]](#ref-revision-grogan2019); [[2]](#ref-revision-pain2023).
+Whenever you get stuck, pause to diagnose why. If a result itself feels fuzzy, go back to the data or talk it through with a collaborator. If only the opening sentence is fighting you, write the evidence first and circle back to the opener. Sometimes you simply need a break—and a co-working session or a hard date to send the draft to a coauthor is often the nudge that gets you back in the chair [[5]](#ref-revision-grogan2019).
 
 <a id="assessment-argument"></a>
 
 ## Read for the question and answer
 
-Read the draft through before making extensive local edits. If you have just finished writing it, a break can help you notice what the page actually says. Record places where the explanation stops making sense, but continue far enough to see whether the missing information appears later. [[8]](#ref-revision-gosling2022); [[14]](#ref-revision-zhang2014).
+Once you have a full draft, resist the urge to start line-editing on page one. Step away for a day or two if you can so you read what’s actually on the page rather than what’s in your head. Read straight through, jotting down spots where the logic stalls, but keep going to see whether the missing explanation just showed up three paragraphs too late [[8]](#ref-revision-gosling2022); [[14]](#ref-revision-zhang2014).
 
-Write a brief account of the paper’s question, answer and decisive evidence. Include the condition or unresolved issue that most limits the answer. Then compare that account with the title, abstract, final Introduction paragraph and Discussion. These passages can differ in detail, but they should identify the same contribution. An abstract that promises a mechanism while the Results establish an association creates a substantive discrepancy, even if each section reads smoothly on its own. [[4]](#ref-revision-mensh2017); [[9]](#ref-revision-huber2025).
+Next, write down in three or four lines what the draft’s question, answer, decisive evidence, and biggest limitation really are, then compare that summary against your title, abstract, final Introduction paragraph, and Discussion. Those sections vary in depth, but they have to tell the same story. If the abstract promises a mechanism while the Results only show an association, that’s a real mismatch even if every sentence reads like silk [[4]](#ref-revision-mensh2017); [[9]](#ref-revision-huber2025).
 
-Ask whether the answer addresses the question the Introduction led readers to expect. Sometimes the experiments have resolved a narrower question, or an unexpected finding has become the main contribution. In that case, revise the framing without presenting an explanation developed afterward as the original prediction. If the answer is supported but difficult to recognize, identify the missing connection before deciding to collect more data. [[14]](#ref-revision-zhang2014); [[15]](#ref-revision-makin2019).
+It’s also common for the real answer to drift while you’re writing—maybe the experiments nailed down a tighter question, or a surprise result stole the spotlight. When that happens, update the framing to match without pretending a post-hoc discovery was your original prediction. And if the evidence *does* support your answer but readers can’t easily see it, fix the missing bridge in the text before jumping back to the bench [[14]](#ref-revision-zhang2014); [[15]](#ref-revision-makin2019).
 
-Check what the paper adds to existing knowledge. If the contribution depends on differing from an earlier study, reread that study’s relevant result and method. Did it use the same system, measurement and intervention? A difference may explain why the findings disagree, or show that your work extends a finding to another setting. See [comparing with previous work](04-discussion-and-conclusions.md#discussion-comparison). [[9]](#ref-revision-huber2025).
+Double-check how your contribution stacks up against earlier work, too. Whenever your claim hinges on differing from a published paper, pull up that paper’s actual Results and Methods to verify whether they used the same system, readout, and perturbation. A difference in setup may explain the conflict—or show that you’ve extended their finding to a new setting (see [comparing with previous work](04-discussion-and-conclusions.md#discussion-comparison)) [[9]](#ref-revision-huber2025).
 
-Ask a colleague who is less immersed in the project to explain the paper’s question and answer. If their account differs from yours, reread the passage that led to it and check whether the problem lies in the explanation or the evidence. [[4]](#ref-revision-mensh2017); [[2]](#ref-revision-pain2023).
+Finally, hand the draft to a colleague who hasn’t lived inside the project and ask them to play back the question and answer. Anywhere their summary diverges from yours tells you to look closely at whether the problem is the writing or the evidence [[4]](#ref-revision-mensh2017).
 
 <a id="assessment-claims"></a>
 
 ## Checking claims against the evidence
 
-Start with the claims needed for the paper’s main conclusion. Follow each claim through the cited panels and legend to the Methods, supporting material and analysis. What was measured, what was compared, and why does that comparison support the claim? Pay particular attention when the conclusion combines several experiments or proposes a biological explanation for a measurement. [[14]](#ref-revision-zhang2014); [[9]](#ref-revision-huber2025).
+<a id="fig-claim-traceability"></a>
 
-A legend may omit the meaning of *n* even though the analysis uses the correct units. Check the analysis before deciding whether the problem is an unclear description or repeated measurements treated as independent samples. [[15]](#ref-revision-makin2019); [[16]](#ref-revision-lord2020).
+![Four-step horizontal audit chain: 1. Claim (title, abstract, Discussion headline), 2. Figure panel (Results and legend controls and CI), 3. Methods and unit (independent unit, exclusions, statistics), and 4. Boundary (caveats, alternative models, untested steps).](../../assets/images/diagram-claim-traceability.png)
+
+<a id="fig-claim-traceability-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"></a>
+
+Figure 1: Auditing a complete manuscript means tracing every major claim through four links: headline claim, figure panel, Methods/experimental unit, and stated boundaries. Original schematic diagram.
+
+Work through the claims that carry your central conclusion first. Trace each one from the prose through its cited panels and legend all the way back to Methods, supplements, and analysis outputs, asking what was actually measured, what was compared, and why that comparison supports the claim. Be extra skeptical wherever a conclusion stitches together multiple experiments or jumps from a measurement to a biological mechanism [[14]](#ref-revision-zhang2014); [[9]](#ref-revision-huber2025).
+
+Sometimes a legend simply forgets to define *n* even though the underlying stats used the right independent units. Checking the actual analysis before revising tells you whether you have a writing slip or a pseudoreplication problem [[15]](#ref-revision-makin2019); [[16]](#ref-revision-lord2020).
 
 <a id="assessment-comparisons"></a>
 
 ### Reconstruct the comparison
 
-For a quantitative claim, identify the measured quantity, reference group, sampled or treated units and any pairing or nesting. Then check which observations entered the analysis and how the reported effect and uncertainty were calculated. A label such as “six replicates” does not explain whether the six are independently treated cultures, measurements within a culture or matched experimental runs. The appropriate unit follows from the design and the intended inference. [[16]](#ref-revision-lord2020).
+For every quantitative claim, check that the analysis treats the right independent experimental unit as *n*—not repeated measurements from the same culture—and that sample counts, exclusions, denominators, and fold-change directions agree across figures, legends, and Methods (see [independent units and uncertainty](../03-data-visualization/02-showing-observations-and-uncertainty.md#uncertainty-units) and [reporting quantitative findings](03-methods-results-and-figure-legends.md#reporting-results-quantification)) [[16]](#ref-revision-lord2020); [[17]](#ref-revision-weissgerber2019).
 
-Follow the same samples through exclusions, transformations and summaries. If the reported counts differ between a figure and Methods, establish whether different subsets were intended and whether the distinction is explained. Reconcile the reported number with the final analysis output rather than choosing whichever version appears more plausible. For a ratio or fold change, check its direction and denominator as well as its magnitude. See [reporting quantitative findings](03-methods-results-and-figure-legends.md#reporting-results-quantification). [[9]](#ref-revision-huber2025); [[17]](#ref-revision-weissgerber2019).
-
-Examine whether the analysis answers the comparison stated in the prose. A significant change in one condition and a non-significant change in another do not establish that the changes differ. Likewise, an imprecise estimate may remain compatible with a biologically substantial effect. If a claim depends on the absence of that effect, a non-significant test alone cannot supply the required evidence. [[15]](#ref-revision-makin2019).
+Make sure the statistical test actually matches the comparison in your prose: a significant change in one condition paired with a non-significant change in another doesn’t prove the two conditions differ, and a non-significant test by itself doesn’t prove there’s no effect (see [estimates and intervals](../03-data-visualization/02-showing-observations-and-uncertainty.md#uncertainty-estimates)) [[15]](#ref-revision-makin2019).
 
 <a id="assessment-alternatives"></a>
 
 ### Test the interpretation against an alternative
 
-Choose a plausible alternative that would change an important conclusion and identify what distinguishes it from the preferred explanation. For an intervention experiment, ask what else the intervention changes and which control separates those effects. If the two explanations predict the same observed result, that experiment cannot choose between them. [[15]](#ref-revision-makin2019); [[9]](#ref-revision-huber2025).
+It helps to put on your toughest reviewer hat and pick a plausible rival explanation that would overturn a key claim. You’ll want to ask what else your perturbation might have changed and which control actually separates the two stories. If both explanations predict the exact same result, that experiment can’t decide between them [[15]](#ref-revision-makin2019); [[9]](#ref-revision-huber2025).
 
-Include findings that challenge the preferred explanation. Check whether the difference reflects conditions, samples or analytical choices; if it persists, decide how it limits the answer. Preserve the distinction between a prediction tested as planned and an explanation suggested by inspecting the results. In particular, selecting observations because they show an effect and then using them to confirm that effect can make apparently strong support circular. [[15]](#ref-revision-makin2019).
+Findings that complicate your preferred story belong in plain sight. Before revising, look into whether a discrepancy comes from assay conditions, sample handling, or analysis choices—and if it holds up, fold that limit into your conclusion. You also need to keep preplanned tests separate from patterns you noticed after inspecting the data: picking a subset because it shows an effect and then testing that same subset for significance is circular [[15]](#ref-revision-makin2019).
 
-A study can establish that a protein is required for a phenotype without identifying its molecular target. But if the perturbation also removes an upstream product, the loss of the phenotype could result from either change. Further evidence would be needed to distinguish them. Decide which unresolved question affects the conclusion you intend to retain, and update the [claim inventory](01-planning-the-paper.md#planning-claims) accordingly. [[9]](#ref-revision-huber2025); [[4]](#ref-revision-mensh2017).
+Know which open questions you can live with and which ones break your claim. Showing a protein is required for a phenotype without knowing its molecular target is completely fine. If your perturbation also wipes out an upstream product, though, you can’t tell which loss caused the phenotype without another control. Update your [claim inventory](01-planning-the-paper.md#planning-claims) so it reflects what you can genuinely defend [[9]](#ref-revision-huber2025); [[4]](#ref-revision-mensh2017).
 
 <a id="assessment-displays"></a>
 
 ### Figures and legends
 
-Read the figures and legends independently of the main text, then compare the inference they invite with the analysis actually performed. Visual grouping can suggest a comparison the authors never tested; connecting points can imply pairing that did not occur. Check whether the display reveals the variation needed to assess the summary and whether exclusions or overlapping points hide relevant observations. [[17]](#ref-revision-weissgerber2019).
+Try reading your figures and legends completely on their own, then check whether the takeaway they suggest matches the analysis you actually ran. Visual grouping can hint at a comparison nobody tested, and lines connecting points can imply pairing that wasn’t there. Check whether the plot shows enough spread for readers to judge the summary and whether exclusions or stacked points are hiding important data [[17]](#ref-revision-weissgerber2019).
 
-For a schematic, follow the material or process from beginning to end. Check that symbols, colors and names remain consistent and that the sequence agrees with Methods. [[18]](#ref-revision-wong2011review1).
+For schematics, trace the material or pathway from start to finish so symbols, colors, and labels stay consistent and line up with Methods [[18]](#ref-revision-wong2011review1).
 
-For light-microscopy results, compare the selected image with the range of observations it is meant to illustrate. Check that readers can identify the specimen, channels and scale, and trace image processing into the reported measurements. Example input and output data can expose a segmentation or processing problem that a polished final image conceals. Use the applicable Schmied and colleagues (2024) [[19]](#ref-revision-schmied2024) checklist to investigate missing information; it does not establish that the experiment itself was well designed.
+For microscopy figures, check that each representative image honestly reflects the full range of observations, that readers can see the specimen, channels, and scale bar, and that image-processing steps connect cleanly to the reported numbers. Inspecting raw input alongside processed output often exposes segmentation glitches that a polished panel hides. The applicable Schmied and colleagues (2024) [[19]](#ref-revision-schmied2024) checklist is great for catching missing reporting details, though of course a complete checklist doesn’t by itself guarantee a sound experimental design.
 
-Inspect the assembled figures at their intended reading size for unreadable labels and inconsistent colors. [[9]](#ref-revision-huber2025).
+Finally, look at the assembled figures at their actual printed reading size—tiny labels and drifting color palettes are easy to miss when you’re zoomed in at 200% on a monitor [[9]](#ref-revision-huber2025).
 
 <a id="assessment-diagnosis"></a>
 
 ## Deciding what to revise
 
-For each concern, name the passage, explain the problem and state what needs checking. Replace “Strengthen the Discussion” with a task such as “The abstract infers survival from growth arrest; check whether recovery was measured and revise the claim accordingly.” [[14]](#ref-revision-zhang2014).
+Vague revision notes produce vague rewrites. For every issue you find, pinpoint the exact passage, name what’s wrong, and spell out what needs checking—turning “Strengthen the Discussion” into something actionable like “The abstract infers survival from growth arrest; check whether recovery was measured and revise the claim accordingly” [[14]](#ref-revision-zhang2014).
 
-If the evidence supports the claim but the explanation is incomplete, clarify the comparison or explain what a control rules out. Put any needed background before the result that depends on it. If the analysis is wrong, correct it and reassess the claim before rewriting the conclusion. If essential evidence is absent, obtain it or narrow the claim. Another interesting question can remain future work when its answer is not needed for the conclusion. [[4]](#ref-revision-mensh2017); [[15]](#ref-revision-makin2019); [[9]](#ref-revision-huber2025).
+Match the fix to the actual problem. If the evidence is solid but the explanation is murky, clarify the comparison, spell out what a control rules out, or move missing background ahead of the result that needs it. If the analysis itself has a bug, fix the stats and re-evaluate the claim before touching the prose. If essential evidence is missing, you either need to collect it or narrow the claim—while interesting side questions that don’t affect your main conclusion can happily stay future work [[4]](#ref-revision-mensh2017); [[15]](#ref-revision-makin2019).
 
 <a id="assessment-case"></a>**Example: assessing the complete Brake draft**
 
-An early draft of the fictional [Brake study](01-planning-the-paper.md#brake-case), inspired by Tang and colleagues (2024) [[12]](#ref-revision-tang2024), describes RNA-templated gene assembly, growth arrest and phage restriction. Its abstract additionally claims survival, although recovery was not measured. The numerical result uses the handbook’s illustrative dataset.
+An early draft of the [Brake study](01-planning-the-paper.md#brake-case), inspired by Tang and colleagues (2024) [[12]](#ref-revision-tang2024), reports RNA-templated gene assembly, growth arrest, and phage restriction—but its abstract also claims bacterial survival, even though recovery was never measured. The numbers use the handbook’s illustrative dataset.
 
 **Draft packet**
 
@@ -187,17 +193,17 @@ The existing Figure 3 results then provide the answer. Had the translation-disru
 
 ### From the argument to the paragraphs
 
-Once you know which claims the evidence supports, decide how to explain them. Check the paragraph order before polishing passages that may move or disappear. If rearranging the draft reveals a claim you cannot explain from the evidence, investigate it before continuing. [[7]](#ref-revision-lafferty2016); [[4]](#ref-revision-mensh2017).
+Once you’re confident about which claims your data support, tackle the big-picture flow before polishing sentences that might end up cut or moved. And if shuffling paragraphs exposes a claim you can’t actually defend from the evidence, pause and investigate that gap before going any further [[7]](#ref-revision-lafferty2016); [[4]](#ref-revision-mensh2017).
 
 <a id="revision-outline"></a>
 
 ### Reviewing the paragraph order
 
-Summarize each paragraph’s point in one sentence. Read these sentences in sequence to find repeated points, paragraphs trying to do too much and missing steps in the reasoning. Revise the paragraph order before editing individual sentences. [[3]](#ref-revision-carandini2022); [[4]](#ref-revision-mensh2017).
+One of the fastest diagnostic tools in writing is a reverse outline: jot down a single sentence summarizing each paragraph’s real point, then read that list from top to bottom. Repeated arguments, overcrowded paragraphs, and missing logical steps jump right off the page, letting you fix the architecture before tuning individual sentences [[3]](#ref-revision-carandini2022); [[4]](#ref-revision-mensh2017).
 
 <a id="revision-case-outline"></a>**Example: reorganizing a Results draft**
 
-<a id="revision-imaging-outline"></a>The Brake draft follows the order in which experiments were completed. Protein expression appears before readers know why that protein was tested. The paragraph summaries below expose where the explanation arrives too late.
+<a id="revision-imaging-outline"></a>The Brake draft follows the order in which experiments were completed, so protein expression shows up before readers know why anyone cared about that protein. The reverse outline below makes it obvious where the explanation arrives too late.
 
 **Paragraphs in the draft**
 
@@ -227,21 +233,21 @@ Summarize each paragraph’s point in one sentence. Read these sentences in sequ
 
 5. Define the tested phage range and describe infected-cell growth (Figure 4).
 
-Protein expression now answers a question raised by product identification. Vector-construction details move to Methods. Rewrite the transition into Figure 3 so it asks whether the protein is responsible for the defence already observed.
+Now protein expression answers a question raised directly by product identification, and vector construction moves to Methods where it belongs. The transition into Figure 3 simply asks whether the protein drives the defence already established.
 
-Once the order is settled, check what each paragraph contains. Keep an explanation or limitation beside the finding it concerns; move detailed procedures to Methods and remove background already established. If successive additions have obscured the paragraph’s point, list the facts and qualifications to retain and write it again. Compare the versions for changed meaning. [[9]](#ref-revision-huber2025); [[4]](#ref-revision-mensh2017).
+With the sequence right, look inside each paragraph. Keep every explanation or caveat next to the finding it belongs to, push detailed bench steps into Methods, and cut background you’ve already covered. When a paragraph has been patched so many times that its core point has vanished, it’s usually faster to list the facts and caveats you need, rewrite it cleanly from scratch, and check that you didn’t accidentally shift the meaning [[9]](#ref-revision-huber2025).
 
-To meet a word limit, first remove duplicated explanations, tangential background and details already clear in figures or Methods. Then shorten sentences. Read across each cut to check for lost definitions or premises. [[9]](#ref-revision-huber2025); [[4]](#ref-revision-mensh2017).
+If you’re trimming to hit a word limit, go after structural fat first—repeated explanations, tangential background, and details already obvious from figures or Methods—and only then tighten individual sentences. Always read across every cut so you don’t accidentally delete a definition or premise that a later paragraph leans on [[9]](#ref-revision-huber2025); [[4]](#ref-revision-mensh2017).
 
 <a id="revision-budget-example"></a>**Rough word and figure budget**
 
-For a 3,000-word body, start with about 500 words for the Introduction, 1,700 for Results and 800 for Discussion. For 4,000 words, the corresponding starting allocation is 600, 2,400 and 1,000 words. Shift space between sections as the argument requires. These totals exclude Methods; check the journal’s counting rules. Plan around 4–6 main figures and tables combined. [[13]](#ref-revision-jjfroehlich2026budget).
+For a 3,000-word body, a good starting split is roughly 500 words for the Introduction, 1,700 for Results, and 800 for Discussion (or 600, 2,400, and 1,000 for a 4,000-word manuscript). Shift space between sections as your story requires—these targets exclude Methods, so check your journal’s counting rules. Most papers land comfortably around 4–6 main figures and tables combined [[13]](#ref-revision-jjfroehlich2026budget).
 
 <a id="revision-paragraphs"></a>
 
 ### Make each paragraph advance the explanation
 
-Open with the finding when the comparison is familiar; otherwise introduce the question and essential design first. Develop that point with the observations and reasoning it needs. A closing interpretation helps when it connects several observations or leads to the next experiment. If it merely repeats the opening, remove it. [[3]](#ref-revision-carandini2022); [[4]](#ref-revision-mensh2017); [[9]](#ref-revision-huber2025); [[7]](#ref-revision-lafferty2016).
+When a comparison is already familiar, opening straight with the finding makes the paragraph punchy; when the assay is new, lead with the question and key design first. Back that point with the observations and logic it needs, and only add a closing interpretation if it ties several results together or sets up the next experiment—otherwise just move on [[3]](#ref-revision-carandini2022); [[7]](#ref-revision-lafferty2016).
 
 <a id="revision-case-paragraph"></a>**Example: giving a Results paragraph a clear point**
 
@@ -259,7 +265,7 @@ We measured phage A titres in empty-vector cultures, intact-Brake cultures and c
 
 Brake reduced infectious phage A output. The geometric mean of the six day-matched titre ratios indicated a 79-fold reduction with intact Brake relative to empty vector (95% confidence interval, 55–116-fold; Figure 1B). Cultures carrying the inactive reverse transcriptase retained high titres, supporting a requirement for reverse-transcriptase activity.
 
-The control follows the main comparison because it addresses whether restriction requires reverse-transcriptase activity. The revision retains the matching by experimental day.
+Putting the control right after the main comparison clarifies that it tests whether restriction depends on reverse-transcriptase activity, while keeping the day-matched design intact.
 
 <a id="revision-language"></a>
 
@@ -269,23 +275,23 @@ The control follows the main comparison because it addresses whether restriction
 
 ### Subjects and verbs
 
-Start with the main clause: who or what did what? Direct verbs often make it easier to find—“we measured induction” instead of “we performed an assessment of induction.” Keep the subject and verb close, and place modifiers beside what they describe. Long qualifications may need a separate sentence. [[9]](#ref-revision-huber2025); [[3]](#ref-revision-carandini2022); [[7]](#ref-revision-lafferty2016).
+Readers parse a sentence fastest when the main clause tells them who did what right away. Concrete verbs beat buried nouns every time—“we measured induction” lands much cleaner than “we performed an assessment of induction.” Keeping the subject close to its verb and placing modifiers right next to what they describe avoids garden-path sentences, and long qualifications usually read better on their own [[9]](#ref-revision-huber2025); [[7]](#ref-revision-lafferty2016).
 
-Check that introductory phrases attach to the right subject. In “Using regulatory analysis, the candidate was identified,” the candidate appears to perform the analysis. “Using regulatory analysis, we identified the candidate” makes the actor clear. [[9]](#ref-revision-huber2025); [[7]](#ref-revision-lafferty2016).
+Watch out for dangling openers that accidentally attach to the wrong subject. In “Using regulatory analysis, the candidate was identified,” the grammar makes it sound like the candidate ran the analysis; “Using regulatory analysis, we identified the candidate” fixes who did the work [[9]](#ref-revision-huber2025).
 
-Use a short phrase to identify an unfamiliar subject: “Brake, the candidate defence system, was tested in phage infections.” Once it is familiar, omit that reminder. Give longer explanations their own sentence and check that moving a qualifier preserves its meaning. [[10]](#ref-revision-tufte2006).
+When a subject is new to the reader, a brief appositive helps anchor it: “Brake, the candidate defence system, was tested in phage infections.” Once it’s familiar, drop the reminder. Longer asides deserve their own sentence, and whenever you move a qualifier, reread to make sure the scientific meaning stayed put [[10]](#ref-revision-tufte2006).
 
-Choose the subject that continues the paragraph’s topic. “We measured induction” attributes an action; a passive construction can keep attention on the sample or process. Read both in context. [[3]](#ref-revision-carandini2022).
+Let the paragraph’s topic guide whether you use active or passive voice. “We measured induction” highlights the investigators’ action, while a passive verb keeps the spotlight on the sample or biological process—read both in context to hear which flows better [[3]](#ref-revision-carandini2022).
 
 <a id="revision-flow"></a>
 
 ### Connect sentences and comparisons
 
-Connect each sentence to what the reader has just learned: after introducing the RNA-derived DNA, explain what that DNA encodes. In comparisons, parallel constructions put interventions and effects in corresponding positions, making differences easier to follow. Repeat the relevant terms rather than introducing synonyms that might suggest a different measurement or condition. [[3]](#ref-revision-carandini2022); [[4]](#ref-revision-mensh2017); [[10]](#ref-revision-tufte2006).
+Good prose feels effortless because each sentence picks up where the last one left off—once you introduce the RNA-derived DNA, the very next sentence tells readers what that DNA encodes. Parallel structure works wonders for comparisons because lining up interventions and outcomes in matching slots lets differences jump out. Don’t swap in synonyms just for variety, either: changing a label mid-paragraph makes readers wonder if you switched to a different assay or condition [[3]](#ref-revision-carandini2022); [[10]](#ref-revision-tufte2006).
 
 <a id="revision-case-sentences"></a>**Example: choosing the focus of a comparison**
 
-In the Brake study, preventing protein production removes defence; expressing the protein separately restores it. Choose the subject that connects to the preceding sentence.
+In the Brake study, preventing protein production removes defence and expressing the protein separately restores it. Notice how picking the subject changes which thread continues from the sentence before.
 
 **Continuing a discussion of defence**
 
@@ -299,31 +305,31 @@ Intact Brake restricted phage propagation. Phage restriction was lost when trans
 
 We used two genetic tests to examine the Brake protein’s role. Blocking its translation removed phage restriction; expressing the protein separately restored restriction.
 
-Words such as “however” and “therefore” signal a relationship that the sentences must also explain. Check what is being contrasted or what evidence supports the stated consequence; add the missing connection if necessary. [[10]](#ref-revision-tufte2006).
+Signpost words like “however” and “therefore” only work when the sentences themselves actually deliver the contrast or consequence they promise. If you catch yourself leaning on “therefore” across a logical leap, add the missing link [[10]](#ref-revision-tufte2006).
 
-Keep related findings together when one sentence makes their relationship clear. Split a sentence when competing points hide the subject or comparison. A short sentence can emphasize a conclusion; a longer one can keep a result beside its necessary qualification. [[10]](#ref-revision-tufte2006); [[6]](#ref-revision-savage2019).
+Vary sentence length to match the job. Pairing related observations in one sentence highlights their connection, while splitting an overloaded sentence frees up a buried comparison. A short sentence punches home a takeaway, and a slightly longer one keeps a result paired with its essential caveat [[10]](#ref-revision-tufte2006); [[6]](#ref-revision-savage2019).
 
-Read aloud to find awkward phrases and ambiguous pronouns. Then read silently, checking the text against figures and equations. [[6]](#ref-revision-savage2019); [[9]](#ref-revision-huber2025).
+Reading a draft aloud is still the best way to catch tongue-twisters and fuzzy pronouns—followed by a quiet, careful read checking every number against your figures and equations [[6]](#ref-revision-savage2019); [[9]](#ref-revision-huber2025).
 
 <a id="revision-precision"></a>
 
 ### Keep terminology and notation stable
 
-Use one term for each scientific concept. Distinguish measurements from inferred quantities, such as RNA abundance and regulatory activity. Agree on terminology with coauthors. [[9]](#ref-revision-huber2025); [[3]](#ref-revision-carandini2022).
+Sticking to one name for every concept—and getting your coauthors to do the same—prevents a lot of quiet confusion. You also want to keep what you actually measured distinct from what you inferred: RNA abundance isn’t the same thing as regulatory activity [[9]](#ref-revision-huber2025); [[3]](#ref-revision-carandini2022).
 
-Use past tense for completed procedures and observations, and present tense for interpretations or figure descriptions where appropriate. Check that tense changes reflect the intended meaning and the journal’s conventions. [[9]](#ref-revision-huber2025).
+In general, past tense fits completed experiments and observations, while present tense fits established interpretations and figure descriptions. Just check that every tense shift reflects a real difference in meaning and matches the journal’s house style [[9]](#ref-revision-huber2025).
 
-Define useful abbreviations on first use, including in the abstract and legends where readers may encounter them independently. Spell out terms used only once or twice unless the abbreviation is familiar. Likewise, name quantities before using symbols and define terms beside equations. For ratios, specify the numerator and denominator, including whether they are measurements or means. Check units, normalization and notation against the figures. [[9]](#ref-revision-huber2025).
+Abbreviations need to be defined on first use—and defined again in the abstract and legends, since people read those on their own. If a term only appears once or twice and isn’t universally known, spelling it out is kinder to readers. It also helps to name mathematical quantities before introducing symbols, define variables right next to equations, and state both numerator and denominator for any ratio (including whether they’re raw measurements or means). Before wrapping up, check that every unit, normalization, and symbol matches the figures [[9]](#ref-revision-huber2025).
 
-Delete phrases such as “It is important to note that.” Replace vague results with the direction, comparison and relevant magnitude, including uncertainty where needed. [[7]](#ref-revision-lafferty2016); [[9]](#ref-revision-huber2025); [[3]](#ref-revision-carandini2022).
+Empty throat-clearing like “It is important to note that” can go straight to the trash, and vague summaries (“strongly increased”) are much stronger when replaced with direction, comparator, magnitude, and uncertainty [[7]](#ref-revision-lafferty2016); [[3]](#ref-revision-carandini2022).
 
 <a id="revision-concision"></a>
 
 ### Cut words without cutting meaning
 
-Remove repeated caution but retain qualifications that affect the conclusion. Check that edits preserve the subject, comparison, scope and strength of the original statement. [[9]](#ref-revision-huber2025).
+Trimming redundant hedges makes your writing sharper, as long as you keep every qualification that genuinely bounds the conclusion. After any cut, check that the subject, comparison, scope, and claim strength are still intact [[9]](#ref-revision-huber2025).
 
-Treat lists of troublesome words as prompts to inspect meaning, not automatic deletion rules. “Dynamics” may be vague decoration, or it may name the time-dependent behavior actually measured. Likewise, a modifier may distinguish the sampled population from a broader one. Recover the sentence’s claim before deciding what can go.
+Lists of “banned words” work best as yellow flags rather than automatic find-and-replace rules. “Dynamics” can be empty padding, or it can accurately name time-dependent behavior you actually measured; a qualifier can be clutter, or it can separate your sampled cohort from a wider population. You always want to check what work a word is doing before deleting it.
 
 <a id="revision-case-qualification"></a>**Example: replacing vague caution with a specific limit**
 
@@ -341,9 +347,9 @@ The results suggest that the Brake protein may play a role in phage restriction,
 
 The translation and complementation experiments identify the Brake protein as the defence effector. Its molecular target remains unknown.
 
-“May play a role” understates the genetic evidence. The uncertainty concerns the molecular target, so the revision places it there.
+“May play a role” undersells solid genetic evidence. The real uncertainty is the molecular target, so the revision puts the caveat right where it belongs.
 
-Word searches and readability scores can flag passages to inspect; read those passages before changing them. Studies relating writing features to citation counts do not establish which edits improve understanding. After an edit, check that readers can still identify the comparison and its limitations. [[11]](#ref-revision-weinberger2015).
+Automated readability scores and word-frequency tools can help flag dense passages worth a second look, but always judge them with your own eyes. Correlations between style metrics and citation counts don’t tell you which edits actually help readers understand the science—what matters is whether the comparison and its limits come through cleanly [[11]](#ref-revision-weinberger2015).
 
 <a id="revision-feedback"></a>
 
@@ -353,37 +359,37 @@ Word searches and readability scores can flag passages to inspect; read those pa
 
 ### Ask for the review the draft needs
 
-Match the reader and request to the draft’s main problem. A knowledgeable collaborator can check the science; someone less familiar with the project can identify missing context. When the contribution is disputed, ask about the argument and missing evidence before requesting language edits. Once it is stable, ask readers to mark passages they reread and to summarize the contribution. [[2]](#ref-revision-pain2023); [[8]](#ref-revision-gosling2022); [[4]](#ref-revision-mensh2017).
+Tailor your request to the stage of the draft and the person reading it. A close collaborator can pressure-test the methods and stats, while a colleague further from the project is better at spotting missing background. While the core argument is still unsettled, ask specifically about logic and missing evidence rather than inviting copyedits. Once the structure holds together, ask readers to mark any passage they had to read twice and to summarize your contribution in a sentence or two [[2]](#ref-revision-pain2023); [[8]](#ref-revision-gosling2022).
 
-Send one current version with those questions, a response date and a note identifying unfinished material. [[4]](#ref-revision-mensh2017); [[2]](#ref-revision-pain2023).
+Circulate one clean master file along with those focused questions, a clear deadline, and a quick note flagging any sections that are still rough [[4]](#ref-revision-mensh2017); [[2]](#ref-revision-pain2023).
 
 <a id="revision-comments"></a>
 
 ### Working through comments
 
-Read the comments together before accepting edits. Group comments about the same passage or claim, then identify what confused the reader. Their proposed wording may not solve the problem, but the confusion still needs attention. [[4]](#ref-revision-mensh2017).
+Read everyone’s comments before clicking “Accept” on anything. Grouping feedback by passage or claim helps you see what actually tripped readers up. Even when a colleague’s suggested rewrite misses the mark, the fact that they stumbled means the passage needs attention [[4]](#ref-revision-mensh2017).
 
-Discuss edits that change scientific meaning with the coauthors responsible for that work, using the sentence and its supporting figure. Ask why the change was proposed before choosing wording. For stylistic alternatives that mean the same thing, choose the version that fits the paragraph and agreed terminology. [[2]](#ref-revision-pain2023); [[9]](#ref-revision-huber2025).
+Whenever a suggested edit shifts scientific meaning, talk it through with the coauthors who did that work, pulling up the sentence alongside its figure and asking why they proposed the change before settling on wording. For pure style preferences that mean the exact same thing, just pick whichever phrasing fits the paragraph and agreed terminology best [[2]](#ref-revision-pain2023); [[9]](#ref-revision-huber2025).
 
-Maintain one working version with recoverable history. Assign an editor to integrate separate files, or agree ownership during simultaneous editing. Check surrounding definitions and transitions after substantial changes, and return unresolved scientific questions to the responsible coauthors. [[9]](#ref-revision-huber2025); [[2]](#ref-revision-pain2023).
+Keep one working master document with version history—either designate a single integrator to merge separate files or agree on section ownership if people edit in parallel. After any major edit, check the surrounding transitions and definitions, and send unresolved scientific questions back to the coauthors responsible [[9]](#ref-revision-huber2025); [[2]](#ref-revision-pain2023).
 
 <a id="assessment-plan"></a>
 
 ## Resolving substantive disagreements
 
-If coauthors disagree about a central conclusion, settle what the evidence supports before polishing that conclusion’s wording. Investigate possible analysis errors early and update any changed estimate in the figure, Results and abstract. Coauthors can continue work on unaffected sections. [[14]](#ref-revision-zhang2014); [[4]](#ref-revision-mensh2017).
+When coauthors disagree about a central conclusion, hammering out wording won’t fix it—settle what the evidence actually supports first. Track down any suspected analysis errors early and propagate updated numbers into the figures, Results, and abstract, while other coauthors keep moving on unaffected sections [[14]](#ref-revision-zhang2014); [[4]](#ref-revision-mensh2017).
 
-For a disputed control, state which explanations it would distinguish. An author may reasonably want to finish a paper with a narrower conclusion while another wants to pursue the larger mechanism. Agree first on what the existing evidence supports, then discuss whether the additional question belongs in this paper. Combining their preferred wording will not settle a disagreement about its scope. [[15]](#ref-revision-makin2019); [[4]](#ref-revision-mensh2017).
+If people are arguing over whether a control is needed, spell out which two explanations it would separate. Often one author wants to publish a tight, solid paper now while another wants to chase a broader mechanism. Agree first on what the current data genuinely prove, then decide whether that bigger question belongs in this paper or the next one—blending both authors’ sentences together won’t resolve a scope disagreement [[15]](#ref-revision-makin2019); [[4]](#ref-revision-mensh2017).
 
-Check whether the authors are answering different questions. An experiment can be technically successful yet leave the proposed mechanism unresolved. If disagreement remains, record the assumption or missing evidence that would settle it. [[2]](#ref-revision-pain2023); [[4]](#ref-revision-mensh2017).
+It also helps to check whether two coauthors are talking past each other on different questions: an experiment can work beautifully technically and still leave a mechanistic hypothesis open. If a disagreement lingers, write down the exact assumption or missing experiment that would settle it [[2]](#ref-revision-pain2023).
 
 <a id="assessment-verification"></a>
 
 ### Check the revised paper against the original concern
 
-Return to each concern with the revised passage and its evidence beside you. Check whether the change resolves the problem. If a claim has narrowed, read its other appearances; if an analysis has changed, verify every reported value derived from it. [[9]](#ref-revision-huber2025); [[2]](#ref-revision-pain2023).
+Go back through your list of concerns with the revised text and raw evidence side by side to make sure each fix actually solved the underlying problem. Whenever a claim gets narrower, hunt down every other place it appears; whenever an analysis changes, re-verify every number derived from it [[9]](#ref-revision-huber2025); [[2]](#ref-revision-pain2023).
 
-Local repairs can leave an Introduction promising an abandoned conclusion, a Discussion relying on an old figure or a legend describing an earlier analysis. Read the complete revision for those consequences. [[14]](#ref-revision-zhang2014); [[4]](#ref-revision-mensh2017); [[2]](#ref-revision-pain2023).
+Targeted patches have a sneaky habit of leaving leftovers behind—an Introduction promising a dropped conclusion, a Discussion referencing an old panel, or a legend describing last month’s stats. A full read-through of the assembled revision catches those ghosts [[14]](#ref-revision-zhang2014); [[4]](#ref-revision-mensh2017).
 
 <a id="revision-final"></a>
 
@@ -393,15 +399,15 @@ Local repairs can leave an Introduction promising an abandoned conclusion, a Dis
 
 ### Check the final version as a connected document
 
-Check the manuscript against figures, tables and analysis outputs. Verify numbers, units, group names, citations and cross-references. Inspect the rendered output even when citation and cross-reference tools maintain the links. [[7]](#ref-revision-lafferty2016); [[3]](#ref-revision-carandini2022); [[2]](#ref-revision-pain2023).
+Before submission, verify the manuscript against your figures, tables, and analysis outputs one last time—checking numbers, units, group names, citations, and cross-references. Even if you use a reference manager or automated numbering, always inspect the rendered document yourself [[7]](#ref-revision-lafferty2016); [[3]](#ref-revision-carandini2022).
 
-Allow time for repository records, metadata corrections and coauthor approval. Check the journal’s submission requirements, then inspect the PDF and figures at their intended size for conversion errors. [[9]](#ref-revision-huber2025); [[8]](#ref-revision-gosling2022).
+Build in buffer time for repository uploads, metadata fixes, and final coauthor sign-off. Double-check the journal’s formatting rules, and inspect the compiled review PDF and figures at reading size so conversion glitches don’t slip through [[9]](#ref-revision-huber2025); [[8]](#ref-revision-gosling2022).
 
 <a id="revision-stop"></a>
 
 ### Decide when to stop revising
 
-Continue revising while the contribution is unclear, support is missing or coauthors disagree about the interpretation. Once those issues are resolved, circulate the final version for approval. Use this reading to catch errors; return to structural editing if it reveals a problem with the argument, and leave equivalent wording choices settled. [[2]](#ref-revision-pain2023); [[8]](#ref-revision-gosling2022).
+Keep revising as long as the core contribution is blurry, key support is missing, or coauthors still disagree on what the data mean. Once those big pieces are locked down, circulate the final version for approval. Treat that pass as an error check—go back to structural edits only if it uncovers a genuine flaw in the argument, and resist endlessly reshuffling words that already work [[2]](#ref-revision-pain2023); [[8]](#ref-revision-gosling2022).
 
 <a id="revision-checklist"></a>**Before sending the final version**
 

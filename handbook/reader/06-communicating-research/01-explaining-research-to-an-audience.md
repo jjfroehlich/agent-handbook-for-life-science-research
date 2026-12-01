@@ -6,49 +6,49 @@
 
 # Explaining research to an audience
 
-The same study can call for very different explanations. A colleague may want to know whether a control distinguishes two mechanisms; someone outside the field may first need to understand why the result is surprising. Before preparing slides or writing a summary, decide who needs the explanation and what they should understand when it ends.
+The same study can need two completely different explanations depending on who’s in the room. A colleague in your subfield may want to know right away whether a control separates two mechanisms, whereas someone from another department first needs to see why the result is surprising at all. Before you open slide software or draft a summary, it helps to pin down who you’re talking to and what you want them to walk away understanding.
 
 <a id="audience-purpose"></a>
 
 ## Start with audience and purpose
 
-Find out who will attend and why. For an invited talk, ask the host which departments were invited and what the audience knows about your topic. A room of biologists is not necessarily one audience: some may know the biological problem but not your methods, while others know the methods but not the system. [[1]](#ref-audience-meredith2010); [[3]](#ref-audience-rubenson2018).
+Before deciding what to cover, figure out who’ll be in the room and why they’re there. For an invited talk, a quick email to the host about which departments were invited—and how much they already know about your system—can save you from pitching a talk twenty minutes over everyone’s heads. Even a room full of biologists is rarely a single audience: half the room may know the biological problem without knowing your assays, while the other half knows the methods inside out and has never heard of your organism [[1]](#ref-audience-meredith2010); [[3]](#ref-audience-rubenson2018).
 
-Purpose changes the explanation, too. A departmental seminar might introduce an unfamiliar discovery; a meeting with potential collaborators might need to show where their contribution could help solve an open problem. In the second setting, spend more time on the unresolved work and the help you are seeking. Write the intended outcome in one sentence before selecting material. [[1]](#ref-audience-meredith2010).
+Your purpose reshapes the talk just as much as the audience does. A departmental seminar usually introduces an unfamiliar discovery from the ground up, while a meeting with potential collaborators needs to zoom in on what’s still unresolved and where their expertise could actually move the work forward. Writing down your intended outcome in a single sentence before you pick a single figure keeps the talk from drifting [[1]](#ref-audience-meredith2010).
 
-With a mixed audience, everyone needs access to the question and main finding, even if only some listeners need the technical detail that follows. Introduce an unfamiliar concept when it becomes necessary to understand the next step. A long preliminary glossary asks listeners to remember terms before they know what the terms are for. [[2]](#ref-audience-lefever2012); [[3]](#ref-audience-rubenson2018).
+Mixed audiences are the norm in life sciences, and the trick is making sure everyone can follow the core question and main finding, even if only specialists need the technical depth that comes later. Unfamiliar concepts land much better when you introduce them right before listeners need them for the next step. Opening with a five-minute glossary asks people to memorize vocabulary before they have any idea why it matters [[2]](#ref-audience-lefever2012).
 
 <a id="audience-message"></a>
 
 ## Choose the message and the evidence
 
-For a findings talk, try stating the main finding in a sentence before choosing results. “Bacterial antiviral defence” names a subject; “Brake uses an RNA template to produce a gene encoding an antiviral protein” makes a claim the explanation can develop. Supporting messages can explain different parts of that finding. An unresolved progress update may instead need several separate questions; give each its evidence and current status rather than force them toward a conclusion the work has not reached. [[3]](#ref-audience-rubenson2018); [[1]](#ref-audience-meredith2010).
+If you’re presenting a finished finding, try stating the main takeaway in one plain sentence before you start picking results. “Bacterial antiviral defence” is just a topic. “Brake uses an RNA template to produce a gene encoding an antiviral protein” is a claim your talk can actually build toward. Supporting points then fall into place around different parts of that claim. Of course, an early progress update often doesn’t have one tidy conclusion yet—in that case, it’s far better to lay out two or three distinct questions with their current evidence and status than to force unfinished work into a premature punchline [[3]](#ref-audience-rubenson2018).
 
-The claim or question gives you a test for each result: does it support the inference, distinguish a serious alternative or change the next decision? A colleague may need the control that separates two mechanisms, though not every preliminary experiment that led to it. Explain the comparison, measurement and distinguishing test whenever they determine what can be inferred. Extended procedures can wait for discussion or the accompanying paper in a findings talk; a method-feedback or troubleshooting session may need those procedures in its main explanation. [[1]](#ref-audience-meredith2010).
+Once you have that claim or question, every candidate result has to pass a simple test: does it support the inference, rule out a serious alternative, or change the next decision? A specialist colleague may genuinely need the control that separates two mechanisms, even if they don’t need the three pilot experiments that led up to it. Whenever a comparison, measurement, or distinguishing test determines what can actually be inferred, it belongs in the talk. Long procedural details can usually wait for Q&A or the paper—unless the whole point of the session is method feedback or troubleshooting [[1]](#ref-audience-meredith2010).
 
-The harder decision may be what to leave out. An additional result that needs several new concepts yet adds little to the conclusion can wait for another occasion. A result that changes the conclusion belongs in the explanation, even if something else must be shortened. For an unfinished study, explain what the current result shows and what question it leaves open. [[3]](#ref-audience-rubenson2018); [[5]](#ref-audience-yanai2020).
+Usually the hardest part is deciding what to cut. An extra result that requires introducing three new concepts while barely nudging the main conclusion is better saved for another day. On the flip side, a result that qualifies or changes your conclusion has to stay, even if you have to trim something flashier to make room. When a study is still in progress, be upfront about what the data show right now and which questions are still wide open [[5]](#ref-audience-yanai2020).
 
 <a id="audience-explanation"></a>
 
 ## Organize the explanation
 
-Begin with a question or observation listeners can understand, then give enough context to show what needs explaining. For unfamiliar work, that may mean introducing the biological process or experimental comparison before stating the finding. [[2]](#ref-audience-lefever2012).
+Most explanations work best when they open with a question or observation listeners can immediately grasp, followed by just enough context to show why it’s puzzling. If your system is unfamiliar, that often means walking people through the biological process or experimental setup before revealing the finding [[2]](#ref-audience-lefever2012).
 
-When the finding emerges through several tests, let each result answer a question and raise the next one. In Brake, identifying a coding sequence in the DNA does not by itself show that the encoded protein causes defence. The next question is whether defence survives when translation is blocked but DNA production continues. Framing that comparison before its result lets listeners see why the experiment matters. [[4]](#ref-audience-kirchoff2021).
+When a discovery unfolds across several experiments, let each result answer one question and naturally set up the next. In the Brake study, finding a coding sequence in the DNA doesn’t prove that the encoded protein drives defence—so the next logical question is whether defence holds up when translation is blocked while DNA synthesis continues. Framing that comparison right before showing the data lets listeners immediately see why the experiment matters [[4]](#ref-audience-kirchoff2021).
 
-For a short update or an audience already familiar with the question, give the supported conclusion or current status first and work through its evidence. Successive questions can help when listeners need to see how a mechanism was resolved. A direct account, timeline or comparison of alternatives can fit another task; narrative is optional. Let the explanatory relationship determine the order without changing the real chronology or inventing a discovery history. [[1]](#ref-audience-meredith2010); [[4]](#ref-audience-kirchoff2021).
+That question-and-answer arc isn’t the only valid structure, though. For a quick update or a specialist crowd that already knows the backstory, you can lead with the supported conclusion or current status and then walk through the evidence. A straightforward timeline, a direct report, or a side-by-side comparison of competing models can fit other situations better—storytelling is a tool, not a rule. Let the logic of the explanation set the order without rewriting what actually happened or inventing a neat discovery myth [[4]](#ref-audience-kirchoff2021).
 
-Some relationships are easier to follow when they can be seen. If listeners must keep track of several intermediates or transformations, a simple schematic can show how one leads to another. Introduce its objects and arrows while explaining them, using the same names in speech and in the diagram. [Specialized displays and explanatory diagrams](../03-data-visualization/05-specialized-displays-and-explanatory-diagrams.md#specialist-chapter) covers its design. [[6]](#ref-audience-wong2011); [[7]](#ref-audience-jamborabstracts2024).
+Some relationships are simply much easier to see than to hear. Whenever listeners have to juggle several intermediates or molecular steps, a clean schematic helps them track how one leads to the next. Walk through its objects and arrows as you speak, and stick to the exact same labels aloud and on screen. For design details, see [Specialized displays and explanatory diagrams](../03-data-visualization/05-specialized-displays-and-explanatory-diagrams.md#specialist-chapter) [[6]](#ref-audience-wong2011); [[7]](#ref-audience-jamborabstracts2024).
 
-Return to the opening question at the end. Give the answer and explain what remains unresolved. If the audience is interested in an application, say what would still need to be tested before the result could be used that way. [[1]](#ref-audience-meredith2010).
+At the end, circle back to the opening question. State the answer plainly, name what’s still unresolved, and—if the room is excited about practical applications—be candid about what would still have to be tested before the finding could be used that way [[1]](#ref-audience-meredith2010).
 
 <a id="audience-language"></a>
 
 ## Adapt detail and language
 
-Explain an unfamiliar technical term when you introduce it: “the enzyme that copies RNA into DNA, a reverse transcriptase.” Specialists can usually start with “reverse transcriptase.” Then use the same name throughout, so listeners do not have to work out whether different labels refer to the same thing. [[1]](#ref-audience-meredith2010); [[2]](#ref-audience-lefever2012).
+When you have to use an unfamiliar technical term, gloss it naturally the first time it appears: “the enzyme that copies RNA into DNA, a reverse transcriptase.” With specialists, you can just say “reverse transcriptase” from the start. Either way, stick to one name throughout so listeners aren’t left wondering whether two different terms refer to the same molecule [[1]](#ref-audience-meredith2010).
 
-Vocabulary is only one part of the adjustment. Researchers studying bacterial defence may need the construct comparison and the timing of DNA production. Biologists outside that field may first need to know why producing a gene from RNA is the finding. Both still need the experiment that supports the conclusion. The two explanations below use the fictional Brake study, inspired by Tang and colleagues (2024) [[8]](#ref-audience-tang2024).
+Adjusting for an audience goes well beyond swapping out jargon. Researchers working on bacterial defence may care about the exact construct design and the timing of DNA synthesis, while biologists from other fields first need to understand why making a gene from RNA is remarkable at all. Both groups still need to see the experiment that backs up the claim. The two examples below draw on the Brake study, inspired by Tang and colleagues (2024) [[8]](#ref-audience-tang2024).
 
 <a id="audience-brake-versions"></a>**Example: explaining the finding to two audiences**
 
@@ -64,19 +64,19 @@ Some bacteria use proteins to restrict viruses called phages. Brake was puzzling
 
 Was making the DNA enough for defence, or did the system also need the protein? We blocked production of the protein, but the DNA was still made. The bacteria no longer stopped growing, and phage A multiplied again. Supplying the protein separately restored growth arrest and restricted phage multiplication. So Brake builds a functional defence gene from RNA. It restricted two of the three phages we tested; the third still multiplied. We do not yet know what the protein acts on.
 
-The specialist version can name the DNA intermediates, coding junctions and construct comparison because its listeners can use those details. The broader version asks whether DNA production alone is enough, then gives the same decisive comparison in ordinary language.
+Notice how the specialist version names the DNA intermediates, coding junctions, and construct comparison right away because its listeners can put those details to work. The broader version frames the same decisive test in everyday language by asking whether making DNA alone is enough.
 
-An analogy can help listeners grasp an unfamiliar relationship, provided the correspondence is clear: which part of the familiar example stands for which object or process, and where does it stop? Keep it brief, then return to the actual system for the evidence. If the analogy implies intention or a mechanism the study has not established, use another explanation. Simplifying the account must preserve quantities, uncertainty and conditions that change the claim; omitting detail is different from saying something false. [[2]](#ref-audience-lefever2012); [[5]](#ref-audience-yanai2020).
+A good analogy can unlock an unfamiliar mechanism, as long as you spell out what maps to what—and where the parallel breaks down. Keep it short, then pivot straight back to the real biology for the evidence. If an analogy smuggles in agency or implies a mechanism you haven’t shown, drop it and explain the system directly. Simplifying for a broader crowd means leaving out secondary details, never bending quantities, uncertainty, or conditions that actually change the claim [[2]](#ref-audience-lefever2012); [[5]](#ref-audience-yanai2020).
 
 <a id="audience-test"></a>
 
 ## Test and refine the explanation
 
-Try the explanation with someone whose background resembles the intended audience’s. Ask them to summarize the finding and explain how the main experiment supports it. Where did they need more background, or lose the connection between results? [[1]](#ref-audience-meredith2010); [[2]](#ref-audience-lefever2012).
+The fastest way to spot blind spots is to run your explanation past someone whose background roughly matches your target audience. Afterward, ask them to summarize the main finding in their own words and explain how the key experiment supports it—and ask where they needed more context or lost the thread [[1]](#ref-audience-meredith2010).
 
-Their response tells you what to revise. Someone who knows the terms but cannot explain why the result supports the conclusion needs a clearer comparison or transition. Someone who cannot follow the comparison may need a concept introduced earlier. If the main point disappears among details, remove a secondary result and try again.
+Their answers will point straight to the real fix. If they understood all the vocabulary but couldn’t explain why a result supports your claim, you need a sharper comparison or transition. If they stumbled over the comparison itself, a concept probably needs to show up earlier. And if the main point got buried under supporting data, cut a secondary result and try again.
 
-Use a short outline to plan the explanation or review its order. The outline below connects the broader Brake version’s question, evidence and answer before any slides are designed.
+Before you touch any slides, a short outline is an easy way to test whether the logic actually holds together. The outline below maps the question, evidence, and takeaway for the broader Brake talk.
 
 <a id="audience-outline"></a>**Example: an explanation outline for a biology seminar**
 
@@ -90,7 +90,7 @@ Use a short outline to plan the explanation or review its order. The outline bel
 
 4. **What this establishes:** the RNA template supplies a gene encoding the defence protein. Close with the tested phage range and the protein’s unresolved molecular target.
 
-Keep more detailed results available for questions about the experiments in the outline.
+You can always keep the deeper experimental details in reserve for Q&A once the core argument is clear.
 
 <a id="audience-references"></a>
 

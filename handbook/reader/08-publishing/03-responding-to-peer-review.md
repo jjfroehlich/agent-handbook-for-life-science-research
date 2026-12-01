@@ -6,39 +6,37 @@
 
 # Responding to peer review
 
-Reviewer comments often mix questions about evidence with requests for clearer writing or additional work. Identify the concern behind each request before deciding what to change. The revised manuscript must address those concerns, and the response should explain what changed, why, and where the editor and reviewers can find it.
+Opening a decision letter with three pages of reviewer comments can feel exhausting, especially when valid scientific questions are tangled up with wording tweaks and wishlist experiments. The secret to a strong revision is slowing down long enough to identify the actual concern behind each request before you touch the bench or the text. Your revised manuscript has to resolve those concerns, and your response letter should make it effortless for the editor and reviewers to see what changed, why, and where to find it.
 
-Start the response letter while planning the revision. A reply you cannot yet write may reveal an analysis to check or a question to discuss with coauthors. Mark proposed work clearly, then replace those notes with what was actually done as you revise the manuscript. [[2]](#ref-wilke2014).
+One practical habit helps right away: start drafting your response letter while you’re still planning the revision. If you can’t yet write a clear answer to a point, you’ve just spotted an analysis to check or a decision to make with your coauthors. Flag planned work clearly in the draft, then replace those placeholders with what you actually completed [[2]](#ref-wilke2014).
 
-The examples continue the fictional [Brake study](../04-writing-a-paper/01-planning-the-paper.md#brake-case).
+The worked examples below continue the [Brake study](../04-writing-a-paper/01-planning-the-paper.md#brake-case).
 
 <a id="revision-workflow"></a>**From reviewer reports to resubmission**
 
-[[2]](#ref-wilke2014); [[1]](#ref-noble2017); [[5]](#ref-chat2021).
+1. **Read the decision and all reviews together.** Note the editor’s conditions and deadline before reacting to individual points [[2]](#ref-wilke2014); [[5]](#ref-chat2021).
 
-1. **Read the decision and all the reviews.** Record the revision conditions and deadline.
+2. **Break comments into discrete issues.** Separate compound paragraphs and pinpoint which claim or explanation each point touches.
 
-2. **Map the concerns.** Separate each comment or subpoint and identify the conclusion or explanation at issue.
+3. **Plan realistically with coauthors.** Assign tasks, dependencies, and internal dates right inside the working response document.
 
-3. **Plan with coauthors.** Assign the work, dependencies and schedule in the response document.
+4. **Check unclear conditions with the editor early.** Ask before investing months in work that depends on an ambiguous requirement or shifts the paper’s scope.
 
-4. **Clarify unresolved requirements.** Ask the editor before work that depends on an unclear condition or changes the paper’s scope.
+5. **Run the work and update claims honestly.** If new results weaken or change a conclusion, update the manuscript everywhere it appears.
 
-5. **Complete and assess the work.** Revise the manuscript and conclusions when the results change what can be claimed.
+6. **Write self-contained point-by-point replies.** State what changed, why, and where—making each reviewer’s section complete on its own [[1]](#ref-noble2017).
 
-6. **Write the replies.** State what was done, why and where, with each reviewer’s section complete on its own.
-
-7. **Reconcile and submit.** Check the final files, locations, data and coauthor approval together.
+7. **Reconcile and submit.** Cross-check final files, line/section locations, data repositories, and coauthor sign-off together.
 
 <a id="decision"></a>
 
 ## Understanding the decision
 
-Start with the editor’s decision, which sets the conditions and deadline for revision. Read those conditions alongside the reports, and ask the editor which requests are essential if this is unclear. [[4]](#ref-editors2019); [[5]](#ref-chat2021).
+Begin with the editor’s letter, not Reviewer 2’s sharpest paragraph. The editor sets the actual conditions and timeline for revision—and if it isn’t clear which reviewer requests are mandatory versus optional, a brief, polite note to the editor can save weeks of guesswork [[4]](#ref-editors2019); [[5]](#ref-chat2021).
 
-Read all reviews before answering individual points. Identify recurring concerns and challenges to the central result; these may require more work than a long list of minor corrections. Read the relevant manuscript passages beside the comments. A question whose answer seems obvious may reveal an unstated assumption, while several questions may point to one poorly explained idea. [[1]](#ref-noble2017); [[2]](#ref-wilke2014).
+Read every review all the way through before drafting a single reply. Look for recurring themes and challenges to your central claim, because one core concern usually matters more than twenty minor typos. Read your own manuscript passages right next to the comments: a question that feels “obvious” at first glance often reveals an assumption you never spelled out, and three scattered complaints frequently trace back to one muddy paragraph [[1]](#ref-noble2017).
 
-Work through possible responses privately with coauthors, then draft the reply around the scientific concern.
+If a comment stings, talk it through privately with your coauthors first. Vent if you need to—then write the actual reply calmly around the science.
 
 <a id="planning"></a>
 
@@ -48,33 +46,41 @@ Work through possible responses privately with coauthors, then draft the reply a
 
 ### Comments and tasks
 
-Copy the full comments into a working document and number the points. Separate the issues within a compound comment so that each receives an answer. Beneath each point, sketch a response or specify the work needed. [[2]](#ref-wilke2014); [[1]](#ref-noble2017).
+Copy the full reviews into a working document and number every point. When a reviewer packs three different questions into one paragraph, split them so nothing slips through the cracks, and sketch what each point requires underneath it [[2]](#ref-wilke2014).
 
-Name what to inspect and what to change: “Define the experimental unit in the legend and check that the analysis uses independent cultures.” An unclear error bar might need only a better legend, or its calculation might be wrong. Inspect the analysis before choosing the remedy. Likewise, check whether an overstated claim results from an analysis error or an interpretation that goes beyond the findings.
+Be concrete about what needs checking versus what needs changing. *“Clarify the legend”* is vague; *“Define what each dot represents in Figure 1B and verify that the analysis used independent cultures”* gives you a real task. Sometimes an unclear error bar only needs a better caption, and sometimes it uncovers an analysis mistake—inspect the actual calculation before deciding which fix you need.
+
+<a id="fig-peer-review-triage"></a>
+
+![Decision flowchart starting from reading the exact reviewer comment and locating the affected claim, branching into three paths: 1. Adopt directly (valid and feasible, run analysis or revise and quote exact location), 2. Clarify or bound claim (misunderstanding or overly broad claim, fix prose or narrow claim), and 3. Decline respectfully (flawed test or out of scope, explain scientific rationale and offer an alternative), over a footer reminding authors to answer calmly and non-defensively.](../../assets/images/diagram-peer-review-triage.png)
+
+<a id="fig-peer-review-triage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"></a>
+
+Figure 7.1: Triaging each comment against the retained claim separates requests to adopt directly from those best answered by clarifying, bounding the claim, or declining with scientific rationale. Original schematic diagram.
 
 <a id="scope"></a>
 
 ### Additional experiments
 
-Identify the conclusion the reviewer is questioning and ask what the requested experiment would establish. If you intend to retain that conclusion, you need evidence that resolves the concern—for example, a test of a necessary assumption or a comparison that distinguishes plausible explanations. The requested experiment may provide that evidence; propose a different test if it answers the same question more directly. [[6]](#ref-cope2017).
+Before agreeing to a new experiment, pinpoint the exact conclusion the reviewer is questioning and ask what the experiment would actually prove. If your paper keeps that conclusion and the reviewer spotted a real gap—like a missing control or an untested alternative explanation—you need evidence that closes it. That might be the reviewer’s suggested test, or a cleaner experiment that answers the same question more directly [[6]](#ref-cope2017).
 
-Other checks may strengthen a conclusion that is already supported. Weigh the concern they resolve against the time and resources needed. If you do the work, describe its result in the response and include evidence necessary for the published conclusion with the paper. [[1]](#ref-noble2017); [[6]](#ref-cope2017).
+Other requests are nice-to-have confirmations of a claim that’s already well supported. Weigh what they genuinely add against the time and resources they cost. If you do run the extra work, report the result cleanly in the response and include any evidence your published conclusion relies on inside the paper itself [[1]](#ref-noble2017).
 
-Advice to perform requested work even when you regard it as flawed is a compliance tactic, not scientific authority. Explain why a test would be invalid and offer a scientifically adequate alternative or a narrower claim. Equally, expense does not make evidence unnecessary when the retained conclusion depends on it. A reply must resolve the actual concern, not merely sound agreeable. [[1]](#ref-noble2017); [[6]](#ref-cope2017).
+You’ll sometimes hear advice to just run a requested experiment even if you think the design is flawed, purely to keep a reviewer happy. Don’t fall into that trap—scientifically flawed tests waste everyone’s time. Explain plainly why the requested test wouldn’t answer the question, and offer either a sound alternative or a narrower claim. On the flip side, an experiment being expensive doesn’t excuse skipping it if your main conclusion genuinely depends on it. Your goal is to resolve the real scientific concern, not just sound agreeable [[6]](#ref-cope2017).
 
-A request may also open a new project. Establishing a cellular effect does not necessarily require explaining its mechanism or testing a treatment application. Whether that further work is needed depends on what the paper claims. Discuss the intended scope with the editor when a reviewer expects work beyond that question. [[3]](#ref-ploegh2011); [[1]](#ref-noble2017).
+Watch out for requests that quietly launch a whole second paper. Showing that a protein causes a cellular effect doesn’t automatically require solving its atomic mechanism or testing it in vivo—unless your manuscript claims you did. When a reviewer pushes well past your paper’s scope, check in with the editor before committing to months of extra benchwork [[3]](#ref-ploegh2011).
 
 <a id="alternatives"></a>
 
 ### Alternatives and narrower claims
 
-A narrower claim may resolve the concern when the available evidence supports it. Explain what the revised paper would establish and what would remain unanswered, then change the claim wherever it appears, including the title and abstract when affected. If you propose an alternative experiment instead, explain how it answers the reviewer’s question. Distinguish a scientifically unsuitable test from one blocked by access, equipment or time. [[6]](#ref-cope2017); [[1]](#ref-noble2017).
+Often, the cleanest scientific fix is to narrow an overstated claim so it matches what your data actually support. Spell out what the revised paper establishes and what stays open, then update the claim consistently everywhere—including the title and abstract. If you propose an alternative experiment instead, explain how it answers the reviewer’s question, and be transparent about whether you’re avoiding a test because it’s scientifically unsuitable or because of real equipment, sample, or time limits [[6]](#ref-cope2017).
 
-Consult the editor when an alternative changes a revision condition or the paper’s scope. If essential evidence is unavailable, assess whether a narrower contribution remains sound and suitable for the journal. [[5]](#ref-chat2021); [[4]](#ref-editors2019).
+Check with the editor whenever an alternative or narrower claim changes a stated revision condition. If crucial evidence simply isn’t obtainable, ask openly whether the narrower contribution still fits the journal [[4]](#ref-editors2019).
 
 <a id="case-excessive"></a>**Example: narrowing a claim after review**
 
-An early Brake draft claimed that the system helps infected cells survive. A reviewer asks for recovery measurements. The authors have measured growth arrest and phage output, but not recovery. They propose removing the survival claim and ask the editor whether the paper can be assessed on that basis. In this scenario, the editor agrees.
+An early Brake draft claimed that the system helps infected cells survive, and a reviewer asks for recovery measurements. The authors have growth-arrest and phage-yield data, not recovery data. Rather than stretching the claim, they propose dropping “survival” and confirm with the editor that the paper can still be evaluated on growth arrest and phage restriction.
 
 - *The manuscript states that Brake promotes survival after infection, but growth arrest does not establish survival. Please track whether infected cells recover and resume division.*
 
@@ -82,21 +88,21 @@ We agree that our measurements do not establish recovery. We have not performed 
 
 The abstract now states: “The Brake protein arrests bacterial growth and restricts phage propagation.” In the Discussion, “Fate of infected cells,” we now write: “Reduced infectious output establishes phage restriction without showing that individual cells survive the infection. Recovery measurements would distinguish reversible arrest from a lasting loss of growth capacity.”
 
-Recovery evidence is necessary for the original survival claim. The narrower paper can proceed only if the remaining contribution is supported and the editor agrees to assess it.
+Because recovery data were essential to the original survival claim, dropping that claim only works if what remains is still solid and the editor agrees to review it on those terms.
 
 <a id="responsibilities"></a>
 
 ### Responsibilities and timing
 
-Agree on substantial changes early and assign the work. Account for dependencies when setting the schedule: a reanalysis must be settled before the affected figure, Results and abstract can be finalized.
+Agree on major revision decisions early and assign clear owners. Sequence the work around real dependencies—there’s no point polishing the abstract before a reanalysis is finished and the figures are locked.
 
-Plan with the people doing the work, allowing time for equipment access, sample preparation, analysis and coauthor review alongside their other commitments. When one trainee carries most of the revision, check whether the proposed workload is feasible. Request an extension if the resulting schedule exceeds the deadline. [[3]](#ref-ploegh2011).
+Build the timeline *with* the people actually running the experiments, leaving room for core-facility queues, analysis, and coauthor review alongside their other projects. If a single trainee is carrying most of the revision, check honestly whether the workload is realistic, and ask the editor for an extension early if the schedule runs past the deadline [[3]](#ref-ploegh2011).
 
-Include those doing the work in scientific discussions and relevant exchanges with the editor. Record decisions and open questions in the revision plan. [[5]](#ref-chat2021).
+Keep the people doing the work in the loop on scientific decisions and editor emails, and track open questions in the shared revision plan [[5]](#ref-chat2021).
 
 <a id="response-map"></a>**Revision worksheet**
 
-Use one entry per comment or subpoint to track the work and record the final answer. A shared document is often enough; a spreadsheet can help with a large revision. [[2]](#ref-wilke2014); [[1]](#ref-noble2017).
+Track one row per comment or subpoint so nothing gets lost between planning and resubmission. A shared doc works fine for most papers, while a spreadsheet helps on big multi-reviewer revisions [[2]](#ref-wilke2014).
 
 <table>
 <colgroup>
@@ -116,27 +122,27 @@ Use one entry per comment or subpoint to track the work and record the final ans
 </tr>
 <tr>
 <td>Issue to resolve</td>
-<td>The question, missing explanation or disputed conclusion</td>
+<td>The question, missing explanation, or disputed conclusion</td>
 </tr>
 <tr>
 <td>Planned work</td>
-<td>The edit, analysis, experiment or reason for retaining the current approach</td>
+<td>The edit, analysis, experiment, or reason for keeping the current approach</td>
 </tr>
 <tr>
 <td>Responsibility and timing</td>
-<td>Who will do the work, what it depends on and when it is needed</td>
+<td>Who owns the work, what it depends on, and when it’s needed</td>
 </tr>
 <tr>
 <td>Progress</td>
-<td>Work still to do, questions awaiting a decision and completed changes</td>
+<td>Still to do, awaiting a decision, or done</td>
 </tr>
 <tr>
 <td>Final response</td>
-<td>The answer supported by the work actually completed</td>
+<td>The actual answer supported by completed work</td>
 </tr>
 <tr>
 <td>Manuscript location</td>
-<td>Where the reader can find the revised text, figure or analysis</td>
+<td>Where the reader can find the revised text, figure, or analysis</td>
 </tr>
 </tbody>
 </table>
@@ -145,35 +151,35 @@ Use one entry per comment or subpoint to track the work and record the final ans
 
 ### Questions for the editor
 
-Contact the editor before substantial work if the revision conditions are unclear. Describe the concern, propose the work that would address it and ask whether that plan is suitable. If the work will exceed the deadline, explain why and propose a realistic date. [[5]](#ref-chat2021).
+If a revision condition is ambiguous, email the editor *before* doing heavy work. Briefly state the concern, describe the plan you’re proposing, and ask if it meets their expectations. If you need an extension, explain why and suggest a realistic date [[5]](#ref-chat2021).
 
 <a id="revision-results"></a>
 
 ## Carrying out the revision
 
-After each experiment or analysis, check whether the result answers the reviewer’s question. Revise the plan if the question remains unanswered or the result reveals a new problem.
+As each new experiment or reanalysis finishes, pause and check whether it actually answers the reviewer’s question. If it leaves the question open—or turns up an unexpected twist—adjust your plan right away rather than trying to force the old narrative.
 
 <a id="new-work"></a>
 
 ### New experiments and analyses
 
-For new experiments, report the additional data and findings. For reanalyses, identify the existing data and explain what changed in the analysis and why. If you uncover an error, describe its consequences and check all affected figures and passages before stating that the conclusions are unchanged. [[1]](#ref-noble2017).
+For new experiments, report the new data and results cleanly. For reanalyses, specify which existing dataset you used, what changed in the pipeline, and why. If you discover an error during revision, own it plainly and trace its ripple effects across every figure and claim before asserting that the conclusions still hold [[1]](#ref-noble2017).
 
-Record which analyses were specified before examining the new results and which arose during exploration. Explain changes to the analysis plan and report relevant outcomes, including those that challenge the expected interpretation. [[7]](#ref-makin2019).
+Be honest about which analyses were planned up front and which emerged during exploration, and report outcomes that complicate your original interpretation rather than burying them [[7]](#ref-makin2019).
 
 <a id="unexpected-results"></a>
 
 ### Unexpected or inconclusive findings
 
-When a result is inconclusive, check why. If the intervention or measurement failed, explain what failed and whether the requested test can still be completed. If the experiment worked but the estimate is imprecise, report the estimate and uncertainty; a non-significant result does not establish absence of an effect. To claim that an effect is too small to matter, define the magnitude that would matter for the question and use an analysis that can assess that claim, with assumptions you can justify. See [estimates and intervals](../03-data-visualization/02-showing-observations-and-uncertainty.md#uncertainty-estimates). [[7]](#ref-makin2019).
+When a new test comes back inconclusive, diagnose why before writing the reply. If the assay or control failed technically, say what broke and whether the test can still be repeated. If the experiment worked cleanly but the estimate is imprecise, report the estimate and its confidence interval—remembering that a non-significant result does not prove the absence of an effect (see [estimates and intervals](../03-data-visualization/02-showing-observations-and-uncertainty.md#uncertainty-estimates)) [[7]](#ref-makin2019).
 
-If new evidence weakens the interpretation, revise it throughout the paper and explain what changed your judgment. Discuss loss of support for a central conclusion with coauthors and the editor before continuing the old plan. [[4]](#ref-editors2019); [[5]](#ref-chat2021).
+If new data weaken one of your conclusions, revise that conclusion throughout the manuscript and explain what shifted your interpretation. If it undercuts a central claim, talk with your coauthors and the editor before pushing ahead with the original plan [[4]](#ref-editors2019).
 
 <a id="evidence-location"></a>
 
 ### Supporting material
 
-Include the evidence needed to assess the published conclusions in the paper and its supporting material, including findings that qualify those conclusions. A figure or table may remain only in the response when it answers a reviewer’s specific question and the published account is complete without it. Label response-only material distinctly and state whether any part was added to the paper. [[1]](#ref-noble2017).
+Put every piece of evidence a reader needs to judge your published claims into the paper or its supplementary files—including results that qualify those claims. A figure or table can stay exclusively in the response letter only when it answers a narrow reviewer curiosity that the published paper doesn’t depend on. Label response-only figures clearly so nobody wonders whether they’re in the manuscript [[1]](#ref-noble2017).
 
 <a id="letter"></a>
 
@@ -183,27 +189,27 @@ Include the evidence needed to assess the published conclusions in the paper and
 
 ### Letter structure
 
-Thank the editor and reviewers, then summarize the major changes and the concerns they address.
+Open by thanking the editor and reviewers, then give a short high-level summary of the major changes and which core concerns they address.
 
-Follow the overview with the reviews in order, placing your answer directly beneath each comment. If a long comment raises several issues, split it at natural boundaries and answer each part. Retain the full wording, order and meaning, including any shared context, and note that the comment has been divided for clarity. Keep the original point number when it helps the reviewer recognize the comment. [[1]](#ref-noble2017).
+Follow that overview with the reviews in order, placing your reply directly under each comment. If you split a long, multi-part comment for clarity, keep every word of the original comment intact and note that you divided it so the reviewer can still recognize their text immediately [[1]](#ref-noble2017).
 
-Make each reviewer’s section readable on its own. When concerns overlap, repeat the explanation, relevant quoted changes and manuscript locations in each section. A reviewer should be able to assess your reply without reading your answers to someone else.
+Make each reviewer’s section stand on its own. Even when Reviewer 1 and Reviewer 3 raised the same issue, repeat the key explanation, quoted change, and manuscript location in both places—don’t make a reviewer hunt through someone else’s section to find their answer.
 
 <a id="point-by-point"></a>
 
 ### Point-by-point replies
 
-Lead with the correction, experimental result or reason for retaining the approach. Explain how it addresses the concern and identify the corresponding manuscript passage or figure. [[1]](#ref-noble2017).
+Lead every reply with the bottom line: what you changed, what the new result showed, or why you kept the original approach. Then explain how that resolves the concern and point directly to the revised passage or figure [[1]](#ref-noble2017).
 
-Distinguish old and new material explicitly. “This is described in the Methods” leaves the reviewer unsure whether the description was already there or has just been added. “We have added a description of the exclusion criteria to the Methods” makes the change clear.
+Make it unmistakable what is new versus what was already there. Writing *“This is described in Methods”* leaves a reviewer wondering whether they missed it or you just added it; writing *“We have added the exclusion criteria to Methods”* removes all doubt.
 
-Quote short changes directly: ‘We have clarified the Figure 1B legend: “Each point represents one independently started culture.”’ Identify the revised figure, table or section for every change. Add page or line numbers when the passage is harder to find or the journal requests them, and state that they refer to the revised manuscript. For a long addition, summarize its purpose and give the section title. [[1]](#ref-noble2017).
+Quote short edits verbatim—for example: *We have clarified the Figure 1B legend: “Each point represents one independently started culture.”* Name the revised figure, table, or section for every change, and include page or line numbers (explicitly tied to the revised manuscript) whenever a journal asks for them or a passage is long. For large new sections, summarize what you added and give the exact heading.
 
-Use consistent typography, spacing and indentation to distinguish comments, replies and manuscript quotations, including in print. [[1]](#ref-noble2017); [[2]](#ref-wilke2014).
+Keep your formatting clean and consistent—using indentation, spacing, or muted color so comments, replies, and quoted manuscript text stay visually distinct even when printed in black and white [[2]](#ref-wilke2014).
 
 <a id="case-accepted"></a>**Example: clarifying the experimental unit**
 
-A reviewer asks about replication in the Brake phage-yield assay. The authors confirm that the analysis already uses one titre per culture and matches conditions by experimental day. They split the two-sentence comment below.
+A reviewer asks about replication in the Brake phage-yield assay. The authors verify that the analysis already used one titre per culture matched by experimental day, then split the reviewer’s two-part comment so each question gets a direct answer.
 
 Dear Editor,
 
@@ -219,33 +225,31 @@ We combined the duplicate plaque measurements into one titre estimate per cultur
 
 Methods, “Infectious-titre analysis,” now states: “We divided the intact-Brake titre by the empty-vector titre within each day and took the log10 of that ratio. We estimated the mean log10 ratio and its two-sided 95% confidence interval using a Student t distribution with five degrees of freedom.” The preceding paragraph explains that technical duplicates were combined into one culture-level estimate.
 
-The analysis already used one titre per culture and matched the cultures by day, so the reply describes a reporting correction. If technical plates had entered the analysis as independent cultures, the authors would also need to correct the analysis and report its consequences.
+Here the underlying analysis was already right, so a clear reporting fix solves the problem. If technical plates had mistakenly entered the analysis as independent cultures, the authors would have needed to rerun the statistics and report whatever changed.
 
 <a id="disagreement"></a>
 
 ### Disagreements and unchanged text
 
-When you disagree with a request, explain how the existing evidence answers the concern or how an alternative would resolve it. If the request concerns a different question, name that question and explain why answering it is unnecessary for the claim you retain. The phrase “beyond the scope” leaves that reasoning unstated.
+When you push back on a request, show your reasoning—either how existing evidence already answers the concern, or how an alternative resolves it. If a request is really asking a different question, name that question and explain why your retained claim doesn’t depend on it. Simply saying *“beyond the scope of this study”* sounds dismissive without giving the editor anything to stand on.
 
-<a id="no-change"></a>Reread the relevant passage from the reviewer’s perspective. If it omits an explanation, leaves an assumption unstated or makes information difficult to find, improve the manuscript as well as the reply. The analysis may be sound even when its description needs revision. [[1]](#ref-noble2017).
+<a id="no-change"></a>Reread the relevant passage through the reviewer’s eyes first. Even when your analysis is completely sound, a reviewer’s confusion often flags a missing transition, an unstated assumption, or a buried detail worth clarifying in the manuscript itself [[1]](#ref-noble2017).
 
-If the passage already answers the concern or there is a sound reason to retain the approach, explain that reason, give the evidence and manuscript location, and explicitly say what is unchanged. Quote the passage when useful. Before finalizing the reply, check whether it contains an explanation the manuscript itself needs. [[1]](#ref-noble2017); [[6]](#ref-cope2017).
+If the text really does answer the question—or you have a strong scientific reason not to change an approach—explain why, quote or point to the passage, and state clearly that the text is unchanged. Before you finalize the reply, ask yourself one quick test: if I had to write a great explanation in the response letter, should that explanation live in the manuscript too? [[6]](#ref-cope2017).
 
-Discuss unresolved disagreements with the editor when they affect a revision condition or the central claim.
+Flag unresolved disagreements with the editor whenever they touch a core claim or revision condition. For suggested references, actually read them: cite the ones that add real context or fix an omission, and briefly explain why if you left an unrelated paper out.
 
-Read suggested references and add those that provide relevant context or correct an omission. Briefly explain why an unrelated citation was not added. [[6]](#ref-cope2017).
-
-Concerns about a conflict of interest or inappropriate conduct belong in a separate communication to the editor. Describe the relevant facts and the action you are asking the editor to consider. Keep the point-by-point scientific reply focused on the manuscript. [[1]](#ref-noble2017).
+If you suspect a serious conflict of interest or inappropriate reviewer conduct, keep it out of the public point-by-point response. Write a separate, factual note to the editor stating what happened and what you’re asking them to consider [[1]](#ref-noble2017).
 
 <a id="conflicting-advice"></a>
 
 ### Conflicting requests
 
-First ask whether both requests can be met. More explanation and shorter Results can often be reconciled by moving analytical detail to Methods. If requests require incompatible analyses or contradict the editor’s conditions, explain which approach you propose and why, then ask the editor to clarify the requirement. [[1]](#ref-noble2017); [[5]](#ref-chat2021).
+When two reviewers pull in opposite directions, first check whether you can satisfy both. A classic pair—*“explain this analysis more clearly”* from Reviewer 1 and *“shorten Results”* from Reviewer 2—often resolves cleanly by keeping the takeaway in Results and moving the formula to Methods. When two requests truly contradict each other or clash with the editor’s instructions, state which approach you propose and why, and ask the editor to break the tie [[5]](#ref-chat2021).
 
 <a id="case-conflict"></a>**Example: more explanation in a shorter Results section**
 
-Reviewer 1 wants the day-matched comparison explained. Reviewer 2 wants a shorter Results section, which currently gives the calculation over several paragraphs. The authors keep the comparison and finding in Results and move the calculation to Methods.
+Reviewer 1 wants the day-matched comparison explained, while Reviewer 2 wants a tighter Results section. The authors keep the comparison and fold-reduction finding in Results and move the calculation details into Methods.
 
 **Reviewer 1**
 
@@ -269,35 +273,29 @@ The calculation now appears in Methods, “Infectious-titre analysis”: “We d
 
 ## Checking and submitting
 
-Read the paper and response side by side to check that they describe the same revision. Verify every cited manuscript location and follow changes to results or conclusions through to the abstract and Discussion.
+Before uploading anything, read your revised manuscript and response letter side by side to make sure they actually tell the same story. Double-check every quoted passage and section reference, and verify that any revised conclusion made it all the way back into the abstract and Discussion.
 
-Ask each responsible researcher to check the relevant result and reply, then have a coauthor read the complete package for consistency. Resolve disagreements about the interpretation or response before submitting.
+Have each contributor check their own new results and replies, then ask one coauthor to read the whole package end to end for consistency. Update any data, code, or reagent repositories touched by the revision—and actually click your own links to confirm they open cleanly [[4]](#ref-editors2019).
 
-Update data, code and materials information affected by the revision. Test repository access and verify versions against the revised analyses. [[4]](#ref-editors2019).
+Generate the clean and tracked-changes manuscripts from the exact same final file, verify your line or section citations against it, and strip out any stray working notes.
 
-Prepare the required clean and marked manuscripts from the same final text. Check response locations against that version and remove working notes.
+Before resubmitting, run a quick final check [[1]](#ref-noble2017); [[2]](#ref-wilke2014):
 
-Before resubmitting, check the following. [[1]](#ref-noble2017); [[2]](#ref-wilke2014).
+- Every editor and reviewer comment—including split subpoints—has a direct answer.
 
-- Every editor and reviewer comment, including each subpoint, has an answer.
+- Each reviewer’s section stands on its own with the needed explanations, quotes, and locations.
 
-- Each reviewer’s section includes the explanations, quotations and manuscript locations needed to assess the reply on its own.
+- The letter reports completed work and actual results (no leftover “we will” notes).
 
-- The letter reports the work completed and its actual results.
+- Explanations needed by future readers live in the manuscript, not only in the letter.
 
-- The manuscript contains the explanations and evidence readers will need.
+- Methods, sample sizes, figure legends, and supplements match the revised text and figures.
 
-- Revised methods, sample counts, figure legends and supplementary files match the work reported.
+- Inconclusive findings are described honestly, and any declined requests give clear scientific reasons.
 
-- New analyses and revised conclusions agree across the text, figures and supplements.
+- Data, code, materials links, and repository versions reflect the revised analyses.
 
-- Inconclusive findings are described accurately, and any retained text or approach is justified in the reply.
-
-- Data, code, materials information and access links reflect the revised work.
-
-- All manuscript locations refer to the files being submitted.
-
-- Coauthors have reviewed the revision, and the required clean, marked and supporting files are ready.
+- Coauthors have signed off, and both clean and tracked-changes files match the cited locations.
 
 <a id="references"></a>
 

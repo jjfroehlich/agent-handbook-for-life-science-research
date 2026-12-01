@@ -34,5 +34,10 @@ If the runtime reports the installed handbook skill's directory, use that locati
 | Reading a claim against a paper's evidence | C06, Understanding a research paper | `paper-reading-argument`, `paper-reading-inference` |
 | Question-level discrimination in a study narrative | C03, Connecting questions, models and experiments | `models-predictions`, `models-design` |
 | Feedback wording and power-aware support | C43, Feedback and conflict | `feedback-conflict-feedback`, `feedback-conflict-support` |
+| AI-use boundaries, disclosure, and lab AI norms | C44, Responsible use of AI in life-science research | `ai-help-vs-mislead`, `ai-hard-boundaries`, `ai-disclosure`, `ai-lab-norms` |
+| Preprint posting, licensing, open review, and public feedback | C45, Preprints, open peer review, and post-publication discourse | `preprint-decision`, `preprint-open-review`, `preprint-feedback` |
+| Thesis defense, qualifying exams, and live Q&A | C46, Defending a thesis and qualifying exams | `defense-alignment`, `defense-qualifying`, `defense-live-qa` |
+| Biological image integrity, error handling, and raising concerns | C47, Research integrity, ethics, and handling errors | `integrity-images`, `integrity-errors`, `integrity-concerns` |
+| Collaborations and multi-authored manuscript coordination | C48, Scientific meetings, networking, and building collaborations | `meetings-collaborations`, `meetings-manuscripts` |
 
 For a paper excerpt claiming organism-level benefit from a cell assay, C18 can explain the claim/comparison gap and C09 can clarify the displayed units. Neither passage supplies a missing organism experiment or establishes that an unseen figure is readable.

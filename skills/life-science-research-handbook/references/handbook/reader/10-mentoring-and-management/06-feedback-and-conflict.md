@@ -6,15 +6,15 @@
 
 # Feedback and conflict
 
-A disagreement about a figure needs a different response from a dispute about working conditions. Before arranging a conversation, identify what needs to change and who can help. If speaking directly could expose someone to retaliation, seek independent advice first.
+A heated debate over a figure calls for a totally different playbook than a dispute over working conditions. Before you book a meeting, pause and figure out what actually needs to change and who has the power to help. And if speaking up directly could put you or someone else at risk of retaliation, get independent advice before you say a word.
 
 <a id="feedback-conflict-route"></a>
 
 ## Identify the issue and the right route
 
-Separate what happened from your interpretation of why it happened. “The sample sheet arrived on Wednesday after the Tuesday deadline” identifies an event. “They do not care about the project” supplies a motive you have not established. Ask what expectation existed, who knew it, what resources were available and who had authority to change the plan. Conflict can come from overlapping responsibilities, incompatible demands or unclear decisions as well as interactions between people [[2]](#ref-feedback-conflict-bennett2018).
+It’s surprisingly easy to blur what actually happened with your story about *why* it happened. *“The sample sheet arrived Wednesday after the Tuesday deadline”* is a fact. *“They don’t care about the project”* is a mind-reading guess. Start by checking what expectation was actually communicated, who knew about it, what resources were on hand, and who had authority to shift the plan. Plenty of lab “personality clashes” turn out to be overlapping duties, clashing priorities, or fuzzy decision lines [[2]](#ref-feedback-conflict-bennett2018).
 
-The following questions help choose a starting point. More than one may apply.
+This quick map helps you pick the right starting point—and more than one row can apply at once.
 
 <table>
 <colgroup>
@@ -47,115 +47,115 @@ The following questions help choose a starting point. More than one may apply.
 </tbody>
 </table>
 
-An unsuccessful experiment is not by itself evidence of poor performance. Discuss the quality of the reasoning, conduct, records and follow-up rather than demanding a preferred result. Conversely, a productive researcher still needs to meet standards of conduct. A promising dataset does not resolve a concern about how a colleague is treated.
+Keep scientific outcomes separate from performance and conduct. A failed experiment isn’t automatically poor performance—focus on the reasoning, records, care, and follow-up instead of demanding a pretty result. By the same token, being brilliant at the bench doesn’t buy anyone a pass on mistreating colleagues. A great dataset never excuses bullying.
 
-For ordinary misunderstandings, allow for incomplete information without deciding that either person’s account is wrong. An explanation of intent may change your understanding, but it does not remove the impact or the need for a different arrangement. Repeated harmful conduct and immediate safety or integrity concerns require a route beyond this initial conversation [[7]](#ref-feedback-conflict-rabinak2026).
+In an everyday misunderstanding, leave room for the fact that neither of you has the full picture yet. Learning someone’s good intentions helps clear the air, though it doesn’t erase the impact or mean nothing needs to change. Repeated harmful behavior—and any urgent safety or research-integrity issue—needs an institutional channel, not just another informal chat [[7]](#ref-feedback-conflict-rabinak2026).
 
 <a id="feedback-conflict-feedback"></a>
 
 ## Giving feedback
 
-Prepare a small number of relevant examples. Name the work or behavior you observed, its consequence and the expectation or requested change. Include specific positive feedback when it helps someone recognize what to continue. “Your summary separated the observed result from the proposed explanation, so we could decide which control was missing” is more useful than “Good job.” Avoid making a personality judgment stand in for an explanation [[2]](#ref-feedback-conflict-bennett2018).
+Good feedback stays anchored in two or three concrete examples. Naming what you saw, why it mattered, and what you’d like to see instead gives the other person something they can actually act on. That goes for positive feedback too: *“Your summary cleanly separated the raw data from your interpretation, which made it obvious which control was missing”* teaches someone far more than a vague *“Nice job.”* Character labels never help—stick to the work [[2]](#ref-feedback-conflict-bennett2018).
 
-Discuss an individual’s performance privately, at a time when both people can give the issue attention. Explain the concern directly, then invite their account. Check whether they had the training, time, access and guidance the task required. If you are the supervisor, examine your own commitments as part of that comparison. Missing a deadline does not establish lack of effort when the person was assigned incompatible priorities or could not obtain necessary access [[3]](#ref-feedback-conflict-rightmoves2006); [[7]](#ref-feedback-conflict-rabinak2026).
+Performance conversations always belong in private, at a time when neither of you is rushing out the door. Lay out the concern plainly, then stop talking and hear their side. It’s worth checking whether they actually had the training, hours, equipment access, and guidance the job required—and if you’re the supervisor, looking honestly at your own hand in it. A missed deadline doesn’t mean someone is slacking when they were handed two competing top priorities or locked out of a shared folder [[3]](#ref-feedback-conflict-rightmoves2006).
 
-Agree a feasible next attempt, the support each person will provide and when you will review it. Check that both people understand the same task; invite corrections to the written summary. For recurring problems, review whether the agreed support was delivered and whether the expectation remains realistic. Formal performance management, disciplinary action or a change of role needs the institution’s current process for that person’s status. An informal agreement does not replace it [[7]](#ref-feedback-conflict-rabinak2026).
+A good wrap-up leaves you both with a realistic next attempt, clear support from each side, and a date to check back in. Sending a short written recap and inviting corrections makes sure you walked out with the same plan. When a problem keeps coming back, check whether the promised support actually materialized and whether the goal still makes sense. Formal performance plans, disciplinary steps, or role changes always have to follow your institution’s official process—an informal email between two people doesn’t replace HR or graduate-program rules [[7]](#ref-feedback-conflict-rabinak2026).
 
-If the two people disagree that improvement is needed, identify the disputed observation or standard. That disagreement does not establish who is wrong. Ability, expectations, incentives and available support can interact; a simple ability-versus-motivation split can miss the workload or supervision that made the task unworkable. A formal plan may be appropriate after ordinary support, but poor fit in one role does not establish lack of potential elsewhere [[7]](#ref-feedback-conflict-rabinak2026).
+Sometimes two people genuinely disagree on whether there’s even a problem. Pin down the exact observation or standard you’re viewing differently—disagreement alone doesn’t prove who’s right. Skill, expectations, incentives, and workload are tightly tangled, so a neat “ability versus motivation” label often misses the real bottleneck. If ordinary support doesn’t turn things around, a formal plan may be the right next step—and remember that a poor fit in one role says nothing about someone’s potential elsewhere [[7]](#ref-feedback-conflict-rabinak2026).
 
-**An original example: a missed submission deadline**
+**Example: a missed submission deadline**
 
-In this fictional laboratory, a research assistant prepares sample sheets for weekly sequencing submissions. Two sheets due Tuesday at noon arrived Wednesday morning; one lacked the required batch field. The analyst could not begin the agreed check on Tuesday. The supervisor schedules a private discussion with the assistant.
+A research assistant prepares sample sheets for weekly sequencing runs. Two weeks in a row, sheets due Tuesday at noon landed Wednesday morning, and one was missing the required batch column—leaving the analyst stuck waiting on Tuesday afternoon. The supervisor books a quick private chat.
 
-**Supervisor:** The last two sheets arrived Wednesday rather than Tuesday noon, and one was missing the batch field. That delayed the analyst’s check. I want to understand what happened and agree how we will handle the next submission.
+**Supervisor:** Hey—the last two sample sheets came in Wednesday morning instead of Tuesday at noon, and last week’s was missing the batch field, which held up the analyst’s QC check. I wanted to check in on what’s getting in the way and figure out how to make next week smoother.
 
-**Assistant:** I thought the new template was optional because the old one still opens from the shared folder. I have not been shown how the batch field should be filled. I was also preparing for the imaging work you assigned for Wednesday through Friday, and I did not know which task came first.
+**Assistant:** Honestly, I thought the new template was optional because the old one is still sitting at the top of the shared folder, and nobody ever showed me how the batch column gets filled in. I was also prepping for the Wednesday-to-Friday imaging runs you asked for, and I wasn’t sure which one you needed first.
 
-**Supervisor:** I assigned both without clarifying the priority, and I did not arrange training on the new template. I need to fix that. For next week, the sample sheet is the Tuesday priority; the imaging preparation can follow. What would you need to complete it by noon?
+**Supervisor:** That’s on me—I handed you both without telling you which came first, and I never set up a walkthrough on the new template. Let’s fix that. Going forward, the sample sheet is your Tuesday morning priority, and imaging prep can wait until after. What would help you get it out cleanly by noon?
 
-**Assistant:** A short walkthrough with the analyst and a completed sheet to check against. If I cannot resolve a missing field, I can flag it before the deadline rather than hold the whole sheet back.
+**Assistant:** A ten-minute walkthrough with the analyst and one filled-out example to compare against. And if a field is still unclear, I can ping you both before noon instead of sitting on the whole sheet.
 
-**Supervisor:** I will arrange the walkthrough for Monday and confirm that the current template is the one linked from the submission instructions. Please prepare the next sheet by Tuesday noon and tell the analyst and me if a field or another assignment blocks you. Let us review the next two submissions together.
+**Supervisor:** Perfect. I’ll set up that walkthrough for Monday and fix the template link in our submission folder. Send next week’s sheet by Tuesday noon, and flag me and the analyst right away if a field or another task blocks you. Let’s check back in after the next two runs.
 
-**Assistant:** That works. I will send the sheet Tuesday noon, flag anything unresolved and check the fields with the analyst. Could we put the priority change in the summary so the imaging team knows?
+**Assistant:** Sounds good. Could you put that priority call in the recap so the imaging team knows why prep starts Tuesday afternoon?
 
-**Supervisor:** Yes. I will confirm the change with them today.
+**Supervisor:** Yes—I’ll message them today.
 
 **Written summary agreed after the meeting**
 
-For the next two submissions, the assistant will prepare the sample sheet by Tuesday noon using the current template and flag unresolved fields or competing assignments before the deadline. The supervisor will arrange Monday’s walkthrough, correct the template link and confirm the revised priority with the imaging team. The analyst will check the required fields. The assistant and supervisor will review both submissions in two weeks.
+For the next two submissions, the assistant will send the sample sheet by Tuesday noon using the current template and flag any missing fields or clashing tasks before the deadline. The supervisor will set up Monday’s walkthrough, update the template link, and let the imaging team know about the Tuesday priority. The analyst will check the required fields, and the assistant and supervisor will review both runs in two weeks.
 
 **At the review**
 
-Both sheets arrived by the agreed time with the required fields completed. An equipment delay affecting one sample was flagged in advance, allowing the analyst and supervisor to decide how to handle it. They retain the template and priority arrangement, with a further discussion if the workload changes.
+Both sheets land on time with every field filled in. When an equipment glitch hits one sample, the assistant flags it early enough for the analyst and supervisor to adjust cleanly. They keep the template and priority setup in place, ready to revisit if the workload shifts.
 
-If the sheets remain late, check whether the training occurred and whether competing assignments still prevent timely preparation. Review the agreed work and communication; the outcome of the experiment is a separate question.
+If the sheets had still been late, the first check would be whether Monday’s walkthrough actually happened and whether other tasks were still crowding Tuesday morning. Always evaluate the workflow and communication separately from how the sequencing run itself turns out.
 
 <a id="feedback-conflict-science"></a>
 
 ## Scientific disagreement
 
-When receiving criticism, ask which result, method or inference the person is questioning and what evidence supports their concern. Take time to examine it before answering if needed. Feeling upset does not establish that the criticism is wrong, and a criticism’s scientific value does not excuse personal humiliation. Lakens’s account of reconsidering his own published work illustrates that distinction; it is a personal reflection, not a prescription to make criticism hurt [[6]](#ref-feedback-conflict-lakens2016criticism).
+It stings when someone pokes a hole in your data. Before getting defensive, ask which exact result, method, or inference they’re questioning and what evidence drives their doubt—and it’s completely fine to say *“Let me look at the numbers and get back to you.”* Feeling stung doesn’t mean the critic is wrong, and being scientifically right never excuses humiliating a colleague. Daniel Lakens’s reflection on revisiting his own published work makes that point well—it’s an honest personal account of handling hard criticism, not a license to make feedback cruel [[6]](#ref-feedback-conflict-lakens2016criticism).
 
-State the competing interpretations and the assumptions behind them. Ask what observation would distinguish them. Sometimes the missing step is an analysis or a control; sometimes the available evidence cannot decide. Agree what can be concluded now and whether further work is justified by the importance of the question and the resources it would require. Establish who can authorize that work. Senior expertise deserves consideration, but seniority cannot settle an empirical claim [[1]](#ref-feedback-conflict-ayres2022).
+When two interpretations clash, put both on the whiteboard along with their assumptions and ask what observation would actually separate them. Sometimes one quick control or re-analysis settles it; sometimes the data just can’t decide. Agree on what you can honestly claim today and whether chasing the difference is worth the time and money—making sure whoever holds the budget or project authority is in the loop. Senior experience is worth listening to, of course, but rank never settles an empirical question [[1]](#ref-feedback-conflict-ayres2022).
 
-**An original example: a challenge during lab meeting**
+**Example: a challenge during lab meeting**
 
-**Researcher:** The figure shows a lower signal after treatment, so I think the treatment reduces the process we are studying.
+**Researcher:** The signal drops after treatment, so it looks like the drug is suppressing the pathway.
 
-**Colleague:** Could lower cell numbers explain that signal? I cannot see a cell-number control in this figure.
+**Colleague:** Wait—could we just be losing cells? I don’t see a cell-count control on this slide.
 
-**Researcher:** This figure alone does not distinguish those explanations. Let us check whether we have an appropriate control before interpreting the decrease. If we do not, we need to decide whether to obtain one or limit the claim.
+**Researcher:** Good catch—this plot alone can’t tell those apart. Let’s check if we have a viability or cell-number control from that run before we interpret the drop. If not, we’ll decide whether to run one or dial back the claim.
 
-Group members should be able to question an interpretation during a scientific discussion without first obtaining the project leader’s private approval. The person chairing a meeting can keep criticism focused on the claim, let the presenter finish an answer and acknowledge a useful challenge, including one that changes their own view.
+In a healthy lab, anyone can question an interpretation during lab meeting without needing the PI’s private blessing first. Whoever chairs the meeting helps keep pushback aimed at the claim, lets the speaker finish their answer, and visibly welcomes a good challenge—especially one that changes their own mind.
 
-As a senior researcher receiving feedback about your decisions or behavior, listen before rebutting. Ask for clarification, reflect on the examples and return with the action you will take or the reason a proposed change is not feasible. An invitation to disagree carries little weight if disagreement is followed by ridicule, exclusion or loss of opportunity [[2]](#ref-feedback-conflict-bennett2018).
+If you’re a senior scientist getting feedback on your own decisions or behavior, resist the urge to argue right away. Ask clarifying questions, sit with the examples, and come back with what you’re going to change—or an honest explanation of why a requested change isn’t doable. Telling your lab “my door is always open” means very little if people who push back get mocked, frozen out, or quietly passed over [[2]](#ref-feedback-conflict-bennett2018).
 
 <a id="feedback-conflict-arrangements"></a>
 
 ## Resolve competing needs and unclear responsibilities
 
-For an ordinary work conflict, ask each person what they need and what is preventing it. Two colleagues disputing a microscope booking may both need access, but one needs a particular time because a live experiment has a fixed window while the other’s samples can wait. Learning that difference creates options that a repeated demand for the same slot cannot reveal. Check the booking rules, actual capacity and alternatives before deciding.
+In an everyday workplace clash, get past opening demands and ask what each person actually needs and what’s blocking them. Two postdocs fighting over the same Tuesday microscope slot look deadlocked until you learn that one has a live time-course that can’t move while the other’s fixed slides can easily wait until Wednesday. Once you see the real constraints, options open up. Check the booking rules, real capacity, and backup slots before calling it.
 
-Explore feasible options and judge them against agreed criteria: experimental timing, safety, available staffing, costs and existing commitments. Establish who has authority to resolve the remaining trade-off. A temporary compromise may be adequate for a low-cost scheduling choice; a recurring resource shortage may need a different allocation or additional capacity. Joint problem-solving is useful when people can participate safely and the decision is negotiable. It is not a reason to compromise a safety or integrity requirement [[2]](#ref-feedback-conflict-bennett2018).
+Weigh options against criteria everyone can see: biological timing, safety, staffing, cost, and existing commitments, and be clear about who makes the final call if a trade-off remains. A quick compromise works fine for a one-off scheduling hiccup, while a chronic equipment bottleneck calls for rethinking allocation or capacity. Joint problem-solving works great when everyone can speak safely and the issue is negotiable—it’s never a reason to bargain away safety or research-integrity rules [[2]](#ref-feedback-conflict-bennett2018).
 
-End with a record of the arrangement, owners, unresolved points and review date. If the same problem returns, inspect the system as well as the last conversation. Did two supervisors promise the same person’s time? Was project authority ambiguous? Did the arrangement depend on a resource that was never supplied? Use the [group’s shared expectations](02-lab-manuals-and-shared-expectations.md#manuals-chapter) to clarify recurring practices and the [collaboration agreement](04-collaboration-authorship-and-credit.md#collaboration-chapter) for project responsibilities and credit.
+Close with a brief written note: what you agreed, who owns what, what’s still open, and when you’ll check back. If the exact same clash keeps coming back, zoom out and inspect the system. Did two PIs both promise the same person’s time? Is nobody sure who owns the call? Did the fix rely on a resource that never arrived? Put standing group norms in the [group’s shared expectations](02-lab-manuals-and-shared-expectations.md#manuals-chapter) and project-specific roles in the [collaboration agreement](04-collaboration-authorship-and-credit.md#collaboration-chapter).
 
 <a id="feedback-conflict-support"></a>
 
 ## Seeking independent support
 
-Direct discussion is not always a safe or effective first step. Threats about graduation, employment, references, funding or residence-related arrangements can make an apparently simple conversation consequential. Repeated humiliation, coercion, harassment, discrimination or retaliation warrants support beyond an ordinary feedback exchange. You do not need to establish a legal label or confront the person before asking for advice [[1]](#ref-feedback-conflict-ayres2022).
+Direct conversation isn’t always safe, and it isn’t always the smart first move. When someone controls your graduation, contract renewal, reference letters, funding, or visa status, a “simple chat” can carry huge stakes. Ongoing humiliation, coercion, harassment, discrimination, or retaliation calls for outside support—you never have to prove a legal definition or confront the person yourself before asking for advice [[1]](#ref-feedback-conflict-ayres2022).
 
-A serious act that puts a researcher’s career at risk, such as appropriating their leading contribution, need not recur before help is appropriate. Occasional lapses and serious harmful conduct are different; a mentor’s useful qualities elsewhere do not cancel the concern. Assess the behavior and feasible support rather than assigning a personality label or directing an immediate exit [[4]](#ref-feedback-conflict-chopra2016).
+A single severe act that jeopardizes someone’s career—like stealing their lead contribution—doesn’t need to happen twice before you get help. Occasional clumsy moments and serious mistreatment are different beasts, and a mentor’s great qualities in other areas never cancel out harmful conduct. Focus on the concrete behavior and realistic support options rather than slapping on a personality label or assuming immediate resignation is the only move [[4]](#ref-feedback-conflict-chopra2016).
 
-Identify an adviser whose role fits the concern and whose position is sufficiently independent of the person involved. Possible routes include a programme or committee contact, another manager, an ombud service, an employee or student representative, an equality or harassment adviser, a research-integrity office or a safety contact. Availability and authority vary. A trusted mentor can help you think through a decision, but may not be able to initiate protective or formal action [[4]](#ref-feedback-conflict-chopra2016).
+Look for an adviser whose role matches the problem and who sits cleanly outside the person’s influence: a graduate program director, thesis committee member, another manager, an ombuds office, a staff or student rep, an equity or harassment adviser, a research-integrity office, or a safety officer. Every office has different powers. A trusted mentor can help you think straight, even if they can’t trigger formal protections [[4]](#ref-feedback-conflict-chopra2016).
 
-Before sharing identifying details, ask what the adviser can do, what they must report, who may receive information and what confidentiality means in that service. An informal conversation is not automatically off the record. An anonymous channel may also reveal a person’s identity through the details of a small group. Clear routes help, but a lab policy or feedback channel cannot itself remove the barriers to challenging a powerful person [[1]](#ref-feedback-conflict-ayres2022); [[5]](#ref-feedback-conflict-dona2025).
+Before naming names or sharing details, ask what the adviser can actually do, what they’re legally or policy-bound to report, who else might see the notes, and what confidentiality really means in their office. An “informal chat” isn’t automatically off the record, and in a small lab an “anonymous” tip often gives you away through the details. Written lab policies and feedback boxes help, but they can’t magically remove the risk of challenging someone with real power over you [[1]](#ref-feedback-conflict-ayres2022); [[5]](#ref-feedback-conflict-dona2025).
 
-**An original example: first contact for advice**
+**Example: first contact for advice**
 
-I would like advice about a supervision concern. Before I share names or details, could you explain your role, what you would have to report and whether information could reach my supervisor? I would also like to understand what support or formal routes are available, because my completion timetable and reference depend on this relationship.
+Hi—I’d like to talk through a supervision concern and get some advice. Before I share any names or specifics, could you let me know what your role covers, what you’d be required to report, and whether anything we discuss could get back to my supervisor? I’m also hoping to understand what informal or formal options exist, since my graduation timeline and reference letter both depend on this relationship.
 
-Keep a factual chronology where it is appropriate and safe: dates, observed words or actions, decisions, relevant messages, witnesses, effects on work and previous requests for help. Distinguish your account from facts you learned from others. Preserve records through permitted channels; ask how to retain relevant evidence without taking restricted research data or exposing someone else’s personal information. A written summary sent to the other person may clarify an ordinary work agreement, as in the example above. If contacting them may trigger retaliation, seek advice about the record and communication first [[1]](#ref-feedback-conflict-ayres2022).
+Where it’s safe and sensible, keeping a plain, factual log helps: dates, exact words or actions, decisions, key emails, witnesses, impact on your work, and earlier attempts to get help. Your own firsthand notes should stay clearly separate from what others told you, and it’s worth checking how to save records through permitted channels without pulling restricted research data or exposing anyone else’s private info. Sending a recap email works well for ordinary workflow agreements, like the sample-sheet example above—but if emailing the person might spark retaliation, get advice before you hit send [[1]](#ref-feedback-conflict-ayres2022).
 
-If a colleague approaches you for help, listen without demanding that they confront the person or immediately join a meeting with them. Explain the limits of your role and any information-sharing obligations; do not promise confidentiality you cannot provide. Ask what support they are seeking and help them identify a suitable route. A supervisor implicated in the concern cannot serve as its independent facilitator. If there is an immediate danger, prioritize safety and the relevant emergency or institutional response rather than completing a conversation plan.
+If a colleague comes to you for help, listen first—don’t pressure them to confront the person or drag them into a three-way meeting. Be straight about what you can and can’t keep confidential, ask what kind of help they actually want, and help them find the right office. A supervisor who’s part of the problem can never serve as the neutral mediator. And if anyone is in immediate danger, skip the conversation plans and go straight to emergency or institutional safety services.
 
-Discuss with the adviser how each option could affect your work and position. Changing supervisors or leaving the group may affect funding, degree progress or access to records. Papers and references can leave you dependent on the former supervisor after a move. Where relevant, ask about consequences for affiliation or residence arrangements. Consider supported discussion, independent facilitation and formal reporting alongside changes of supervision, assignment or group. Seek current advice before relying on an assumed outcome.
+Walk through the real trade-offs of each option with your adviser before acting. Switching supervisors or leaving a lab can ripple into funding, degree milestones, data access, or visa and residency rules—and unfinished papers or reference letters can keep you tied to a former PI even after you walk out the door. Weigh supported conversations, neutral facilitation, and formal reporting alongside changing supervisors, projects, or labs, and get current, local advice instead of guessing how your institution handles it.
 
 <a id="feedback-conflict-checklist"></a>**Check the next step**
 
-- The concern names an observed event, claim or pattern, with uncertainty kept explicit.
+- I’ve named the actual event, claim, or pattern—not a guess about someone’s motives—and kept uncertainty clear.
 
-- The proposed route fits the scientific, performance, resource or treatment issue.
+- My approach fits what’s really going on: science, performance, shared resources, or mistreatment.
 
-- A work agreement includes support, owners, a feasible task and a review point.
+- Any workflow agreement spells out a realistic task, real support, clear owners, and a date to check back.
 
-- A person with less power can seek advice without first confronting the other party.
+- Nobody with less power is expected to confront someone directly before getting outside advice.
 
-- Information-sharing limits and the adviser’s authority are understood before detailed disclosure.
+- I know what an adviser can do and what they’re required to report before I share identifying details.
 
-- Follow-up checks what actually changed, including whether promised support was delivered.
+- Follow-up checks what actually changed—including whether the promised support showed up.
 
 <a id="feedback-conflict-references"></a>
 

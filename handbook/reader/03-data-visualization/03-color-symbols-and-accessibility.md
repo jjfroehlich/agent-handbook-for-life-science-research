@@ -6,17 +6,17 @@
 
 # Color, symbols and accessibility
 
-Color can identify groups, show how a quantity varies or draw attention to a selected observation. First decide whether color helps: labels, position and separate panels may already make the distinction clear. When color adds information, choose its role and visual strength deliberately. [[1]](#ref-color-wilke2019); [[3]](#ref-color-wongavoid2011).
+Color is great at three things: telling groups apart, tracking how a quantity changes, or pulling the reader’s eye to one key result. Before you reach for a palette, though, ask whether you even need color—labels, position, and separate panels often do the job more cleanly on their own [[3]](#ref-color-wongavoid2011). When color genuinely earns its place, pick its role and visual strength on purpose [[1]](#ref-color-wilke2019).
 
 <a id="color-purpose"></a>
 
 ## Decide what color should show
 
-For a plot of one series, a single dark color is usually enough. Several groups can also share a neutral color when labeled positions separate them. Use distinct treatment colors when they help readers follow treatments within or across panels, and keep those assignments consistent. Avoid giving every bar or point a different color when its label or position already identifies it. [[9]](#ref-color-rougier2014); [[8]](#ref-color-muth2018).
+A single dark color is usually all you need for a one-series plot, and several groups can happily share one neutral tone when labeled positions already keep them apart. Distinct treatment colors earn their keep when they help readers track the same condition within or across panels—and once you assign a color to a treatment, stick with it throughout the figure [[8]](#ref-color-muth2018). Giving every bar or dot a different rainbow hue when its axis label already names it just adds visual noise [[9]](#ref-color-rougier2014).
 
-To highlight one group, give it an accent color and label it. Keep the other observations visible in a subdued color. If readers should compare all groups equally, avoid making one much brighter or more saturated than the others: it can attract attention for reasons unrelated to the data. [[2]](#ref-color-wongcolor2010); [[1]](#ref-color-wilke2019).
+When one group is the focus of the story, give it a crisp accent color with a clear label and let the other observations sit quietly in a muted tone. On the flip side, if readers are supposed to weigh all groups equally, no single hue should scream louder or brighter than the rest, or it’ll hijack attention for reasons that have nothing to do with the data [[2]](#ref-color-wongcolor2010).
 
-Color is useful for finding patterns in a large matrix, but less reliable for judging small numerical differences. The same colored square can look different against light and dark surroundings. If readers need to compare a few values precisely, put them on a common axis or print the values rather than asking readers to estimate them from a color key. [[3]](#ref-color-wongavoid2011); [[5]](#ref-color-gehlenborgcolor2012).
+Color shines when you’re scanning a big matrix for patterns, yet human eyes are notoriously poor at reading fine numerical differences off a color bar. Even the exact same colored square looks lighter or darker depending on the shades next to it. Whenever readers need to compare a handful of values accurately, put them on a shared axis or print the numbers directly instead of asking people to squint back and forth at a legend [[3]](#ref-color-wongavoid2011); [[5]](#ref-color-gehlenborgcolor2012).
 
 <a id="color-scales"></a>
 
@@ -26,13 +26,13 @@ Color is useful for finding patterns in a large matrix, but less reliable for ju
 
 ### Groups, magnitudes and deviations
 
-Use a **categorical palette** when color identifies groups without a numerical order, such as cell types or treatments. Its colors should be distinguishable without implying a ranking. A pale-to-dark progression instead suggests order and is better suited to quantities such as dose. Established palettes, including Okabe–Ito, are useful candidates, not a required visual style. A more subdued palette may suit large areas or a quiet figure, provided essential distinctions and contrast survive in the actual plot. Accessibility does not require bright, highly saturated colors. [[4]](#ref-color-wongblind2011); [[2]](#ref-color-wongcolor2010); [[1]](#ref-color-wilke2019).
+When color labels unordered groups like cell types or treatments, you want a **categorical palette** whose hues look clearly distinct without hinting at a ranking. A light-to-dark ramp does the opposite—it implies order, so save it for numerical quantities like dose. Well-tested palettes such as Okabe–Ito are solid starting points, not mandatory uniforms [[4]](#ref-color-wongblind2011). A quieter, less saturated palette often works better for large shaded areas or calm figures, as long as the key distinctions and contrast hold up in the actual plot—accessibility doesn’t require neon colors [[1]](#ref-color-wilke2019).
 
-Use a **sequential scale** for values that run from low to high. Lightness should progress in one direction so that the order remains visible. A perceptually balanced scale also aims to give equal numerical steps comparable visible changes; monotonic lightness alone does not ensure that balance. This can be a single-hue gradient or a multihue palette such as cividis or viridis. Consider which values should stand out against the background: dark marks are prominent on white, while light marks stand out on a dark background. [[5]](#ref-color-gehlenborgcolor2012); [[7]](#ref-color-crameri2024).
+For quantities running from low to high, a **sequential scale** works best when lightness marches steadily in one direction so the order stays obvious. A perceptually uniform scale goes a step further, aiming to make equal numerical steps look like equal visual steps (monotonic lightness alone doesn’t guarantee that). Either a single-hue gradient or a multihue map like cividis or viridis does this well [[7]](#ref-color-crameri2024). Just pay attention to which end should pop against your background: dark shades stand out on a white page, whereas pale shades jump out on a dark slide.
 
-Use a **diverging scale** to distinguish values above and below a reference, such as no change or a specified target. Give the two sides different hues and make the reference neutral. No change is zero for a log fold change and one for a ratio. Set that reference explicitly; the middle of the observed range may represent a different value. [[5]](#ref-color-gehlenborgcolor2012); [[7]](#ref-color-crameri2024).
+When your data split above and below a meaningful reference—like no change or a target value—switch to a **diverging scale** with a neutral midpoint and two contrasting hues on either side. No change is zero for a log fold change, and one for a ratio. Set that midpoint explicitly rather than letting software center on the middle of your observed range, which is often something else entirely [[5]](#ref-color-gehlenborgcolor2012).
 
-The signs of the stored numbers do not determine the palette. Ratios of 0.5 and 2 are both positive, but lie on opposite sides of no change. The same numbers as absolute concentrations may simply run from low to high. For ratios, decide whether equal additive departures or equal fold departures should have comparable emphasis. On a log₂ ratio scale, 0.5 and 2 become −1 and +1; label that transformation so readers can recover the meaning. [[5]](#ref-color-gehlenborgcolor2012); [[1]](#ref-color-wilke2019).
+Don’t let the plus or minus signs in your spreadsheet dictate the palette. Ratios of 0.5 and 2 are both positive numbers, yet they sit on opposite sides of no change. Those exact same numbers, if they represent absolute concentrations, simply run from low to high. For ratios, you also need to decide whether equal additive steps or equal fold changes should carry the same visual weight: on a log₂ ratio scale, 0.5 and 2 become −1 and +1, so label that transformation clearly for the reader [[1]](#ref-color-wilke2019).
 
 <a id="color-reference-example"></a>**The quantity determines the reference**
 
@@ -46,51 +46,51 @@ Identical invented numbers represent ratios in A and concentrations in B. The ra
 
 Categories use separate colors; magnitudes follow an ordered gradient; deviations use two directions from a reference. Shown here: three Okabe–Ito colors, cividis and RdBu.
 
-Avoid rainbow scales for ordinary quantitative data. Their uneven changes in hue and lightness can create apparent boundaries where the values change smoothly, while making other differences difficult to see. Selecting a well-designed scale is easier than constructing one by eye. [[2]](#ref-color-wongcolor2010); [[1]](#ref-color-wilke2019).
+Skip rainbow colormaps for ordinary quantitative data. Because their hue and brightness jump unevenly, they conjure up fake boundaries inside smooth gradients while washing out real differences elsewhere. Grabbing a vetted scientific colormap is both faster and safer than trying to eyeball your own [[2]](#ref-color-wongcolor2010).
 
-Two less common choices are useful when the data require them. A **cyclic scale** has matching ends, so angles near 0° and 360°, or phases immediately before and after a cycle boundary, look similar. A **discrete ordered scale** divides values into labeled ranges. Use it when those ranges matter; use a continuous gradient when variation within them matters. Show the boundaries of discrete ranges in the key. [[7]](#ref-color-crameri2024).
+Two niche scales are worth keeping in your back pocket. A **cyclic scale** wraps seamlessly so its ends match, which is ideal for angles near 0° and 360° or phases right across a cycle boundary. A **discrete ordered scale** bins values into labeled bands—handy when the thresholds themselves matter, whereas a continuous gradient is better when variation inside each band counts. Whenever you bin a scale, show the band boundaries right on the key [[7]](#ref-color-crameri2024).
 
 <a id="color-limits"></a>
 
 ### Set the reference and limits
 
-Use the same color limits for panels whose values you want readers to compare. Otherwise, a color indicating a small response in one panel may indicate a much larger response in another. Within a single panel, you can show the full possible range or a narrower range that makes small differences easier to see. Show the chosen limits in the colorbar. [[5]](#ref-color-gehlenborgcolor2012).
+Any panels that readers are meant to compare side by side need identical color limits—otherwise a shade that means a modest blip in Panel A could mean a huge response in Panel B [[5]](#ref-color-gehlenborgcolor2012). For a standalone panel, you can span the full possible range or zoom into a tighter local window to bring out subtle differences, as long as the colorbar states the chosen limits clearly.
 
 <a id="color-range-example"></a>**Full possible range or local range?**
 
-The same invented percentages appear twice. On the full 0–100% scale, the 42–58% values have little color contrast. On the stated 40–60% local scale, their differences are easier to see. The narrow scale uses its strongest colors for values still near 50%, so readers need the colorbar to interpret their size. Use shared limits if these values must be compared with other panels.
+The same invented percentages appear twice. On the full 0–100% scale, the 42–58% values barely separate visually. On the stated 40–60% local scale, those differences jump out—though because the tight window spends its strongest colors on values hovering near 50%, readers rely on the colorbar to judge how big the shift really is. If you ever need to compare these values against other panels, stick to shared limits.
 
 ![Two stacked heatmaps show the same twelve reporter-positive percentages from 42 to 58. The upper panel has a 0 to 100 percent cividis colorbar and subtle color differences. The lower has a 40 to 60 percent colorbar and larger visible differences. Every cell contains the same numerical label in both panels.](../../assets/images/color-range-limits.png)
 
 Two identical heatmaps of reporter-positive percentages. The upper colorbar spans zero to one hundred percent and the lower spans forty to sixty percent; all cells retain their printed values.
 
-For a diverging scale, equal departures from the reference should receive comparable color strength. With values from −1 to +3, stretching both ends to equally strong colors would give −1 as much emphasis as +3. A balanced −3 to +3 scale avoids that distortion, even though part of its negative range is unused. [[7]](#ref-color-crameri2024).
+With a diverging scale, equal distances from the reference should look equally strong. If your data run from −1 to +3 and you let software stretch both ends to full saturation, a small drop of −1 looks just as dramatic as a +3 jump. Setting a symmetric −3 to +3 range fixes that distortion, even if part of the negative end sits unused [[7]](#ref-color-crameri2024).
 
 <a id="color-midpoint-example"></a>**Center the scale on the biological reference**
 
-These invented log₂ fold changes range from −1 to +3. Zero means no change. Both panels show the same values.
+These invented log₂ fold changes range from −1 to +3, where zero means no change. Both panels show the exact same values.
 
 ![Two heatmaps show identical labeled values for three genes and four conditions. The upper colorbar runs from minus one to plus three, so plus one is pale and zero appears blue. The lower colorbar runs from minus three to plus three, so zero is pale, negative values are blue and positive values are red.](../../assets/images/color-midpoint.png)
 
 Automatic minimum-to-maximum scaling puts the pale color at +1. Centering the scale on zero correctly distinguishes decreases from increases and gives equal-sized changes comparable emphasis.
 
-Label what the colorbar measures, including units and transformations: for example, “log₂ fold change” or “row-standardized expression.” If values beyond a limit all receive the same end color, indicate that saturation in the key. Give missing values a separate labeled appearance so they cannot be mistaken for zero or the lowest measurement. [[5]](#ref-color-gehlenborgcolor2012); [[1]](#ref-color-wilke2019).
+Always label what the colorbar actually measures, including units and transformations such as “log₂ fold change” or “row-standardized expression.” If extreme values past a cutoff all get clamped to the endpoint color, flag that clipping on the key. Missing values deserve their own clearly labeled appearance too, so nobody mistakes an empty cell for zero or the lowest reading [[5]](#ref-color-gehlenborgcolor2012).
 
 <a id="color-symbols"></a>
 
 ## Keep series identifiable without unnecessary variation
 
-A useful starting style for a few ordinary trajectories is solid lines, with circles where markers help show measured positions. Label lines near their ends when there is room. If the labels and paths make every series traceable, there is no need to give each one a different dash pattern and symbol as well. For dense continuous curves, markers may add clutter without information. These are starting choices, to be judged in the actual figure. [[6]](#ref-color-symbols2013); [[1]](#ref-color-wilke2019).
+For a few straightforward trajectories, solid lines—with circles where it helps to mark the actual measurement points—are a clean default. Putting direct labels near the ends of the lines saves readers from bouncing back and forth to a legend. Once direct labels and clean paths make every series easy to follow, piling on a different dash pattern and symbol shape for each curve just clutters the plot. On dense, smooth curves, markers often add ink without adding information. Treat these as starting points and judge them in the real figure [[6]](#ref-color-symbols2013).
 
-Use another encoding when it does a job: dashes might distinguish a forecast from observations, and shapes might distinguish a second factor or help identify overlapping groups in monochrome. Explain that meaning in the labels or key. When several curves cross, check that a reader can follow each path; an endpoint label alone may be insufficient. Try separate panels before adding increasingly complex dash and marker combinations. Refer to groups by name in the caption, rather than only as “the red line.” [[6]](#ref-color-symbols2013); [[7]](#ref-color-crameri2024); [[1]](#ref-color-wilke2019).
+Bring in extra encodings only when they have a real job: dashed lines can separate a model prediction from observed data, and distinct shapes can encode a second factor or help overlapping series stay legible in black and white. Explain every encoding in the labels or key. When several curves cross repeatedly, endpoint labels alone can leave readers guessing—try splitting the data into separate panels before inventing a tangle of dash-dot-triangle combinations. And in your caption, refer to groups by name rather than just saying “the red line” [[6]](#ref-color-symbols2013); [[7]](#ref-color-crameri2024).
 
-Choose shapes that remain distinct at the final size. Circles and squares are usually easier to distinguish than several similar polygons. Adjust their sizes so they appear equally prominent; equal numerical marker sizes do not necessarily give equal visual weight. Open circles can reveal overlapping boundaries, whereas large filled symbols can merge into a solid patch. If overlap is severe, changing symbols alone will not solve it: separate groups into panels or use a distribution display. [[6]](#ref-color-symbols2013).
+Pick symbol shapes that still look distinct when shrunk to journal size—circles and squares hold up much better than a lineup of pentagons, hexagons, and diamonds. You may also need to tweak marker sizes slightly by eye, since identical nominal sizes don’t always carry the same visual weight. Open circles let overlapping edges peek through, whereas heavy filled symbols quickly blur into a solid blob. When overlap gets truly severe, swapping shapes won’t rescue the plot: break groups into separate panels or switch to a distribution view [[6]](#ref-color-symbols2013).
 
-Color and shape can identify the same treatment when that redundancy improves reading. They can instead encode two variables, such as treatment and genotype. Each combination then represents a different group. Separate panels for genotype can make those combinations easier to follow while retaining consistent treatment colors. In the facets below, panel titles replace the need for genotype-specific markers and dashes. [[6]](#ref-color-symbols2013); [[1]](#ref-color-wilke2019).
+Sometimes color and shape carry the same treatment redundantly to make reading easier; other times they encode two different variables, such as treatment and genotype, so each combination is its own group. Splitting genotypes into separate panels often untangles those combinations while keeping treatment colors consistent across the figure. In the faceted layout below, panel titles take over the job of genotype-specific markers and dashes [[1]](#ref-color-wilke2019).
 
 <a id="color-facets-example"></a>**Separate panels for each genotype**
 
-Separate WT and KO panels make the treatment response easier to follow within each genotype. The combined view is useful for comparing genotypes directly, but readers must distinguish both colors and symbols. Both arrangements show the same invented values.
+Putting WT and KO in separate panels makes the treatment response much easier to trace within each genotype. The combined plot lets you compare genotypes directly, at the cost of making readers decode colors and symbols at the same time. Both arrangements show the same invented values.
 
 ![At top, one line graph contains four reporter-signal trajectories. Blue and vermilion identify control and stimulated treatment; circle solid and square dashed styles identify WT and KO. Below, separate WT and KO panels show the same values with blue control and vermilion stimulated trajectories.](../../assets/images/color-facets.png)
 
@@ -106,23 +106,23 @@ The same invented reporter trajectories in subdued color and grayscale. Both use
 
 ## Make marks readable on their background
 
-A palette that works in large swatches may fail on thin lines or small points. Inspect the plot at its intended reading size. Darken pale marks, increase their size or weight, or use a more distinct shape if they disappear. Large filled areas often need less saturation than small marks; intense fills can overwhelm nearby labels and grid lines. [[2]](#ref-color-wongcolor2010); [[1]](#ref-color-wilke2019).
+A palette that looks crisp in big legend swatches can vanish completely on thin lines or tiny scatter points. Always check the plot at its real print size—if pale marks fade out, darken them, thicken the strokes, or switch to a bolder shape. Large shaded areas usually need the opposite treatment: dialing back saturation keeps them from shouting over nearby labels and grid lines [[2]](#ref-color-wongcolor2010).
 
-Check colors against the background and against neighboring marks. Yellow may be clear on a dark background but nearly invisible on white. Transparency also changes the displayed color through blending, so inspect overlapping regions as well as isolated points. Keep essential labels dark enough to read; a label need not inherit the color of the series it names. [[8]](#ref-color-muth2018); [[2]](#ref-color-wongcolor2010); [[1]](#ref-color-wilke2019).
+Context matters just as much as the color itself. Yellow pops against a dark background yet nearly disappears on white paper, and semi-transparent points shift hue wherever they stack on top of each other—so inspect dense overlaps as well as isolated dots. Essential text labels should stay dark and legible; they don’t have to match the exact color of the series they name [[8]](#ref-color-muth2018).
 
-For choosing colors for fluorescence channels and showing merged images, see [Biological images](04-biological-images.md#bioimage-chapter). [[4]](#ref-color-wongblind2011).
+For choosing fluorescence channel colors and building readable merges, see [Biological images](04-biological-images.md#bioimage-chapter) [[4]](#ref-color-wongblind2011).
 
 <a id="color-check"></a>
 
 ## Check accessibility and consistency
 
-Inspect the finished figure under simulations of common red–green and blue–yellow color-vision deficiencies. Test whether the groups remain distinguishable, whether a quantitative gradient still has a clear order, and whether labels and small marks remain visible. If a distinction disappears, change the palette or supply it through labels, shapes or separate panels. Check the exported figure, not just the palette preview. [[4]](#ref-color-wongblind2011); [[1]](#ref-color-wilke2019).
+Before you call a figure finished, run the exported image—not just the palette swatches—through simulations of common red–green and blue–yellow color-vision deficiencies [[4]](#ref-color-wongblind2011). Ask three quick questions: can you still tell the groups apart, does any quantitative gradient keep a clear low-to-high direction, and do thin marks and labels stay easy to spot? If a key distinction collapses, adjust the palette or back it up with direct labels, shapes, or separate panels.
 
-Grayscale reveals weak contrast and whether identification depends entirely on hue. A symmetric diverging scale will often give negative and positive values similar gray levels: it preserves distance from the center but loses direction. If that direction must survive monochrome reproduction, add signed values, explicit labels or separate views. [[7]](#ref-color-crameri2024); [[1]](#ref-color-wilke2019).
+A quick grayscale view catches a different set of problems, exposing weak contrast and any spot where hue is doing all the work alone. Notice that a symmetric diverging scale often maps positive and negative values to similar shades of gray, preserving distance from zero while losing the sign. Whenever direction has to survive black-and-white printing, add signed numbers, explicit labels, or separate views [[7]](#ref-color-crameri2024).
 
-Treat these checks separately. A figure can preserve contrast in grayscale yet lose a distinction under a particular color-vision deficiency; a palette can separate hues yet leave thin marks too faint against the page. Simulations help identify failures but do not establish that every reader can use the figure. Judge the needed comparisons in the finished display, including its labels and arrangement. [[4]](#ref-color-wongblind2011); [[8]](#ref-color-muth2018).
+It helps to run both checks separately rather than treating one as a shortcut for the other. A figure can look fine in grayscale yet lose a distinction under a specific color-vision deficiency, or separate hues nicely while leaving thin lines too faint against the page. Simulations are great at catching blind spots, even though they can’t guarantee universal legibility on their own—you still have to judge the real comparisons in the finished layout, labels and all [[8]](#ref-color-muth2018).
 
-Check the figure alongside the rest of the paper. Do recurring groups keep their colors and symbols? Do comparable panels use the same scale and reference? Check that keys, direct labels and captions agree, including the labels for missing values and highlighted observations. [[8]](#ref-color-muth2018).
+Finally, step back and look at the figure alongside the rest of your manuscript. Recurring groups should keep the same colors and symbols from Figure 1 to the supplement, comparable panels should share scales and references, and keys, direct labels, and captions should agree on every detail—including missing values and highlighted points [[8]](#ref-color-muth2018).
 
 <a id="color-checklist"></a>**Before finalizing the colors and symbols**
 

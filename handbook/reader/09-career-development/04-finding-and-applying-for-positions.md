@@ -6,13 +6,13 @@
 
 # Finding and applying for positions
 
-Begin with the work you want to do and the experience you can offer. Search advertisements and organizations working in that area, and ask colleagues about opportunities. Keep track of promising positions and their deadlines.
+A good job search starts with two plain facts: the work you actually want to do, and the experience you can bring to the table. From there, you can scan job boards, look up organizations tackling problems you care about, and ask colleagues where interesting openings tend to surface. A simple tracker for promising roles and deadlines saves a lot of last-minute scrambling later.
 
 <a id="positions-targets"></a>
 
 ## Choose the appropriate application route
 
-The application route depends on whether you are seeking research training, a postdoctoral project or a role with defined responsibilities.
+How you apply—and how much informal legwork makes sense beforehand—depends on whether you’re looking for PhD training, a postdoctoral project, or a role with defined responsibilities.
 
 <table>
 <thead>
@@ -41,41 +41,41 @@ The application route depends on whether you are seeking research training, a po
 </tbody>
 </table>
 
-For each serious option, note why it interests you, which requirements you meet and what you still need to find out. Keep the requested materials and contact details with the deadline.
+For every serious option, jot down why it appeals to you, which requirements you already meet, and what you still need to find out—right alongside the required documents, contacts, and deadline.
 
-The selection conversation also differs. A PhD interview usually tests preparation for training and gives you evidence about supervision and the programme. A postdoc discussion asks what scientific direction you could develop together, what you already contribute and what the group can support. A non-academic employer is recruiting for defined work: an early screen may test the basic match, while later technical, behavioral or panel interviews may ask how you handled decisions, collaboration and setbacks. Ask for the format rather than assuming that one academic research talk prepares you for every route.
+Interviews look quite different across these three tracks, too. A PhD interview usually checks whether you’re ready for research training while giving you a window into the supervision and program. A postdoc conversation is much more collaborative: what scientific direction could you build together, what do you bring on day one, and what can the lab genuinely support? A non-academic employer is hiring for a defined job, so an early screen checks the basic fit before technical, behavioral, or panel rounds dig into how you handle decisions, teamwork, and setbacks. Always ask what the format will be instead of assuming a standard academic research talk fits every room.
 
 <a id="positions-search"></a>
 
 ## Finding opportunities
 
-Combine programme and employer sites with job boards, professional networks and conversations. Ask colleagues which organizations work on the questions or problems that interest you. Follow useful leads beyond familiar institutions.
+Relying on one job board misses half the market. Mixing employer and program websites with niche boards, professional networks, and casual conversations with colleagues usually turns up far better leads—especially at institutions outside your immediate circle.
 
-For a postdoc, list groups connected to the questions, methods or research direction you want to develop. Read recent work, then narrow the list through conversations with people in the field, current members and alumni. Include relevant groups without advertised openings: some recruit through direct inquiries. [[1]](#ref-positions-sabbagh2021postdoc).
+If you’re searching for a postdoc, start with groups working on the questions, methods, or direction you want to grow into. Reading a couple of recent papers and chatting with people in the field, current lab members, and alumni will narrow the list fast. Don’t skip labs just because they haven’t posted an ad, either—many PIs hire postdocs through direct inquiries [[1]](#ref-positions-sabbagh2021postdoc).
 
-First ask what the postdoc would enable compared with direct entry to the intended work or more focused training. It may supply a new capability, a distinct research direction or necessary experience; it may also postpone a transition without adding relevant evidence. Strong recommendations for further training and warnings against a default postdoc apply to different goals. Compare actual support, financial and household feasibility, and the cost of delay; no appointment guarantees a permanent position [[1]](#ref-positions-sabbagh2021postdoc); [[4]](#ref-positions-goslingnoordam2022thesis).
+Before you commit to a postdoc at all, though, pause and ask what it actually unlocks compared with going straight into your target career or doing shorter, focused training. A great postdoc gives you a new capability, a distinct line of work, or genuinely required experience [[1]](#ref-positions-sabbagh2021postdoc). A default postdoc can quietly delay a transition without adding the evidence your next employer cares about. Weigh the real support, your finances and household needs, and the cost of waiting—no appointment guarantees a permanent job at the end [[4]](#ref-positions-goslingnoordam2022thesis).
 
-For a PhD, check how a supervisor is assigned. A programme may offer rotations or several potential supervisors; a project-based position may already have a defined question and supervisor. Confirm availability, entry requirements and the funding arrangement before preparing an application. Ask what support covers and for how long. See [Choosing an advisor and research environment](02-choosing-an-advisor-and-research-environment.md#advisor-chapter) for assessing supervision. [[2]](#ref-positions-fomina-phdguide).
+For a PhD, find out early how supervisors get matched. Some programs run rotations across several labs, while project-based positions already come tied to a specific question and PI. Before you pour weeks into an application, verify that the supervisor is taking students, check the entry requirements, and ask what the funding covers and for how long [[2]](#ref-positions-fomina-phdguide). See [Choosing an advisor and research environment](02-choosing-an-advisor-and-research-environment.md#advisor-chapter) for how to dig into supervision.
 
-Separate a supervisor taking students, a lab having funds and this applicant receiving a funded place. Confirm duration, restrictions, total costs and insurance, teaching or qualifying obligations, and backup support with the responsible programme or funder. Ask what happens if the project, advisor or location changes, including co-advising, leave and permitted outside work. A scholarship directory is a lead, not an award [[2]](#ref-positions-fomina-phdguide). New students can develop agency through starter work and purposeful learning; they need not arrive with a lifetime thesis topic or earn support through immediate autonomy [[4]](#ref-positions-goslingnoordam2022thesis).
+It’s easy to blur three separate things in PhD admissions: a PI wanting students, a lab holding grants, and *you* actually receiving a funded slot. Double-check the funding duration, visa or residency restrictions, tuition and health insurance costs, teaching or exam obligations, and backup support directly with the program or funder. Ask what happens if your project, advisor, or location changes—including co-advising, leave, and permitted outside work—and remember that a scholarship listing is just a lead, not money in hand [[2]](#ref-positions-fomina-phdguide). Nor do you need to arrive with a fully formed lifetime thesis topic; new PhD students build independence through starter work and active mentoring, not by proving instant autonomy on day one [[4]](#ref-positions-goslingnoordam2022thesis).
 
-For a non-academic role, identify what the person hired will do, which capabilities are essential and who they will work with. Match each requirement to evidence from your experience. Separate requirements you do not yet meet from experience you have but need to explain in the employer’s terms. If the advert leaves a requirement unclear, ask someone familiar with the work before deciding whether you meet it. Use [CVs, resumes, letters and references](03-cvs-resumes-letters-and-references.md#applications-chapter) to turn these matches into application material.
+For a non-academic role, read between the lines of the posting to see what the person hired will actually do all week, which skills are non-negotiable, and who they’ll collaborate with. Line up each requirement with concrete evidence from your own background, separating genuine gaps from experience you *do* have that just needs translating into the employer’s vocabulary. When a posting is vague, a quick chat with someone in a similar role helps you tell whether you fit. Once those matches are clear, [CVs, resumes, letters and references](03-cvs-resumes-letters-and-references.md#applications-chapter) shows how to turn them into sharp application documents.
 
 <a id="positions-contact"></a>
 
 ## Write a specific inquiry
 
-Before contacting someone, read their group’s work and any application instructions. Explain the connection to your experience and ask a question the recipient can answer, such as whether the group anticipates recruiting in your intended period.
+A cold email only works if the recipient can tell you actually know their work. Before writing, read a couple of recent papers and check the lab website for any contact instructions. Then make the connection to your own experience concrete and end with a question they can answer quickly—such as whether they expect to hire in your target window.
 
-For an academic-postdoc inquiry, name the research connection, give one or two examples of relevant work and say when you hope to start. Ask whether the group expects to recruit or would be willing to discuss a possible project. Include or link materials only when requested or when they help the recipient assess the inquiry. [[1]](#ref-positions-sabbagh2021postdoc).
+For an academic postdoc inquiry, spell out the scientific overlap, point to one or two pieces of your own work that prove you can contribute, and mention when you hope to start. Asking whether they expect to recruit or would be open to a brief chat gives them an easy next step, and you only need to attach or link materials when requested or clearly useful [[1]](#ref-positions-sabbagh2021postdoc).
 
-If a direct inquiry receives no reply, send a short follow-up after allowing time for a response, then continue with other opportunities. A conversation does not replace a required formal application: keep track of that deadline separately. [[1]](#ref-positions-sabbagh2021postdoc).
+If you don’t hear back, give it a reasonable week or two, send one short, polite follow-up, and keep moving on your other leads. And remember that a friendly email exchange never replaces a required formal application—keep that portal deadline on your calendar separately [[1]](#ref-positions-sabbagh2021postdoc).
 
-Keep manuscript status and intended timing exact; an unfinished project need not be described as published to justify contact. Use the recipient’s actual instructions rather than a universal publication count, contact month or shortlist size [[1]](#ref-positions-sabbagh2021postdoc). If a recruiter is involved, establish who pays them, what they can decide and whether they have permission to submit your credentials. A referral or recruiter assurance does not replace the required route or guarantee consideration [[7]](#ref-positions-jensen2012sharks).
+Be exact about manuscript status and timing. You don’t need to stretch an unfinished paper into “almost published” just to justify reaching out, and there’s no universal rule on paper counts, contact months, or shortlist size—follow what the specific PI or call asks for [[1]](#ref-positions-sabbagh2021postdoc). If an outside recruiter contacts you, find out who pays them, what decisions they actually control, and whether they have your permission before sending your resume anywhere. A referral or an enthusiastic recruiter pitch still doesn’t bypass the official hiring process or guarantee an interview [[7]](#ref-positions-jensen2012sharks).
 
 <a id="positions-target-record"></a>**Example: a short, specific postdoc inquiry**
 
-Nadia is finishing a cell-biology PhD in September 2027. She has built a live-imaging workflow that segments and tracks epithelial repair fronts. Dr Imani’s fictional group studies immune–epithelial interactions during tissue repair. Nadia has read two recent papers from the group and wants to develop a project that combines imaging with quantitative analysis.
+Nadia is finishing a cell-biology PhD in September 2027. She has built a live-imaging workflow that segments and tracks epithelial repair fronts. Dr Imani’s group studies immune–epithelial interactions during tissue repair. Nadia has read two recent papers from the group and wants to develop a project that combines imaging with quantitative analysis.
 
 **Subject:** Postdoctoral inquiry: live imaging of epithelial repair
 
@@ -94,41 +94,41 @@ Questions about supervision and possible projects can follow if Dr Imani is inte
 
 ## Prepare for the interviews
 
-An interview can include an initial screening call, a research talk, meetings with possible colleagues, an assessment task or several conversations over a visit. Ask for the agenda, who you will meet and any presentation or task instructions. Use this information to prepare: a recruiter may need a concise explanation of how your experience meets the role’s requirements, while a scientific colleague may ask how you chose a method or interpreted a result. Prepare questions about the work and support you would need before accepting.
+Interview processes range from a 20-minute phone screen to a full-day visit with a research talk, peer meetings, and a practical task. Getting the agenda, attendee list, and any talk or task instructions up front lets you prepare for the actual audience. A recruiter usually wants a crisp summary of how your background matches the posting, whereas a bench or computational colleague will ask why you picked a specific method or how you interpreted a messy result. Bring your own questions, too—you’re deciding whether this is a place you want to spend years of your life.
 
-For a postdoc, prepare to explain your PhD question, your contribution and what the results establish. Read the prospective group’s recent papers and bring ideas to discuss. If a question falls outside your knowledge, explain what you understand and ask for clarification where needed. Ask about supervision, resources, project ownership and support for your next career step. [[1]](#ref-positions-sabbagh2021postdoc).
+For a postdoc interview, be ready to walk through your PhD question, what you personally built or discovered, and what the data actually prove. Reading the lab’s recent papers lets you bring grounded ideas to the table rather than generic enthusiasm. When a question wanders outside your expertise, say what you do know and ask for clarification instead of bluffing. Make sure you also ask about day-to-day supervision, resources, project ownership, and how alumni move on to their next roles [[1]](#ref-positions-sabbagh2021postdoc).
 
-For a non-academic role, prepare brief examples that connect your experience to the problem described in the advert: a technical decision, a collaboration, a setback or a result that changed a next step. Be ready to distinguish what you did from what the team did. Ask how the team defines a successful first period in the role, what it needs from the person hired and how the work is evaluated. For a PhD, explain the experience that prepares you to learn and investigate the proposed area, then ask about the programme route, available supervisors and training environment.
+For a non-academic role, pull together a few tight stories that map directly onto the posting: a tough technical call, a cross-team collaboration, a setback, or a result that shifted a project’s direction. Be clear about what *you* did versus what the broader team did, and ask how the team defines a strong first six months, what problem they most need solved, and how performance gets reviewed. For a PhD interview, focus on the experience that shows you’re ready to learn and tackle the proposed area, and ask candidly about the program structure, available advisors, and training culture.
 
-An account of conflict or failure need not end in a tidy success or lesson. State the actual problem, your actions, the outcome and what remains unknown; do not invent fault, learning or resolution to complete a response pattern. Prepare from your own experience rather than borrowed answers [[5]](#ref-positions-jensen1999behavioral). Clarify an unexpected question and acknowledge a gap rather than perform certainty. Use the interview to investigate actual work and support, too: chemistry, eye contact or performed enthusiasm do not establish scientific competence or a workable job [[6]](#ref-positions-fiske2000interview).
+When interviewers ask about conflict or failure, resist the urge to force a tidy Hollywood ending. Lay out what actually went wrong, what you did, how it turned out, and what stayed unresolved—don’t invent a neat moral or take fake blame just to fit a rehearsed formula. Real stories from your own work always land better than borrowed templates [[5]](#ref-positions-jensen1999behavioral). If an unexpected question catches you off guard, ask a clarifying question or own the gap instead of performing false certainty. And remember that interviews cut both ways: easy rapport, polished eye contact, or high-energy enthusiasm don’t prove a job is well supported or a lab is well run [[6]](#ref-positions-fiske2000interview).
 
 <a id="positions-interview-example"></a>**Example: discussing a possible postdoc project**
 
 Asked how she would begin in Dr Imani’s group, Nadia says: “I would first learn how the group currently measures repair and which results are reliable enough to build on. Then I would try my tracking workflow on a small experiment and compare what it shows with the existing analysis. If it adds useful information, we could plan a larger imaging project. I can bring the segmentation and tracking workflow; I would need help learning the immune-cell assays.”
 
-After each conversation, write down what you learned, what remains uncertain and the promised next action. Send a brief follow-up when it is appropriate to thank the person, correct a material omission or confirm an agreed step. This record will also help you compare an offer with the criteria you set at the start.
+Right after each conversation—while the details are still fresh—jot down what you learned, what still feels murky, and any next step someone promised. A brief follow-up note is helpful when you want to say thanks, clear up an important point you missed, or confirm a next step. Those notes become gold later when you’re comparing offers against the priorities you set at the start.
 
 <a id="positions-pipeline"></a>
 
 ## Review the search and compare offers
 
-Keep several possibilities active while awaiting decisions. Review where applications stop. If applications to apparently suitable roles rarely reach screening, ask a knowledgeable reader to assess whether your experience meets the requirements and whether the documents make that clear. If interviews repeatedly expose the same gap, distinguish difficulty explaining your experience from experience you still need to gain. The first calls for a clearer example; the second may require training or a different choice of roles. Record promised follow-ups and deadlines [[3]](#ref-positions-jensen2010jobsearchplan).
+Try to keep more than one iron in the fire while you wait on decisions, and pay attention to where applications stall. If you’re applying to roles that seem like a strong fit and rarely getting past the first screen, ask a candid colleague to check whether your experience really matches the call—or whether your documents are burying the evidence. If interviews keep bumping into the same gap, figure out whether you just need a clearer example or whether you genuinely need a new skill or a different target role. Keeping promised follow-ups and deadlines in one place stops good leads from slipping through the cracks [[3]](#ref-positions-jensen2010jobsearchplan).
 
-When an offer arrives, compare the actual work and conditions with your priorities. Resolve unanswered questions about the project, supervision, funding or employment period, location and start date. If other decisions are pending, ask when a response is needed and whether more time is possible. Use the [research-environment comparison](02-choosing-an-advisor-and-research-environment.md#advisor-decision) for a PhD or postdoc, and return to your [career priorities](01-exploring-career-options.md#career-options-work) for other roles. [[1]](#ref-positions-sabbagh2021postdoc).
+When an offer lands, stack the actual work and terms up against your priorities before saying yes. Nail down any open questions about the project, supervision, funding or contract length, location, and start date. If you’re still waiting on another decision, ask when they need an answer and whether they can give you a few extra days. The [research-environment comparison](02-choosing-an-advisor-and-research-environment.md#advisor-decision) helps weigh PhD and postdoc offers, while your [career priorities](01-exploring-career-options.md#career-options-work) keep non-academic offers grounded [[1]](#ref-positions-sabbagh2021postdoc).
 
-For a postdoc, discuss how project control, credit, data, materials and future directions will be agreed and revisited as the work changes. Legitimate continuing collaboration is different from blocking development; neither a verbal promise nor an alumni outcome settles what this person can carry forward. Notify other groups when your decision closes an active process. Use agreed or stated timelines for further contact, rather than repeated calls on a fixed schedule; silence alone does not reveal the result [[1]](#ref-positions-sabbagh2021postdoc).
+For a postdoc offer, talk explicitly about how project ownership, credit, data, reagents, and future spin-off directions will be handled—and revisited as the science evolves. Healthy ongoing collaboration is very different from a PI blocking your independence, and neither a casual verbal reassurance nor a former postdoc’s good luck guarantees what *you* will be allowed to take with you. Once you accept, let other active groups know promptly so you close the loop cleanly. While you’re still waiting to hear back, stick to stated or agreed timelines rather than pinging every few days—radio silence usually just means a slow hiring committee, not a definite no [[1]](#ref-positions-sabbagh2021postdoc).
 
 <a id="positions-checklist"></a>**Checks as the search progresses**
 
-- I understand the position, application route and requirements.
+- I’m clear on what this role actually involves, how the application route works, and what it requires.
 
-- I can explain why the work interests me and which experience prepares me for it.
+- I can explain in plain terms why this work interests me and which parts of my background prepare me for it.
 
-- I have followed the position’s stated application or contact instructions.
+- I followed the posting’s actual application or contact instructions rather than guessing.
 
-- I have prepared research or work examples and questions for the interview.
+- I have concrete examples ready for the interview—and my own questions about the work and support.
 
-- I have recorded what I learned and kept the rest of the search moving.
+- I wrote down what I learned after each conversation and kept other realistic options moving.
 
 <a id="positions-references"></a>
 

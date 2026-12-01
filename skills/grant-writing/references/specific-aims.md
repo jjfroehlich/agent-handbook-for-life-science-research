@@ -34,6 +34,16 @@ A dependent later aim can be credible when actual preliminary evidence supports 
 
 When useful and allowed, an early verbal or graphical overview can show purpose, importance, question-level aims, general and aim-specific approaches, relationships and intended contribution. Ten sentences, first-page placement and one figure per page are recipes rather than requirements. A figure needs readable labels and an adequate caption; a verbal map is valid when a figure adds little or is prohibited.
 
+## Converting a qualifying-exam proposal into a fellowship application
+
+When adapting a doctoral qualifying- or candidacy-exam proposal into a predoctoral fellowship application, treat the exam text as a starting research scaffold rather than a drop-in submission:
+
+- **Match the mechanism's actual sections:** revise Specific Aims and Research Strategy using qualifying-exam committee feedback, and omit subsections the target mechanism does not request (for example, some fellowship formats omit a separate Innovation section). Verify eligibility, page limits, and overlap rules against the current call.
+- **Add aligned mentoring and career development plans:** fellowship panels judge the training environment alongside the science. Propose a few stage-appropriate new skills (not training already completed), name who will teach each skill—adding a co-mentor or advisor for skills outside your primary lab—and keep non-research commitments balanced so they do not crowd out the proposed aims.
+- **Bridge limited personal preliminary data honestly:** when early-stage personal data are sparse, contextualize published or lab-group data, include clear hypothesis/pipeline schematics, or run a focused small-scale pilot rather than delaying for an unfeasible cohort.
+- **Separate mentoring and referee roles:** distinguish primary mentor, co-mentor, advisor (letter of support), and independent referee (no role in the proposal), and send each referee an individualized evidence summary so letters are specific and non-redundant.
+- **Stage feedback and internal deadlines:** pair non-specialist peer review (to catch jargon) with staged mentor review (structure and logic early, wording late), and plan backward with buffer time from internal institutional signing-official deadlines (often several business days before the funder due date). Initiate required ethics/animal protocols early so post-submission or Just-in-Time requests do not stall an award.
+
 ## Anti-patterns
 
 - Hidden dependencies with no evidence, qualification plan, or decision gate.

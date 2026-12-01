@@ -28,6 +28,9 @@ If the runtime reports the installed handbook skill's directory, use that locati
 | Invitation, evidence assessment and justified experiment requests | C26, Reviewing a manuscript | `review-invitation`, `review-confidentiality`, `review-evidence`, `review-experiments`, `review-comments` |
 | Revision scope, standalone replies and justified non-change | C27, Responding to peer review | `scope`, `point-by-point`, `case-accepted`, `no-change`, `conflicting-advice` |
 | Appeal, transfer and review-history permissions | C28, Rejection, transfer and published reviews | `resubmission-appeal`, `resubmission-permission`, `resubmission-transfer`, `resubmission-package`, `resubmission-consent` |
+| Preprint timing, licensing, open review and public feedback | C45, Preprints, open peer review, and post-publication discourse | `preprint-decision`, `preprint-licensing`, `preprint-open-review`, `preprint-feedback` |
+| AI authorship, disclosure notes, and AI rules in peer review | C44, Responsible use of AI in life-science research | `ai-help-vs-mislead`, `ai-hard-boundaries`, `ai-disclosure` |
+| Post-publication error triage, corrections, and retractions | C47, Research integrity, ethics, and handling errors | `integrity-images`, `integrity-errors`, `integrity-concerns` |
 | Claim-level diagnosis and checking a repair | C18, Drafting, reviewing and revising a paper | `assessment-claims`, `assessment-comparisons`, `assessment-diagnosis`, `assessment-verification` |
 
 An unclear replicate legend may call for C27 `case-accepted` and C18 `assessment-diagnosis`: determine whether the analysis used independent units correctly. A reporting correction and a new analysis are different actions, and neither is established by rewriting a reply.
